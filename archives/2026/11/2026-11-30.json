@@ -1,0 +1,135 @@
+{
+  "date": "2026-11-30",
+  "updated_at": "2026-11-30 09:13:44",
+  "count": 16,
+  "rankings": [
+    {
+      "name": "elementalsouls/Claude-BugHunter",
+      "rank": 1,
+      "stars": "29,170",
+      "stars_today": "1,221",
+      "language": "Python",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
+    },
+    {
+      "name": "obra/superpowers",
+      "rank": 2,
+      "stars": "330,208",
+      "stars_today": "826",
+      "language": "Shell",
+      "description": "An agentic skills framework & software development methodology that works."
+    },
+    {
+      "name": "HKUDS/CLI-Anything",
+      "rank": 3,
+      "stars": "68,463",
+      "stars_today": "622",
+      "language": "Python",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/"
+    },
+    {
+      "name": "jingyaogong/minimind",
+      "rank": 4,
+      "stars": "73,307",
+      "stars_today": "353",
+      "language": "Python",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "rank": 5,
+      "stars": "213,269",
+      "stars_today": "655",
+      "language": "TypeScript",
+      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API."
+    },
+    {
+      "name": "cathrynlavery/diagram-design",
+      "rank": 6,
+      "stars": "75,777",
+      "stars_today": "530",
+      "language": "HTML",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
+    },
+    {
+      "name": "mvanhorn/last30days-skill",
+      "rank": 7,
+      "stars": "77,785",
+      "stars_today": "552",
+      "language": "Python",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary"
+    },
+    {
+      "name": "google-labs-code/stitch-skills",
+      "rank": 8,
+      "stars": "14,568",
+      "stars_today": "332",
+      "language": "TypeScript",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
+    },
+    {
+      "name": "mjmirza/app-store-compliance",
+      "rank": 9,
+      "stars": "9,383",
+      "stars_today": "715",
+      "language": "Shell",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents."
+    },
+    {
+      "name": "Tracer-Cloud/opensre",
+      "rank": 10,
+      "stars": "16,829",
+      "stars_today": "309",
+      "language": "Python",
+      "description": "The open-source agent for CI/CD reliability."
+    },
+    {
+      "name": "toeverything/AFFiNE",
+      "rank": 11,
+      "stars": "80,553",
+      "stars_today": "458",
+      "language": "TypeScript",
+      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use."
+    },
+    {
+      "name": "XiaoYouChR/Ghost-Downloader-3",
+      "rank": 12,
+      "stars": "21,508",
+      "stars_today": "614",
+      "language": "Python",
+      "description": "The only downloader you need. 下载器的集大成者。"
+    },
+    {
+      "name": "zhouxiaoka/autoclip",
+      "rank": 13,
+      "stars": "19,026",
+      "stars_today": "557",
+      "language": "Python",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
+    },
+    {
+      "name": "cursor/plugins",
+      "rank": 14,
+      "stars": "20,485",
+      "stars_today": "175",
+      "language": "TypeScript",
+      "description": "Cursor plugin specification and official plugins"
+    },
+    {
+      "name": "nginx/nginx",
+      "rank": 15,
+      "stars": "33,928",
+      "stars_today": "94",
+      "language": "C",
+      "description": "The official NGINX Open Source repository."
+    },
+    {
+      "name": "openvinotoolkit/openvino",
+      "rank": 16,
+      "stars": "13,218",
+      "stars_today": "101",
+      "language": "C++",
+      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference"
+    }
+  ]
+}
