@@ -1,72 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GitHub Trending 每日热榜</title><link>https://github.com/trending</link><description>每日追踪 GitHub Trending 热门项目，AI 智能解读</description><language>zh-CN</language><pubDate>Mon, 30 Nov 2026 09:13:44 +0000</pubDate><lastBuildDate>Mon, 30 Nov 2026 09:13:44 +0000</lastBuildDate><item><title>#1 elementalsouls/Claude-BugHunter (+1,221 stars)</title><link>https://github.com/elementalsouls/Claude-BugHunter</link><description>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GitHub Trending 每日热榜</title><link>https://github.com/trending</link><description>每日追踪 GitHub Trending 热门项目，AI 智能解读</description><language>zh-CN</language><pubDate>Tue, 01 Dec 2026 16:49:16 +0000</pubDate><lastBuildDate>Tue, 01 Dec 2026 16:49:16 +0000</lastBuildDate><item><title>#1 elementalsouls/Claude-BugHunter (+1,590 stars)</title><link>https://github.com/elementalsouls/Claude-BugHunter</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;elementalsouls/Claude-BugHunter&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.&lt;/p&gt;
-&lt;p&gt;⭐ 29,170 | +1,221 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;⭐ 31,249 | +1,590 today | 🔧 Python&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/elementalsouls/Claude-BugHunter#2026-11-30</guid><pubDate>Mon, 30 Nov 2026 09:13:44 +0000</pubDate></item><item><title>#2 obra/superpowers (+826 stars)</title><link>https://github.com/obra/superpowers</link><description>
+</description><guid isPermaLink="false">https://github.com/elementalsouls/Claude-BugHunter#2026-12-01</guid><pubDate>Tue, 01 Dec 2026 16:49:16 +0000</pubDate></item><item><title>#2 obra/superpowers (+1,020 stars)</title><link>https://github.com/obra/superpowers</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;obra/superpowers&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;An agentic skills framework &amp; software development methodology that works.&lt;/p&gt;
-&lt;p&gt;⭐ 330,208 | +826 today | 🔧 Shell&lt;/p&gt;
+&lt;p&gt;⭐ 331,490 | +1,020 today | 🔧 Shell&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/obra/superpowers#2026-11-30</guid><pubDate>Mon, 30 Nov 2026 09:13:44 +0000</pubDate></item><item><title>#3 HKUDS/CLI-Anything (+622 stars)</title><link>https://github.com/HKUDS/CLI-Anything</link><description>
+</description><guid isPermaLink="false">https://github.com/obra/superpowers#2026-12-01</guid><pubDate>Tue, 01 Dec 2026 16:49:16 +0000</pubDate></item><item><title>#3 HKUDS/CLI-Anything (+617 stars)</title><link>https://github.com/HKUDS/CLI-Anything</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;HKUDS/CLI-Anything&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianything.cc/&lt;/p&gt;
-&lt;p&gt;⭐ 68,463 | +622 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;⭐ 69,276 | +617 today | 🔧 Python&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/HKUDS/CLI-Anything#2026-11-30</guid><pubDate>Mon, 30 Nov 2026 09:13:44 +0000</pubDate></item><item><title>#4 jingyaogong/minimind (+353 stars)</title><link>https://github.com/jingyaogong/minimind</link><description>
+</description><guid isPermaLink="false">https://github.com/HKUDS/CLI-Anything#2026-12-01</guid><pubDate>Tue, 01 Dec 2026 16:49:16 +0000</pubDate></item><item><title>#4 jingyaogong/minimind (+696 stars)</title><link>https://github.com/jingyaogong/minimind</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;jingyaogong/minimind&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.&lt;/p&gt;
-&lt;p&gt;⭐ 73,307 | +353 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;⭐ 74,183 | +696 today | 🔧 Python&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/jingyaogong/minimind#2026-11-30</guid><pubDate>Mon, 30 Nov 2026 09:13:44 +0000</pubDate></item><item><title>#5 firecrawl/firecrawl (+655 stars)</title><link>https://github.com/firecrawl/firecrawl</link><description>
+</description><guid isPermaLink="false">https://github.com/jingyaogong/minimind#2026-12-01</guid><pubDate>Tue, 01 Dec 2026 16:49:16 +0000</pubDate></item><item><title>#5 firecrawl/firecrawl (+814 stars)</title><link>https://github.com/firecrawl/firecrawl</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;firecrawl/firecrawl&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.&lt;/p&gt;
-&lt;p&gt;⭐ 213,269 | +655 today | 🔧 TypeScript&lt;/p&gt;
+&lt;p&gt;Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.&lt;/p&gt;
+&lt;p&gt;⭐ 214,279 | +814 today | 🔧 TypeScript&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/firecrawl/firecrawl#2026-11-30</guid><pubDate>Mon, 30 Nov 2026 09:13:44 +0000</pubDate></item><item><title>#6 cathrynlavery/diagram-design (+530 stars)</title><link>https://github.com/cathrynlavery/diagram-design</link><description>
+</description><guid isPermaLink="false">https://github.com/firecrawl/firecrawl#2026-12-01</guid><pubDate>Tue, 01 Dec 2026 16:49:16 +0000</pubDate></item><item><title>#6 cathrynlavery/diagram-design (+893 stars)</title><link>https://github.com/cathrynlavery/diagram-design</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;cathrynlavery/diagram-design&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.&lt;/p&gt;
-&lt;p&gt;⭐ 75,777 | +530 today | 🔧 HTML&lt;/p&gt;
+&lt;p&gt;⭐ 76,972 | +893 today | 🔧 HTML&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/cathrynlavery/diagram-design#2026-11-30</guid><pubDate>Mon, 30 Nov 2026 09:13:44 +0000</pubDate></item><item><title>#7 mvanhorn/last30days-skill (+552 stars)</title><link>https://github.com/mvanhorn/last30days-skill</link><description>
+</description><guid isPermaLink="false">https://github.com/cathrynlavery/diagram-design#2026-12-01</guid><pubDate>Tue, 01 Dec 2026 16:49:16 +0000</pubDate></item><item><title>#7 mvanhorn/last30days-skill (+754 stars)</title><link>https://github.com/mvanhorn/last30days-skill</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;mvanhorn/last30days-skill&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary&lt;/p&gt;
-&lt;p&gt;⭐ 77,785 | +552 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;⭐ 78,737 | +754 today | 🔧 Python&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/mvanhorn/last30days-skill#2026-11-30</guid><pubDate>Mon, 30 Nov 2026 09:13:44 +0000</pubDate></item><item><title>#8 google-labs-code/stitch-skills (+332 stars)</title><link>https://github.com/google-labs-code/stitch-skills</link><description>
+</description><guid isPermaLink="false">https://github.com/mvanhorn/last30days-skill#2026-12-01</guid><pubDate>Tue, 01 Dec 2026 16:49:16 +0000</pubDate></item><item><title>#8 zhouxiaoka/autoclip (+796 stars)</title><link>https://github.com/zhouxiaoka/autoclip</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;zhouxiaoka/autoclip&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。&lt;/p&gt;
+&lt;p&gt;⭐ 20,054 | +796 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/zhouxiaoka/autoclip#2026-12-01</guid><pubDate>Tue, 01 Dec 2026 16:49:16 +0000</pubDate></item><item><title>#9 cursor/plugins (+231 stars)</title><link>https://github.com/cursor/plugins</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;cursor/plugins&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Cursor plugin specification and official plugins&lt;/p&gt;
+&lt;p&gt;⭐ 20,788 | +231 today | 🔧 TypeScript&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/cursor/plugins#2026-12-01</guid><pubDate>Tue, 01 Dec 2026 16:49:16 +0000</pubDate></item><item><title>#10 google-labs-code/stitch-skills (+468 stars)</title><link>https://github.com/google-labs-code/stitch-skills</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;google-labs-code/stitch-skills&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.&lt;/p&gt;
-&lt;p&gt;⭐ 14,568 | +332 today | 🔧 TypeScript&lt;/p&gt;
+&lt;p&gt;⭐ 15,165 | +468 today | 🔧 TypeScript&lt;/p&gt;
 &lt;p&gt;推荐指数: 8/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/google-labs-code/stitch-skills#2026-11-30</guid><pubDate>Mon, 30 Nov 2026 09:13:44 +0000</pubDate></item><item><title>#9 mjmirza/app-store-compliance (+715 stars)</title><link>https://github.com/mjmirza/app-store-compliance</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;mjmirza/app-store-compliance&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.&lt;/p&gt;
-&lt;p&gt;⭐ 9,383 | +715 today | 🔧 Shell&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/mjmirza/app-store-compliance#2026-11-30</guid><pubDate>Mon, 30 Nov 2026 09:13:44 +0000</pubDate></item><item><title>#10 Tracer-Cloud/opensre (+309 stars)</title><link>https://github.com/Tracer-Cloud/opensre</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;Tracer-Cloud/opensre&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;The open-source agent for CI/CD reliability.&lt;/p&gt;
-&lt;p&gt;⭐ 16,829 | +309 today | 🔧 Python&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/Tracer-Cloud/opensre#2026-11-30</guid><pubDate>Mon, 30 Nov 2026 09:13:44 +0000</pubDate></item></channel></rss>
+</description><guid isPermaLink="false">https://github.com/google-labs-code/stitch-skills#2026-12-01</guid><pubDate>Tue, 01 Dec 2026 16:49:16 +0000</pubDate></item></channel></rss>
