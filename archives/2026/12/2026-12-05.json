@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-05",
+  "updated_at": "2026-12-05 08:36:37",
+  "count": 11,
+  "rankings": [
+    {
+      "name": "mattpocock/skills",
+      "rank": 1,
+      "stars": "339,858",
+      "stars_today": "694",
+      "language": "Shell",
+      "description": "Skills for Real Engineers. Straight from my .agents directory."
+    },
+    {
+      "name": "thesysdev/openui",
+      "rank": 2,
+      "stars": "17,512",
+      "stars_today": "231",
+      "language": "TypeScript",
+      "description": "The Open Standard for Generative UI"
+    },
+    {
+      "name": "andrewyng/openworker",
+      "rank": 3,
+      "stars": "20,563",
+      "stars_today": "297",
+      "language": "Python",
+      "description": ""
+    },
+    {
+      "name": "cursor/plugins",
+      "rank": 4,
+      "stars": "21,742",
+      "stars_today": "279",
+      "language": "TypeScript",
+      "description": "Cursor plugin specification and official plugins"
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "rank": 5,
+      "stars": "60,720",
+      "stars_today": "158",
+      "language": "TypeScript",
+      "description": "Chrome DevTools for coding agents"
+    },
+    {
+      "name": "TauricResearch/TradingAgents",
+      "rank": 6,
+      "stars": "125,337",
+      "stars_today": "215",
+      "language": "TypeScript",
+      "description": "TradingAgents: Towards Agentic Finance Research"
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "rank": 7,
+      "stars": "91,131",
+      "stars_today": "49",
+      "language": "C++",
+      "description": "Bitcoin Core integration/staging tree"
+    },
+    {
+      "name": "Universidade-Livre/ciencia-da-computacao",
+      "rank": 8,
+      "stars": "21,365",
+      "stars_today": "59",
+      "language": null,
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!"
+    },
+    {
+      "name": "ravindu644/Droidspaces-OSS",
+      "rank": 9,
+      "stars": "3,213",
+      "stars_today": "135",
+      "language": "Kotlin",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty"
+    },
+    {
+      "name": "Infisical/infisical",
+      "rank": 10,
+      "stars": "31,524",
+      "stars_today": "66",
+      "language": "TypeScript",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "rank": 11,
+      "stars": "7,347",
+      "stars_today": "28",
+      "language": "Python",
+      "description": "Autonomous Hacking Agent for Red Team"
+    }
+  ]
+}
