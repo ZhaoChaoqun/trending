@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-06",
+  "updated_at": "2026-12-06 08:21:48",
+  "count": 14,
+  "rankings": [
+    {
+      "name": "mattpocock/skills",
+      "rank": 1,
+      "stars": "340,757",
+      "stars_today": "1,125",
+      "language": "Shell",
+      "description": "Skills for Real Engineers. Straight from my .agents directory."
+    },
+    {
+      "name": "Niko1221/Strata",
+      "rank": 2,
+      "stars": "52,372",
+      "stars_today": "804",
+      "language": "C++",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+    },
+    {
+      "name": "VoltAgent/awesome-design-md",
+      "rank": 3,
+      "stars": "135,204",
+      "stars_today": "1,600",
+      "language": null,
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+    },
+    {
+      "name": "Infisical/infisical",
+      "rank": 4,
+      "stars": "32,171",
+      "stars_today": "499",
+      "language": "TypeScript",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
+    },
+    {
+      "name": "unslothai/unsloth",
+      "rank": 5,
+      "stars": "81,354",
+      "stars_today": "181",
+      "language": "Python",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "rank": 6,
+      "stars": "91,378",
+      "stars_today": "307",
+      "language": "C++",
+      "description": "Bitcoin Core integration/staging tree"
+    },
+    {
+      "name": "ggml-org/llama.cpp",
+      "rank": 7,
+      "stars": "137,761",
+      "stars_today": "173",
+      "language": "C++",
+      "description": "LLM inference in C/C++"
+    },
+    {
+      "name": "cursor/plugins",
+      "rank": 8,
+      "stars": "21,982",
+      "stars_today": "274",
+      "language": "TypeScript",
+      "description": "Cursor plugin specification and official plugins"
+    },
+    {
+      "name": "thesysdev/openui",
+      "rank": 9,
+      "stars": "18,545",
+      "stars_today": "964",
+      "language": "TypeScript",
+      "description": "The Open Standard for Generative UI"
+    },
+    {
+      "name": "Alishahryar1/free-claude-code",
+      "rank": 10,
+      "stars": "77,540",
+      "stars_today": "397",
+      "language": "Python",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "rank": 11,
+      "stars": "61,107",
+      "stars_today": "345",
+      "language": "TypeScript",
+      "description": "Chrome DevTools for coding agents"
+    },
+    {
+      "name": "jundot/omlx",
+      "rank": 12,
+      "stars": "24,569",
+      "stars_today": "81",
+      "language": "Python",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
+    },
+    {
+      "name": "ArnasDon/wacrm",
+      "rank": 13,
+      "stars": "3,357",
+      "stars_today": "167",
+      "language": "TypeScript",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
+    },
+    {
+      "name": "figma/mcp-server-guide",
+      "rank": 14,
+      "stars": "2,454",
+      "stars_today": "14",
+      "language": "Python",
+      "description": "A guide on how to use the Figma MCP server"
+    }
+  ]
+}

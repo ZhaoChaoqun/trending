@@ -1,72 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GitHub Trending 每日热榜</title><link>https://github.com/trending</link><description>每日追踪 GitHub Trending 热门项目，AI 智能解读</description><language>zh-CN</language><pubDate>Sat, 05 Dec 2026 08:36:37 +0000</pubDate><lastBuildDate>Sat, 05 Dec 2026 08:36:37 +0000</lastBuildDate><item><title>#1 mattpocock/skills (+694 stars)</title><link>https://github.com/mattpocock/skills</link><description>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GitHub Trending 每日热榜</title><link>https://github.com/trending</link><description>每日追踪 GitHub Trending 热门项目，AI 智能解读</description><language>zh-CN</language><pubDate>Sun, 06 Dec 2026 08:21:48 +0000</pubDate><lastBuildDate>Sun, 06 Dec 2026 08:21:48 +0000</lastBuildDate><item><title>#1 mattpocock/skills (+1,125 stars)</title><link>https://github.com/mattpocock/skills</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;mattpocock/skills&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Skills for Real Engineers. Straight from my .agents directory.&lt;/p&gt;
-&lt;p&gt;⭐ 339,858 | +694 today | 🔧 Shell&lt;/p&gt;
+&lt;p&gt;⭐ 340,757 | +1,125 today | 🔧 Shell&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/mattpocock/skills#2026-12-05</guid><pubDate>Sat, 05 Dec 2026 08:36:37 +0000</pubDate></item><item><title>#2 thesysdev/openui (+231 stars)</title><link>https://github.com/thesysdev/openui</link><description>
+</description><guid isPermaLink="false">https://github.com/mattpocock/skills#2026-12-06</guid><pubDate>Sun, 06 Dec 2026 08:21:48 +0000</pubDate></item><item><title>#2 Niko1221/Strata (+804 stars)</title><link>https://github.com/Niko1221/Strata</link><description>
 &lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;thesysdev/openui&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;The Open Standard for Generative UI&lt;/p&gt;
-&lt;p&gt;⭐ 17,512 | +231 today | 🔧 TypeScript&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Niko1221/Strata&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.&lt;/p&gt;
+&lt;p&gt;⭐ 52,372 | +804 today | 🔧 C++&lt;/p&gt;
+&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/thesysdev/openui#2026-12-05</guid><pubDate>Sat, 05 Dec 2026 08:36:37 +0000</pubDate></item><item><title>#3 andrewyng/openworker (+297 stars)</title><link>https://github.com/andrewyng/openworker</link><description>
+</description><guid isPermaLink="false">https://github.com/Niko1221/Strata#2026-12-06</guid><pubDate>Sun, 06 Dec 2026 08:21:48 +0000</pubDate></item><item><title>#3 VoltAgent/awesome-design-md (+1,600 stars)</title><link>https://github.com/VoltAgent/awesome-design-md</link><description>
 &lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;andrewyng/openworker&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;⭐ 20,563 | +297 today | 🔧 Python&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;VoltAgent/awesome-design-md&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.&lt;/p&gt;
+&lt;p&gt;⭐ 135,204 | +1,600 today | 🔧 Unknown&lt;/p&gt;
+&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/andrewyng/openworker#2026-12-05</guid><pubDate>Sat, 05 Dec 2026 08:36:37 +0000</pubDate></item><item><title>#4 cursor/plugins (+279 stars)</title><link>https://github.com/cursor/plugins</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;cursor/plugins&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Cursor plugin specification and official plugins&lt;/p&gt;
-&lt;p&gt;⭐ 21,742 | +279 today | 🔧 TypeScript&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/cursor/plugins#2026-12-05</guid><pubDate>Sat, 05 Dec 2026 08:36:37 +0000</pubDate></item><item><title>#5 ChromeDevTools/chrome-devtools-mcp (+158 stars)</title><link>https://github.com/ChromeDevTools/chrome-devtools-mcp</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;ChromeDevTools/chrome-devtools-mcp&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Chrome DevTools for coding agents&lt;/p&gt;
-&lt;p&gt;⭐ 60,720 | +158 today | 🔧 TypeScript&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/ChromeDevTools/chrome-devtools-mcp#2026-12-05</guid><pubDate>Sat, 05 Dec 2026 08:36:37 +0000</pubDate></item><item><title>#6 TauricResearch/TradingAgents (+215 stars)</title><link>https://github.com/TauricResearch/TradingAgents</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;TauricResearch/TradingAgents&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;TradingAgents: Towards Agentic Finance Research&lt;/p&gt;
-&lt;p&gt;⭐ 125,337 | +215 today | 🔧 TypeScript&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/TauricResearch/TradingAgents#2026-12-05</guid><pubDate>Sat, 05 Dec 2026 08:36:37 +0000</pubDate></item><item><title>#7 bitcoin/bitcoin (+49 stars)</title><link>https://github.com/bitcoin/bitcoin</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;bitcoin/bitcoin&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Bitcoin Core integration/staging tree&lt;/p&gt;
-&lt;p&gt;⭐ 91,131 | +49 today | 🔧 C++&lt;/p&gt;
-&lt;p&gt;推荐指数: 7/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/bitcoin/bitcoin#2026-12-05</guid><pubDate>Sat, 05 Dec 2026 08:36:37 +0000</pubDate></item><item><title>#8 Universidade-Livre/ciencia-da-computacao (+59 stars)</title><link>https://github.com/Universidade-Livre/ciencia-da-computacao</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;Universidade-Livre/ciencia-da-computacao&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;🎓 Um caminho para a educação autodidata em Ciência da Computação!&lt;/p&gt;
-&lt;p&gt;⭐ 21,365 | +59 today | 🔧 Unknown&lt;/p&gt;
-&lt;p&gt;推荐指数: 7/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/Universidade-Livre/ciencia-da-computacao#2026-12-05</guid><pubDate>Sat, 05 Dec 2026 08:36:37 +0000</pubDate></item><item><title>#9 ravindu644/Droidspaces-OSS (+135 stars)</title><link>https://github.com/ravindu644/Droidspaces-OSS</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;ravindu644/Droidspaces-OSS&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty&lt;/p&gt;
-&lt;p&gt;⭐ 3,213 | +135 today | 🔧 Kotlin&lt;/p&gt;
-&lt;p&gt;推荐指数: 7/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/ravindu644/Droidspaces-OSS#2026-12-05</guid><pubDate>Sat, 05 Dec 2026 08:36:37 +0000</pubDate></item><item><title>#10 Infisical/infisical (+66 stars)</title><link>https://github.com/Infisical/infisical</link><description>
+</description><guid isPermaLink="false">https://github.com/VoltAgent/awesome-design-md#2026-12-06</guid><pubDate>Sun, 06 Dec 2026 08:21:48 +0000</pubDate></item><item><title>#4 Infisical/infisical (+499 stars)</title><link>https://github.com/Infisical/infisical</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;Infisical/infisical&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.&lt;/p&gt;
-&lt;p&gt;⭐ 31,524 | +66 today | 🔧 TypeScript&lt;/p&gt;
-&lt;p&gt;推荐指数: 7/10&lt;/p&gt;
+&lt;p&gt;⭐ 32,171 | +499 today | 🔧 TypeScript&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/Infisical/infisical#2026-12-05</guid><pubDate>Sat, 05 Dec 2026 08:36:37 +0000</pubDate></item></channel></rss>
+</description><guid isPermaLink="false">https://github.com/Infisical/infisical#2026-12-06</guid><pubDate>Sun, 06 Dec 2026 08:21:48 +0000</pubDate></item><item><title>#5 unslothai/unsloth (+181 stars)</title><link>https://github.com/unslothai/unsloth</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;unslothai/unsloth&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.&lt;/p&gt;
+&lt;p&gt;⭐ 81,354 | +181 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/unslothai/unsloth#2026-12-06</guid><pubDate>Sun, 06 Dec 2026 08:21:48 +0000</pubDate></item><item><title>#6 bitcoin/bitcoin (+307 stars)</title><link>https://github.com/bitcoin/bitcoin</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;bitcoin/bitcoin&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Bitcoin Core integration/staging tree&lt;/p&gt;
+&lt;p&gt;⭐ 91,378 | +307 today | 🔧 C++&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/bitcoin/bitcoin#2026-12-06</guid><pubDate>Sun, 06 Dec 2026 08:21:48 +0000</pubDate></item><item><title>#7 ggml-org/llama.cpp (+173 stars)</title><link>https://github.com/ggml-org/llama.cpp</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;ggml-org/llama.cpp&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;LLM inference in C/C++&lt;/p&gt;
+&lt;p&gt;⭐ 137,761 | +173 today | 🔧 C++&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/ggml-org/llama.cpp#2026-12-06</guid><pubDate>Sun, 06 Dec 2026 08:21:48 +0000</pubDate></item><item><title>#8 cursor/plugins (+274 stars)</title><link>https://github.com/cursor/plugins</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;cursor/plugins&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Cursor plugin specification and official plugins&lt;/p&gt;
+&lt;p&gt;⭐ 21,982 | +274 today | 🔧 TypeScript&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/cursor/plugins#2026-12-06</guid><pubDate>Sun, 06 Dec 2026 08:21:48 +0000</pubDate></item><item><title>#9 thesysdev/openui (+964 stars)</title><link>https://github.com/thesysdev/openui</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;thesysdev/openui&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The Open Standard for Generative UI&lt;/p&gt;
+&lt;p&gt;⭐ 18,545 | +964 today | 🔧 TypeScript&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/thesysdev/openui#2026-12-06</guid><pubDate>Sun, 06 Dec 2026 08:21:48 +0000</pubDate></item><item><title>#10 Alishahryar1/free-claude-code (+397 stars)</title><link>https://github.com/Alishahryar1/free-claude-code</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;Alishahryar1/free-claude-code&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)&lt;/p&gt;
+&lt;p&gt;⭐ 77,540 | +397 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/Alishahryar1/free-claude-code#2026-12-06</guid><pubDate>Sun, 06 Dec 2026 08:21:48 +0000</pubDate></item></channel></rss>
