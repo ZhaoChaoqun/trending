@@ -1,72 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GitHub Trending 每日热榜</title><link>https://github.com/trending</link><description>每日追踪 GitHub Trending 热门项目，AI 智能解读</description><language>zh-CN</language><pubDate>Thu, 10 Dec 2026 14:55:22 +0000</pubDate><lastBuildDate>Thu, 10 Dec 2026 14:55:22 +0000</lastBuildDate><item><title>#1 langbot-app/LangBot (+845 stars)</title><link>https://github.com/langbot-app/LangBot</link><description>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GitHub Trending 每日热榜</title><link>https://github.com/trending</link><description>每日追踪 GitHub Trending 热门项目，AI 智能解读</description><language>zh-CN</language><pubDate>Fri, 11 Dec 2026 15:55:57 +0000</pubDate><lastBuildDate>Fri, 11 Dec 2026 15:55:57 +0000</lastBuildDate><item><title>#1 langbot-app/LangBot (+1,555 stars)</title><link>https://github.com/langbot-app/LangBot</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;langbot-app/LangBot&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica&lt;/p&gt;
-&lt;p&gt;⭐ 21,302 | +845 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica&lt;/p&gt;
+&lt;p&gt;⭐ 22,782 | +1,555 today | 🔧 Python&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/langbot-app/LangBot#2026-12-10</guid><pubDate>Thu, 10 Dec 2026 14:55:22 +0000</pubDate></item><item><title>#2 hindsightai/hindsight (+2,236 stars)</title><link>https://github.com/hindsightai/hindsight</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;hindsightai/hindsight&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Hindsight: Agent Memory That Learns&lt;/p&gt;
-&lt;p&gt;⭐ 69,253 | +2,236 today | 🔧 Python&lt;/p&gt;
-&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/hindsightai/hindsight#2026-12-10</guid><pubDate>Thu, 10 Dec 2026 14:55:22 +0000</pubDate></item><item><title>#3 magnitudedev/magnitude (+1,750 stars)</title><link>https://github.com/magnitudedev/magnitude</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;magnitudedev/magnitude&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.&lt;/p&gt;
-&lt;p&gt;⭐ 15,885 | +1,750 today | 🔧 Rust&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/magnitudedev/magnitude#2026-12-10</guid><pubDate>Thu, 10 Dec 2026 14:55:22 +0000</pubDate></item><item><title>#4 mksglu/context-mode (+438 stars)</title><link>https://github.com/mksglu/context-mode</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;mksglu/context-mode&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.&lt;/p&gt;
-&lt;p&gt;⭐ 35,716 | +438 today | 🔧 JavaScript&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/mksglu/context-mode#2026-12-10</guid><pubDate>Thu, 10 Dec 2026 14:55:22 +0000</pubDate></item><item><title>#5 NousResearch/hermes-agent (+376 stars)</title><link>https://github.com/NousResearch/hermes-agent</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;NousResearch/hermes-agent&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;The agent that grows with you&lt;/p&gt;
-&lt;p&gt;⭐ 269,972 | +376 today | 🔧 Python&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/NousResearch/hermes-agent#2026-12-10</guid><pubDate>Thu, 10 Dec 2026 14:55:22 +0000</pubDate></item><item><title>#6 XiaomingX/ai-money-maker-handbook (+1,193 stars)</title><link>https://github.com/XiaomingX/ai-money-maker-handbook</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;XiaomingX/ai-money-maker-handbook&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.&lt;/p&gt;
-&lt;p&gt;⭐ 10,662 | +1,193 today | 🔧 CSS&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/XiaomingX/ai-money-maker-handbook#2026-12-10</guid><pubDate>Thu, 10 Dec 2026 14:55:22 +0000</pubDate></item><item><title>#7 zed-industries/gpui (+918 stars)</title><link>https://github.com/zed-industries/gpui</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;zed-industries/gpui&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀&lt;/p&gt;
-&lt;p&gt;⭐ 4,182 | +918 today | 🔧 Rust&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/zed-industries/gpui#2026-12-10</guid><pubDate>Thu, 10 Dec 2026 14:55:22 +0000</pubDate></item><item><title>#8 koala73/worldmonitor (+104 stars)</title><link>https://github.com/koala73/worldmonitor</link><description>
+</description><guid isPermaLink="false">https://github.com/langbot-app/LangBot#2026-12-11</guid><pubDate>Fri, 11 Dec 2026 15:55:57 +0000</pubDate></item><item><title>#2 koala73/worldmonitor (+673 stars)</title><link>https://github.com/koala73/worldmonitor</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;koala73/worldmonitor&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.&lt;/p&gt;
-&lt;p&gt;⭐ 92,077 | +104 today | 🔧 TypeScript&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+&lt;p&gt;⭐ 92,756 | +673 today | 🔧 TypeScript&lt;/p&gt;
+&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/koala73/worldmonitor#2026-12-10</guid><pubDate>Thu, 10 Dec 2026 14:55:22 +0000</pubDate></item><item><title>#9 elastic/elasticsearch (+233 stars)</title><link>https://github.com/elastic/elasticsearch</link><description>
+</description><guid isPermaLink="false">https://github.com/koala73/worldmonitor#2026-12-11</guid><pubDate>Fri, 11 Dec 2026 15:55:57 +0000</pubDate></item><item><title>#3 hindsightai/hindsight (+1,288 stars)</title><link>https://github.com/hindsightai/hindsight</link><description>
 &lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;elastic/elasticsearch&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Free and Open Source, Distributed, RESTful Search Engine&lt;/p&gt;
-&lt;p&gt;⭐ 79,357 | +233 today | 🔧 Java&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;hindsightai/hindsight&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Hindsight: Agent Memory That Learns&lt;/p&gt;
+&lt;p&gt;⭐ 70,502 | +1,288 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/elastic/elasticsearch#2026-12-10</guid><pubDate>Thu, 10 Dec 2026 14:55:22 +0000</pubDate></item><item><title>#10 PurpleDoubleD/locally-uncensored (+1,094 stars)</title><link>https://github.com/PurpleDoubleD/locally-uncensored</link><description>
+</description><guid isPermaLink="false">https://github.com/hindsightai/hindsight#2026-12-11</guid><pubDate>Fri, 11 Dec 2026 15:55:57 +0000</pubDate></item><item><title>#4 DietrichGebert/ponytail (+645 stars)</title><link>https://github.com/DietrichGebert/ponytail</link><description>
 &lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;PurpleDoubleD/locally-uncensored&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.&lt;/p&gt;
-&lt;p&gt;⭐ 6,952 | +1,094 today | 🔧 TypeScript&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;DietrichGebert/ponytail&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.&lt;/p&gt;
+&lt;p&gt;⭐ 209,045 | +645 today | 🔧 JavaScript&lt;/p&gt;
+&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/DietrichGebert/ponytail#2026-12-11</guid><pubDate>Fri, 11 Dec 2026 15:55:57 +0000</pubDate></item><item><title>#5 mksglu/context-mode (+469 stars)</title><link>https://github.com/mksglu/context-mode</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;mksglu/context-mode&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.&lt;/p&gt;
+&lt;p&gt;⭐ 36,349 | +469 today | 🔧 JavaScript&lt;/p&gt;
 &lt;p&gt;推荐指数: 8/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/PurpleDoubleD/locally-uncensored#2026-12-10</guid><pubDate>Thu, 10 Dec 2026 14:55:22 +0000</pubDate></item></channel></rss>
+</description><guid isPermaLink="false">https://github.com/mksglu/context-mode#2026-12-11</guid><pubDate>Fri, 11 Dec 2026 15:55:57 +0000</pubDate></item><item><title>#6 cloudflare/security-audit-skill (+453 stars)</title><link>https://github.com/cloudflare/security-audit-skill</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;cloudflare/security-audit-skill&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings&lt;/p&gt;
+&lt;p&gt;⭐ 84,721 | +453 today | 🔧 JavaScript&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/cloudflare/security-audit-skill#2026-12-11</guid><pubDate>Fri, 11 Dec 2026 15:55:57 +0000</pubDate></item><item><title>#7 KKKKhazix/khazix-skills (+175 stars)</title><link>https://github.com/KKKKhazix/khazix-skills</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;KKKKhazix/khazix-skills&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents&lt;/p&gt;
+&lt;p&gt;⭐ 23,380 | +175 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/KKKKhazix/khazix-skills#2026-12-11</guid><pubDate>Fri, 11 Dec 2026 15:55:57 +0000</pubDate></item><item><title>#8 XiaomingX/ai-money-maker-handbook (+1,312 stars)</title><link>https://github.com/XiaomingX/ai-money-maker-handbook</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;XiaomingX/ai-money-maker-handbook&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.&lt;/p&gt;
+&lt;p&gt;⭐ 11,945 | +1,312 today | 🔧 CSS&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/XiaomingX/ai-money-maker-handbook#2026-12-11</guid><pubDate>Fri, 11 Dec 2026 15:55:57 +0000</pubDate></item><item><title>#9 zed-industries/gpui (+1,078 stars)</title><link>https://github.com/zed-industries/gpui</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;zed-industries/gpui&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀&lt;/p&gt;
+&lt;p&gt;⭐ 5,201 | +1,078 today | 🔧 Rust&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/zed-industries/gpui#2026-12-11</guid><pubDate>Fri, 11 Dec 2026 15:55:57 +0000</pubDate></item><item><title>#10 xtool-org/xtool (+531 stars)</title><link>https://github.com/xtool-org/xtool</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;xtool-org/xtool&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.&lt;/p&gt;
+&lt;p&gt;⭐ 17,279 | +531 today | 🔧 Swift&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/xtool-org/xtool#2026-12-11</guid><pubDate>Fri, 11 Dec 2026 15:55:57 +0000</pubDate></item></channel></rss>
