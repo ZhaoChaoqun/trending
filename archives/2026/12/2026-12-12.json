@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-12",
+  "updated_at": "2026-12-12 15:11:14",
+  "count": 12,
+  "rankings": [
+    {
+      "name": "mksglu/context-mode",
+      "rank": 1,
+      "stars": "37,528",
+      "stars_today": "1,273",
+      "language": "JavaScript",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+    },
+    {
+      "name": "langbot-app/LangBot",
+      "rank": 2,
+      "stars": "23,650",
+      "stars_today": "926",
+      "language": "Python",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
+    },
+    {
+      "name": "BaaRai/ARTEX",
+      "rank": 3,
+      "stars": "38,712",
+      "stars_today": "1,501",
+      "language": "Go",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
+    },
+    {
+      "name": "cloudflare/security-audit-skill",
+      "rank": 4,
+      "stars": "85,948",
+      "stars_today": "1,418",
+      "language": "JavaScript",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "rank": 5,
+      "stars": "93,293",
+      "stars_today": "608",
+      "language": "TypeScript",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+    },
+    {
+      "name": "DietrichGebert/ponytail",
+      "rank": 6,
+      "stars": "210,126",
+      "stars_today": "1,110",
+      "language": "JavaScript",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
+    },
+    {
+      "name": "zed-industries/gpui",
+      "rank": 7,
+      "stars": "5,771",
+      "stars_today": "648",
+      "language": "Rust",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀"
+    },
+    {
+      "name": "CopilotKit/OpenBot",
+      "rank": 8,
+      "stars": "15,369",
+      "stars_today": "223",
+      "language": "TypeScript",
+      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool."
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "rank": 9,
+      "stars": "270,918",
+      "stars_today": "336",
+      "language": "Python",
+      "description": "The agent that grows with you"
+    },
+    {
+      "name": "twobirdsfly/Hentai-Park",
+      "rank": 10,
+      "stars": "9,344",
+      "stars_today": "1,638",
+      "language": "TypeScript",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
+    },
+    {
+      "name": "weave-os/router",
+      "rank": 11,
+      "stars": "6,183",
+      "stars_today": "293",
+      "language": "Go",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change."
+    },
+    {
+      "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "rank": 12,
+      "stars": "2,155",
+      "stars_today": "108",
+      "language": "Lua",
+      "description": ""
+    }
+  ]
+}
