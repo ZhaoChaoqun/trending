@@ -1,72 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GitHub Trending 每日热榜</title><link>https://github.com/trending</link><description>每日追踪 GitHub Trending 热门项目，AI 智能解读</description><language>zh-CN</language><pubDate>Sun, 13 Dec 2026 13:58:49 +0000</pubDate><lastBuildDate>Sun, 13 Dec 2026 13:58:49 +0000</lastBuildDate><item><title>#1 mksglu/context-mode (+1,067 stars)</title><link>https://github.com/mksglu/context-mode</link><description>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GitHub Trending 每日热榜</title><link>https://github.com/trending</link><description>每日追踪 GitHub Trending 热门项目，AI 智能解读</description><language>zh-CN</language><pubDate>Mon, 14 Dec 2026 15:00:51 +0000</pubDate><lastBuildDate>Mon, 14 Dec 2026 15:00:51 +0000</lastBuildDate><item><title>#1 heygen-com/hyperframes (+2,731 stars)</title><link>https://github.com/heygen-com/hyperframes</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;heygen-com/hyperframes&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.&lt;/p&gt;
+&lt;p&gt;⭐ 103,101 | +2,731 today | 🔧 TypeScript&lt;/p&gt;
+&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/heygen-com/hyperframes#2026-12-14</guid><pubDate>Mon, 14 Dec 2026 15:00:51 +0000</pubDate></item><item><title>#2 mksglu/context-mode (+1,524 stars)</title><link>https://github.com/mksglu/context-mode</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;mksglu/context-mode&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.&lt;/p&gt;
-&lt;p&gt;⭐ 38,504 | +1,067 today | 🔧 JavaScript&lt;/p&gt;
+&lt;p&gt;⭐ 40,003 | +1,524 today | 🔧 JavaScript&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/mksglu/context-mode#2026-12-13</guid><pubDate>Sun, 13 Dec 2026 13:58:49 +0000</pubDate></item><item><title>#2 DietrichGebert/ponytail (+1,323 stars)</title><link>https://github.com/DietrichGebert/ponytail</link><description>
+</description><guid isPermaLink="false">https://github.com/mksglu/context-mode#2026-12-14</guid><pubDate>Mon, 14 Dec 2026 15:00:51 +0000</pubDate></item><item><title>#3 Alishahryar1/free-claude-code (+500 stars)</title><link>https://github.com/Alishahryar1/free-claude-code</link><description>
 &lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;DietrichGebert/ponytail&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.&lt;/p&gt;
-&lt;p&gt;⭐ 211,361 | +1,323 today | 🔧 JavaScript&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Alishahryar1/free-claude-code&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)&lt;/p&gt;
+&lt;p&gt;⭐ 79,726 | +500 today | 🔧 Python&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/DietrichGebert/ponytail#2026-12-13</guid><pubDate>Sun, 13 Dec 2026 13:58:49 +0000</pubDate></item><item><title>#3 cloudflare/security-audit-skill (+835 stars)</title><link>https://github.com/cloudflare/security-audit-skill</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;cloudflare/security-audit-skill&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings&lt;/p&gt;
-&lt;p&gt;⭐ 86,700 | +835 today | 🔧 JavaScript&lt;/p&gt;
-&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/cloudflare/security-audit-skill#2026-12-13</guid><pubDate>Sun, 13 Dec 2026 13:58:49 +0000</pubDate></item><item><title>#4 koala73/worldmonitor (+606 stars)</title><link>https://github.com/koala73/worldmonitor</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;koala73/worldmonitor&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.&lt;/p&gt;
-&lt;p&gt;⭐ 93,861 | +606 today | 🔧 TypeScript&lt;/p&gt;
-&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/koala73/worldmonitor#2026-12-13</guid><pubDate>Sun, 13 Dec 2026 13:58:49 +0000</pubDate></item><item><title>#5 NousResearch/hermes-agent (+579 stars)</title><link>https://github.com/NousResearch/hermes-agent</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;NousResearch/hermes-agent&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;The agent that grows with you&lt;/p&gt;
-&lt;p&gt;⭐ 271,419 | +579 today | 🔧 Python&lt;/p&gt;
-&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/NousResearch/hermes-agent#2026-12-13</guid><pubDate>Sun, 13 Dec 2026 13:58:49 +0000</pubDate></item><item><title>#6 twobirdsfly/Hentai-Park (+1,651 stars)</title><link>https://github.com/twobirdsfly/Hentai-Park</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;twobirdsfly/Hentai-Park&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls&lt;/p&gt;
-&lt;p&gt;⭐ 10,906 | +1,651 today | 🔧 TypeScript&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/twobirdsfly/Hentai-Park#2026-12-13</guid><pubDate>Sun, 13 Dec 2026 13:58:49 +0000</pubDate></item><item><title>#7 KeygraphHQ/shannon (+78 stars)</title><link>https://github.com/KeygraphHQ/shannon</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;KeygraphHQ/shannon&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.&lt;/p&gt;
-&lt;p&gt;⭐ 53,151 | +78 today | 🔧 TypeScript&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/KeygraphHQ/shannon#2026-12-13</guid><pubDate>Sun, 13 Dec 2026 13:58:49 +0000</pubDate></item><item><title>#8 AlexsJones/llmfit (+193 stars)</title><link>https://github.com/AlexsJones/llmfit</link><description>
+</description><guid isPermaLink="false">https://github.com/Alishahryar1/free-claude-code#2026-12-14</guid><pubDate>Mon, 14 Dec 2026 15:00:51 +0000</pubDate></item><item><title>#4 AlexsJones/llmfit (+553 stars)</title><link>https://github.com/AlexsJones/llmfit</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;AlexsJones/llmfit&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Hundreds of models &amp; providers. One command to find what runs on your hardware.&lt;/p&gt;
-&lt;p&gt;⭐ 40,021 | +193 today | 🔧 Rust&lt;/p&gt;
+&lt;p&gt;⭐ 40,594 | +553 today | 🔧 Rust&lt;/p&gt;
+&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/AlexsJones/llmfit#2026-12-14</guid><pubDate>Mon, 14 Dec 2026 15:00:51 +0000</pubDate></item><item><title>#5 KeygraphHQ/shannon (+672 stars)</title><link>https://github.com/KeygraphHQ/shannon</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;KeygraphHQ/shannon&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.&lt;/p&gt;
+&lt;p&gt;⭐ 53,853 | +672 today | 🔧 TypeScript&lt;/p&gt;
+&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/KeygraphHQ/shannon#2026-12-14</guid><pubDate>Mon, 14 Dec 2026 15:00:51 +0000</pubDate></item><item><title>#6 NousResearch/hermes-agent (+676 stars)</title><link>https://github.com/NousResearch/hermes-agent</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;NousResearch/hermes-agent&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The agent that grows with you&lt;/p&gt;
+&lt;p&gt;⭐ 272,061 | +676 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/NousResearch/hermes-agent#2026-12-14</guid><pubDate>Mon, 14 Dec 2026 15:00:51 +0000</pubDate></item><item><title>#7 abhinavxd/libredesk (+773 stars)</title><link>https://github.com/abhinavxd/libredesk</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;abhinavxd/libredesk&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.&lt;/p&gt;
+&lt;p&gt;⭐ 4,711 | +773 today | 🔧 Go&lt;/p&gt;
 &lt;p&gt;推荐指数: 8/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/AlexsJones/llmfit#2026-12-13</guid><pubDate>Sun, 13 Dec 2026 13:58:49 +0000</pubDate></item><item><title>#9 shiyu-coder/Kronos (+65 stars)</title><link>https://github.com/shiyu-coder/Kronos</link><description>
+</description><guid isPermaLink="false">https://github.com/abhinavxd/libredesk#2026-12-14</guid><pubDate>Mon, 14 Dec 2026 15:00:51 +0000</pubDate></item><item><title>#8 twobirdsfly/Hentai-Park (+3,388 stars)</title><link>https://github.com/twobirdsfly/Hentai-Park</link><description>
 &lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;shiyu-coder/Kronos&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Kronos: A Foundation Model for the Language of Financial Markets&lt;/p&gt;
-&lt;p&gt;⭐ 48,912 | +65 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;twobirdsfly/Hentai-Park&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls&lt;/p&gt;
+&lt;p&gt;⭐ 14,441 | +3,388 today | 🔧 TypeScript&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/twobirdsfly/Hentai-Park#2026-12-14</guid><pubDate>Mon, 14 Dec 2026 15:00:51 +0000</pubDate></item><item><title>#9 Genymobile/scrcpy (+165 stars)</title><link>https://github.com/Genymobile/scrcpy</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;Genymobile/scrcpy&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Display and control your Android device&lt;/p&gt;
+&lt;p&gt;⭐ 157,569 | +165 today | 🔧 C&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/Genymobile/scrcpy#2026-12-14</guid><pubDate>Mon, 14 Dec 2026 15:00:51 +0000</pubDate></item><item><title>#10 horizon-rust/horizon (+131 stars)</title><link>https://github.com/horizon-rust/horizon</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;horizon-rust/horizon&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Minecraft 26.3 rewritten in Rust.&lt;/p&gt;
+&lt;p&gt;⭐ 12,430 | +131 today | 🔧 Rust&lt;/p&gt;
 &lt;p&gt;推荐指数: 7/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/shiyu-coder/Kronos#2026-12-13</guid><pubDate>Sun, 13 Dec 2026 13:58:49 +0000</pubDate></item><item><title>#10 antoniaci/blackbird (+61 stars)</title><link>https://github.com/antoniaci/blackbird</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;antoniaci/blackbird&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;An OSINT tool to search for accounts by username and email in social networks.&lt;/p&gt;
-&lt;p&gt;⭐ 10,604 | +61 today | 🔧 Python&lt;/p&gt;
-&lt;p&gt;推荐指数: 7/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/antoniaci/blackbird#2026-12-13</guid><pubDate>Sun, 13 Dec 2026 13:58:49 +0000</pubDate></item></channel></rss>
+</description><guid isPermaLink="false">https://github.com/horizon-rust/horizon#2026-12-14</guid><pubDate>Mon, 14 Dec 2026 15:00:51 +0000</pubDate></item></channel></rss>
