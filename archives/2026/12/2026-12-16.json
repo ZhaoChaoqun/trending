@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16 11:58:23",
+  "count": 12,
+  "rankings": [
+    {
+      "name": "heygen-com/hyperframes",
+      "rank": 1,
+      "stars": "107,798",
+      "stars_today": "2,126",
+      "language": "TypeScript",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+    },
+    {
+      "name": "mattpocock/skills",
+      "rank": 2,
+      "stars": "348,976",
+      "stars_today": "1,313",
+      "language": "Shell",
+      "description": "Skills for Real Engineers. Straight from my .agents directory."
+    },
+    {
+      "name": "openai/plugins",
+      "rank": 3,
+      "stars": "9,492",
+      "stars_today": "621",
+      "language": "JavaScript",
+      "description": "OpenAI Plugins"
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "rank": 4,
+      "stars": "70,675",
+      "stars_today": "160",
+      "language": "HTML",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect"
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "rank": 5,
+      "stars": "17,164",
+      "stars_today": "2,615",
+      "language": "Python",
+      "description": "Autonomous Hacking Agent for Red Team"
+    },
+    {
+      "name": "horizon-rust/horizon",
+      "rank": 6,
+      "stars": "14,469",
+      "stars_today": "1,040",
+      "language": "Rust",
+      "description": "Minecraft 26.3 rewritten in Rust."
+    },
+    {
+      "name": "danieldaeschle/rusty-teams",
+      "rank": 7,
+      "stars": "2,234",
+      "stars_today": "830",
+      "language": "Rust",
+      "description": "A fast, native Microsoft Teams chat client."
+    },
+    {
+      "name": "Zaneris/passenger",
+      "rank": 8,
+      "stars": "1,663",
+      "stars_today": "521",
+      "language": "C#",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents."
+    },
+    {
+      "name": "jamwithai/production-agentic-rag-course",
+      "rank": 9,
+      "stars": "10,687",
+      "stars_today": "170",
+      "language": "Python",
+      "description": ""
+    },
+    {
+      "name": "aquasecurity/trivy",
+      "rank": 10,
+      "stars": "40,301",
+      "stars_today": "48",
+      "language": "Go",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
+    },
+    {
+      "name": "gofiber/fiber",
+      "rank": 11,
+      "stars": "40,464",
+      "stars_today": "27",
+      "language": "Go",
+      "description": "⚡️ Express inspired web framework written in Go"
+    },
+    {
+      "name": "vllm-project/vllm-ascend",
+      "rank": 12,
+      "stars": "3,294",
+      "stars_today": "6",
+      "language": "Python",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend"
+    }
+  ]
+}
