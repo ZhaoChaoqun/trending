@@ -1,72 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GitHub Trending 每日热榜</title><link>https://github.com/trending</link><description>每日追踪 GitHub Trending 热门项目，AI 智能解读</description><language>zh-CN</language><pubDate>Wed, 16 Dec 2026 11:58:23 +0000</pubDate><lastBuildDate>Wed, 16 Dec 2026 11:58:23 +0000</lastBuildDate><item><title>#1 heygen-com/hyperframes (+2,126 stars)</title><link>https://github.com/heygen-com/hyperframes</link><description>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GitHub Trending 每日热榜</title><link>https://github.com/trending</link><description>每日追踪 GitHub Trending 热门项目，AI 智能解读</description><language>zh-CN</language><pubDate>Thu, 17 Dec 2026 06:45:22 +0000</pubDate><lastBuildDate>Thu, 17 Dec 2026 06:45:22 +0000</lastBuildDate><item><title>#1 heygen-com/hyperframes (+2,118 stars)</title><link>https://github.com/heygen-com/hyperframes</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;heygen-com/hyperframes&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.&lt;/p&gt;
-&lt;p&gt;⭐ 107,798 | +2,126 today | 🔧 TypeScript&lt;/p&gt;
+&lt;p&gt;⭐ 109,020 | +2,118 today | 🔧 TypeScript&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/heygen-com/hyperframes#2026-12-16</guid><pubDate>Wed, 16 Dec 2026 11:58:23 +0000</pubDate></item><item><title>#2 mattpocock/skills (+1,313 stars)</title><link>https://github.com/mattpocock/skills</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;mattpocock/skills&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Skills for Real Engineers. Straight from my .agents directory.&lt;/p&gt;
-&lt;p&gt;⭐ 348,976 | +1,313 today | 🔧 Shell&lt;/p&gt;
-&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/mattpocock/skills#2026-12-16</guid><pubDate>Wed, 16 Dec 2026 11:58:23 +0000</pubDate></item><item><title>#3 openai/plugins (+621 stars)</title><link>https://github.com/openai/plugins</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;openai/plugins&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;OpenAI Plugins&lt;/p&gt;
-&lt;p&gt;⭐ 9,492 | +621 today | 🔧 JavaScript&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/openai/plugins#2026-12-16</guid><pubDate>Wed, 16 Dec 2026 11:58:23 +0000</pubDate></item><item><title>#4 shanraisshan/claude-code-best-practice (+160 stars)</title><link>https://github.com/shanraisshan/claude-code-best-practice</link><description>
+</description><guid isPermaLink="false">https://github.com/heygen-com/hyperframes#2026-12-17</guid><pubDate>Thu, 17 Dec 2026 06:45:22 +0000</pubDate></item><item><title>#2 shanraisshan/claude-code-best-practice (+753 stars)</title><link>https://github.com/shanraisshan/claude-code-best-practice</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;shanraisshan/claude-code-best-practice&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;from vibe coding to agentic engineering - practice makes claude perfect&lt;/p&gt;
-&lt;p&gt;⭐ 70,675 | +160 today | 🔧 HTML&lt;/p&gt;
+&lt;p&gt;⭐ 71,638 | +753 today | 🔧 HTML&lt;/p&gt;
+&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/shanraisshan/claude-code-best-practice#2026-12-17</guid><pubDate>Thu, 17 Dec 2026 06:45:22 +0000</pubDate></item><item><title>#3 mattpocock/skills (+1,313 stars)</title><link>https://github.com/mattpocock/skills</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;mattpocock/skills&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Skills for Real Engineers. Straight from my .agents directory.&lt;/p&gt;
+&lt;p&gt;⭐ 349,967 | +1,313 today | 🔧 Shell&lt;/p&gt;
+&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/mattpocock/skills#2026-12-17</guid><pubDate>Thu, 17 Dec 2026 06:45:22 +0000</pubDate></item><item><title>#4 openai/plugins (+620 stars)</title><link>https://github.com/openai/plugins</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;openai/plugins&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;OpenAI Plugins&lt;/p&gt;
+&lt;p&gt;⭐ 10,437 | +620 today | 🔧 JavaScript&lt;/p&gt;
 &lt;p&gt;推荐指数: 8/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/shanraisshan/claude-code-best-practice#2026-12-16</guid><pubDate>Wed, 16 Dec 2026 11:58:23 +0000</pubDate></item><item><title>#5 BitterSecurity/Decepticon (+2,615 stars)</title><link>https://github.com/BitterSecurity/Decepticon</link><description>
+</description><guid isPermaLink="false">https://github.com/openai/plugins#2026-12-17</guid><pubDate>Thu, 17 Dec 2026 06:45:22 +0000</pubDate></item><item><title>#5 BitterSecurity/Decepticon (+2,614 stars)</title><link>https://github.com/BitterSecurity/Decepticon</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;BitterSecurity/Decepticon&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Autonomous Hacking Agent for Red Team&lt;/p&gt;
-&lt;p&gt;⭐ 17,164 | +2,615 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;⭐ 18,279 | +2,614 today | 🔧 Python&lt;/p&gt;
 &lt;p&gt;推荐指数: 8/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/BitterSecurity/Decepticon#2026-12-16</guid><pubDate>Wed, 16 Dec 2026 11:58:23 +0000</pubDate></item><item><title>#6 horizon-rust/horizon (+1,040 stars)</title><link>https://github.com/horizon-rust/horizon</link><description>
+</description><guid isPermaLink="false">https://github.com/BitterSecurity/Decepticon#2026-12-17</guid><pubDate>Thu, 17 Dec 2026 06:45:22 +0000</pubDate></item><item><title>#6 horizon-rust/horizon (+1,040 stars)</title><link>https://github.com/horizon-rust/horizon</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;horizon-rust/horizon&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Minecraft 26.3 rewritten in Rust.&lt;/p&gt;
-&lt;p&gt;⭐ 14,469 | +1,040 today | 🔧 Rust&lt;/p&gt;
+&lt;p&gt;⭐ 14,956 | +1,040 today | 🔧 Rust&lt;/p&gt;
 &lt;p&gt;推荐指数: 8/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/horizon-rust/horizon#2026-12-16</guid><pubDate>Wed, 16 Dec 2026 11:58:23 +0000</pubDate></item><item><title>#7 danieldaeschle/rusty-teams (+830 stars)</title><link>https://github.com/danieldaeschle/rusty-teams</link><description>
+</description><guid isPermaLink="false">https://github.com/horizon-rust/horizon#2026-12-17</guid><pubDate>Thu, 17 Dec 2026 06:45:22 +0000</pubDate></item><item><title>#7 danieldaeschle/rusty-teams (+825 stars)</title><link>https://github.com/danieldaeschle/rusty-teams</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;danieldaeschle/rusty-teams&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;A fast, native Microsoft Teams chat client.&lt;/p&gt;
-&lt;p&gt;⭐ 2,234 | +830 today | 🔧 Rust&lt;/p&gt;
+&lt;p&gt;⭐ 2,742 | +825 today | 🔧 Rust&lt;/p&gt;
 &lt;p&gt;推荐指数: 7/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/danieldaeschle/rusty-teams#2026-12-16</guid><pubDate>Wed, 16 Dec 2026 11:58:23 +0000</pubDate></item><item><title>#8 Zaneris/passenger (+521 stars)</title><link>https://github.com/Zaneris/passenger</link><description>
+</description><guid isPermaLink="false">https://github.com/danieldaeschle/rusty-teams#2026-12-17</guid><pubDate>Thu, 17 Dec 2026 06:45:22 +0000</pubDate></item><item><title>#8 Zaneris/passenger (+523 stars)</title><link>https://github.com/Zaneris/passenger</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;Zaneris/passenger&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.&lt;/p&gt;
-&lt;p&gt;⭐ 1,663 | +521 today | 🔧 C#&lt;/p&gt;
+&lt;p&gt;⭐ 1,973 | +523 today | 🔧 C#&lt;/p&gt;
 &lt;p&gt;推荐指数: 7/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/Zaneris/passenger#2026-12-16</guid><pubDate>Wed, 16 Dec 2026 11:58:23 +0000</pubDate></item><item><title>#9 jamwithai/production-agentic-rag-course (+170 stars)</title><link>https://github.com/jamwithai/production-agentic-rag-course</link><description>
+</description><guid isPermaLink="false">https://github.com/Zaneris/passenger#2026-12-17</guid><pubDate>Thu, 17 Dec 2026 06:45:22 +0000</pubDate></item><item><title>#9 jamwithai/production-agentic-rag-course (+173 stars)</title><link>https://github.com/jamwithai/production-agentic-rag-course</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;jamwithai/production-agentic-rag-course&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;
-&lt;p&gt;⭐ 10,687 | +170 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;⭐ 11,034 | +173 today | 🔧 Python&lt;/p&gt;
 &lt;p&gt;推荐指数: 7/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/jamwithai/production-agentic-rag-course#2026-12-16</guid><pubDate>Wed, 16 Dec 2026 11:58:23 +0000</pubDate></item><item><title>#10 aquasecurity/trivy (+48 stars)</title><link>https://github.com/aquasecurity/trivy</link><description>
+</description><guid isPermaLink="false">https://github.com/jamwithai/production-agentic-rag-course#2026-12-17</guid><pubDate>Thu, 17 Dec 2026 06:45:22 +0000</pubDate></item><item><title>#10 aquasecurity/trivy (+48 stars)</title><link>https://github.com/aquasecurity/trivy</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;aquasecurity/trivy&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more&lt;/p&gt;
-&lt;p&gt;⭐ 40,301 | +48 today | 🔧 Go&lt;/p&gt;
+&lt;p&gt;⭐ 40,582 | +48 today | 🔧 Go&lt;/p&gt;
 &lt;p&gt;推荐指数: 7/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/aquasecurity/trivy#2026-12-16</guid><pubDate>Wed, 16 Dec 2026 11:58:23 +0000</pubDate></item></channel></rss>
+</description><guid isPermaLink="false">https://github.com/aquasecurity/trivy#2026-12-17</guid><pubDate>Thu, 17 Dec 2026 06:45:22 +0000</pubDate></item></channel></rss>
