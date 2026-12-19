@@ -1,72 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GitHub Trending 每日热榜</title><link>https://github.com/trending</link><description>每日追踪 GitHub Trending 热门项目，AI 智能解读</description><language>zh-CN</language><pubDate>Fri, 18 Dec 2026 06:00:16 +0000</pubDate><lastBuildDate>Fri, 18 Dec 2026 06:00:16 +0000</lastBuildDate><item><title>#1 mattpocock/skills (+1,347 stars)</title><link>https://github.com/mattpocock/skills</link><description>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GitHub Trending 每日热榜</title><link>https://github.com/trending</link><description>每日追踪 GitHub Trending 热门项目，AI 智能解读</description><language>zh-CN</language><pubDate>Sat, 19 Dec 2026 05:49:19 +0000</pubDate><lastBuildDate>Sat, 19 Dec 2026 05:49:19 +0000</lastBuildDate><item><title>#1 mattpocock/skills (+1,243 stars)</title><link>https://github.com/mattpocock/skills</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;mattpocock/skills&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Skills for Real Engineers. Straight from my .agents directory.&lt;/p&gt;
-&lt;p&gt;⭐ 351,135 | +1,347 today | 🔧 Shell&lt;/p&gt;
+&lt;p&gt;⭐ 352,253 | +1,243 today | 🔧 Shell&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/mattpocock/skills#2026-12-18</guid><pubDate>Fri, 18 Dec 2026 06:00:16 +0000</pubDate></item><item><title>#2 shanraisshan/claude-code-best-practice (+1,265 stars)</title><link>https://github.com/shanraisshan/claude-code-best-practice</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;shanraisshan/claude-code-best-practice&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;from vibe coding to agentic engineering - practice makes claude perfect&lt;/p&gt;
-&lt;p&gt;⭐ 72,784 | +1,265 today | 🔧 HTML&lt;/p&gt;
-&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/shanraisshan/claude-code-best-practice#2026-12-18</guid><pubDate>Fri, 18 Dec 2026 06:00:16 +0000</pubDate></item><item><title>#3 obra/superpowers (+571 stars)</title><link>https://github.com/obra/superpowers</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;obra/superpowers&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;An agentic skills framework &amp; software development methodology that works.&lt;/p&gt;
-&lt;p&gt;⭐ 339,932 | +571 today | 🔧 Shell&lt;/p&gt;
-&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/obra/superpowers#2026-12-18</guid><pubDate>Fri, 18 Dec 2026 06:00:16 +0000</pubDate></item><item><title>#4 openai/plugins (+1,248 stars)</title><link>https://github.com/openai/plugins</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;openai/plugins&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;OpenAI Plugins&lt;/p&gt;
-&lt;p&gt;⭐ 11,516 | +1,248 today | 🔧 JavaScript&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/openai/plugins#2026-12-18</guid><pubDate>Fri, 18 Dec 2026 06:00:16 +0000</pubDate></item><item><title>#5 gofiber/fiber (+385 stars)</title><link>https://github.com/gofiber/fiber</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;gofiber/fiber&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;⚡️ Express inspired web framework written in Go&lt;/p&gt;
-&lt;p&gt;⭐ 41,027 | +385 today | 🔧 Go&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/gofiber/fiber#2026-12-18</guid><pubDate>Fri, 18 Dec 2026 06:00:16 +0000</pubDate></item><item><title>#6 commaai/openpilot (+218 stars)</title><link>https://github.com/commaai/openpilot</link><description>
+</description><guid isPermaLink="false">https://github.com/mattpocock/skills#2026-12-19</guid><pubDate>Sat, 19 Dec 2026 05:49:19 +0000</pubDate></item><item><title>#2 commaai/openpilot (+719 stars)</title><link>https://github.com/commaai/openpilot</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;commaai/openpilot&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.&lt;/p&gt;
-&lt;p&gt;⭐ 65,493 | +218 today | 🔧 Python&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+&lt;p&gt;⭐ 65,899 | +719 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/commaai/openpilot#2026-12-18</guid><pubDate>Fri, 18 Dec 2026 06:00:16 +0000</pubDate></item><item><title>#7 aquasecurity/trivy (+369 stars)</title><link>https://github.com/aquasecurity/trivy</link><description>
+</description><guid isPermaLink="false">https://github.com/commaai/openpilot#2026-12-19</guid><pubDate>Sat, 19 Dec 2026 05:49:19 +0000</pubDate></item><item><title>#3 shanraisshan/claude-code-best-practice (+1,184 stars)</title><link>https://github.com/shanraisshan/claude-code-best-practice</link><description>
 &lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;aquasecurity/trivy&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more&lt;/p&gt;
-&lt;p&gt;⭐ 40,888 | +369 today | 🔧 Go&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;shanraisshan/claude-code-best-practice&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;from vibe coding to agentic engineering - practice makes claude perfect&lt;/p&gt;
+&lt;p&gt;⭐ 73,733 | +1,184 today | 🔧 HTML&lt;/p&gt;
+&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/aquasecurity/trivy#2026-12-18</guid><pubDate>Fri, 18 Dec 2026 06:00:16 +0000</pubDate></item><item><title>#8 BitterSecurity/Decepticon (+1,419 stars)</title><link>https://github.com/BitterSecurity/Decepticon</link><description>
+</description><guid isPermaLink="false">https://github.com/shanraisshan/claude-code-best-practice#2026-12-19</guid><pubDate>Sat, 19 Dec 2026 05:49:19 +0000</pubDate></item><item><title>#4 obra/superpowers (+712 stars)</title><link>https://github.com/obra/superpowers</link><description>
 &lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;BitterSecurity/Decepticon&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Autonomous Hacking Agent for Red Team&lt;/p&gt;
-&lt;p&gt;⭐ 19,396 | +1,419 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;obra/superpowers&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;An agentic skills framework &amp; software development methodology that works.&lt;/p&gt;
+&lt;p&gt;⭐ 340,529 | +712 today | 🔧 Shell&lt;/p&gt;
+&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/obra/superpowers#2026-12-19</guid><pubDate>Sat, 19 Dec 2026 05:49:19 +0000</pubDate></item><item><title>#5 openai/plugins (+1,136 stars)</title><link>https://github.com/openai/plugins</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;openai/plugins&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;OpenAI Plugins&lt;/p&gt;
+&lt;p&gt;⭐ 12,083 | +1,136 today | 🔧 JavaScript&lt;/p&gt;
 &lt;p&gt;推荐指数: 8/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/BitterSecurity/Decepticon#2026-12-18</guid><pubDate>Fri, 18 Dec 2026 06:00:16 +0000</pubDate></item><item><title>#9 google-gemini/gemini-skills (+265 stars)</title><link>https://github.com/google-gemini/gemini-skills</link><description>
+</description><guid isPermaLink="false">https://github.com/openai/plugins#2026-12-19</guid><pubDate>Sat, 19 Dec 2026 05:49:19 +0000</pubDate></item><item><title>#6 google-gemini/gemini-skills (+718 stars)</title><link>https://github.com/google-gemini/gemini-skills</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;google-gemini/gemini-skills&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Skills for the Gemini API, SDK and model/agent interactions&lt;/p&gt;
-&lt;p&gt;⭐ 6,154 | +265 today | 🔧 Python&lt;/p&gt;
-&lt;p&gt;推荐指数: 7/10&lt;/p&gt;
+&lt;p&gt;⭐ 6,667 | +718 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/google-gemini/gemini-skills#2026-12-18</guid><pubDate>Fri, 18 Dec 2026 06:00:16 +0000</pubDate></item><item><title>#10 danieldaeschle/rusty-teams (+670 stars)</title><link>https://github.com/danieldaeschle/rusty-teams</link><description>
+</description><guid isPermaLink="false">https://github.com/google-gemini/gemini-skills#2026-12-19</guid><pubDate>Sat, 19 Dec 2026 05:49:19 +0000</pubDate></item><item><title>#7 aquasecurity/trivy (+323 stars)</title><link>https://github.com/aquasecurity/trivy</link><description>
 &lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;danieldaeschle/rusty-teams&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;A fast, native Microsoft Teams chat client.&lt;/p&gt;
-&lt;p&gt;⭐ 3,122 | +670 today | 🔧 Rust&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;aquasecurity/trivy&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more&lt;/p&gt;
+&lt;p&gt;⭐ 41,147 | +323 today | 🔧 Go&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/aquasecurity/trivy#2026-12-19</guid><pubDate>Sat, 19 Dec 2026 05:49:19 +0000</pubDate></item><item><title>#8 Leonxlnx/cinetic (+677 stars)</title><link>https://github.com/Leonxlnx/cinetic</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;Leonxlnx/cinetic&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Cinematic launch films and motion design from code, directed by your coding agent.&lt;/p&gt;
+&lt;p&gt;⭐ 4,255 | +677 today | 🔧 TypeScript&lt;/p&gt;
 &lt;p&gt;推荐指数: 7/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/danieldaeschle/rusty-teams#2026-12-18</guid><pubDate>Fri, 18 Dec 2026 06:00:16 +0000</pubDate></item></channel></rss>
+</description><guid isPermaLink="false">https://github.com/Leonxlnx/cinetic#2026-12-19</guid><pubDate>Sat, 19 Dec 2026 05:49:19 +0000</pubDate></item><item><title>#9 php/php-src (+24 stars)</title><link>https://github.com/php/php-src</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;php/php-src&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The PHP Interpreter&lt;/p&gt;
+&lt;p&gt;⭐ 42,005 | +24 today | 🔧 C&lt;/p&gt;
+&lt;p&gt;推荐指数: 6/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/php/php-src#2026-12-19</guid><pubDate>Sat, 19 Dec 2026 05:49:19 +0000</pubDate></item><item><title>#10 unitycatalog/unitycatalog (+68 stars)</title><link>https://github.com/unitycatalog/unitycatalog</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;unitycatalog/unitycatalog&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Open, Multi-modal Catalog for Data &amp; AI&lt;/p&gt;
+&lt;p&gt;⭐ 4,096 | +68 today | 🔧 Java&lt;/p&gt;
+&lt;p&gt;推荐指数: 6/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/unitycatalog/unitycatalog#2026-12-19</guid><pubDate>Sat, 19 Dec 2026 05:49:19 +0000</pubDate></item></channel></rss>
