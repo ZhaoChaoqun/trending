@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20 05:46:24",
+  "count": 14,
+  "rankings": [
+    {
+      "name": "mattpocock/skills",
+      "rank": 1,
+      "stars": "353,211",
+      "stars_today": "1,170",
+      "language": "Shell",
+      "description": "Skills for Real Engineers. Straight from my .agents directory."
+    },
+    {
+      "name": "commaai/openpilot",
+      "rank": 2,
+      "stars": "66,263",
+      "stars_today": "382",
+      "language": "Python",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "rank": 3,
+      "stars": "5,588",
+      "stars_today": "1,319",
+      "language": "TypeScript",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent."
+    },
+    {
+      "name": "fastrepl/anarlog",
+      "rank": 4,
+      "stars": "11,192",
+      "stars_today": "595",
+      "language": "Rust",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+    },
+    {
+      "name": "immich-app/immich",
+      "rank": 5,
+      "stars": "122,436",
+      "stars_today": "165",
+      "language": "TypeScript",
+      "description": "High performance self-hosted photo and video management solution."
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "rank": 6,
+      "stars": "7,192",
+      "stars_today": "464",
+      "language": "Python",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions"
+    },
+    {
+      "name": "google/GNM",
+      "rank": 7,
+      "stars": "3,183",
+      "stars_today": "351",
+      "language": "Python",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
+    },
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "rank": 8,
+      "stars": "52,269",
+      "stars_today": "91",
+      "language": "Python",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
+    },
+    {
+      "name": "NVIDIA/physicsnemo",
+      "rank": 9,
+      "stars": "4,177",
+      "stars_today": "304",
+      "language": "Python",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models"
+    },
+    {
+      "name": "antirez/ds4",
+      "rank": 10,
+      "stars": "24,904",
+      "stars_today": "77",
+      "language": "C",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm"
+    },
+    {
+      "name": "0x4m4/hexstrike-ai",
+      "rank": 11,
+      "stars": "15,846",
+      "stars_today": "299",
+      "language": "Python",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities."
+    },
+    {
+      "name": "seemoo-lab/openhaystack",
+      "rank": 12,
+      "stars": "15,039",
+      "stars_today": "128",
+      "language": "Swift",
+      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network."
+    },
+    {
+      "name": "HKUDS/Vibe-Trading",
+      "rank": 13,
+      "stars": "40,818",
+      "stars_today": "78",
+      "language": "Python",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\""
+    },
+    {
+      "name": "HiveForensics-AI/knolo-core",
+      "rank": 14,
+      "stars": "522",
+      "stars_today": "21",
+      "language": "JavaScript",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required."
+    }
+  ]
+}
