@@ -1,0 +1,1691 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Trending - Synapse - 2026-12-23</title>
+    <link rel="icon" href="https://github.githubassets.com/favicons/favicon.svg" type="image/svg+xml">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+
+    <!-- ECharts -->
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "synapse-bg": "#0D1117",
+                        "synapse-card": "#161B22",
+                        "synapse-border": "#30363D",
+                        "electric-cyan": "#00E5FF",
+                        "muted-mint": "#70FFC9",
+                        "glow-amber": "#FFAB00",
+                        "text-main": "#C9D1D9",
+                        "text-muted": "#8B949E",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "mono": ["JetBrains Mono", "monospace"],
+                    },
+                    boxShadow: {
+                        'neon-cyan': '0 0 5px theme("colors.electric-cyan"), 0 0 20px theme("colors.electric-cyan")',
+                        'neon-amber': '0 0 5px theme("colors.glow-amber"), 0 0 10px rgba(255, 171, 0, 0.5)',
+                    }
+                },
+            },
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #0D1117;
+            color: #C9D1D9;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0D1117;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #30363D;
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #00E5FF;
+        }
+
+        .glass-panel {
+            background: rgba(22, 27, 34, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(48, 54, 61, 0.5);
+        }
+
+        .glass-card {
+            background: rgba(13, 17, 23, 0.6);
+            border: 1px solid rgba(48, 54, 61, 0.8);
+        }
+
+        .nav-item-active {
+            background: rgba(0, 229, 255, 0.1);
+            border-left: 3px solid #00E5FF;
+            color: #fff;
+        }
+
+        .pulse-dot {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .feed-item.selected {
+            border-color: rgba(0, 229, 255, 0.3) !important;
+            background: rgba(22, 27, 34, 0.8) !important;
+            box-shadow: 0 0 15px -3px rgba(0, 229, 255, 0.1);
+        }
+
+        .feed-item.selected h3 {
+            color: #00E5FF !important;
+        }
+
+        .feed-item.selected .rank-num {
+            color: #fff !important;
+        }
+    </style>
+</head>
+<body class="h-screen w-full flex overflow-hidden font-display selection:bg-electric-cyan selection:text-black">
+
+    
+    <aside class="w-64 h-full flex flex-col glass-panel border-r border-synapse-border shrink-0 z-20">
+        <!-- Header / Logo -->
+        <div class="h-16 flex items-center px-6 border-b border-synapse-border">
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-electric-cyan to-blue-600 flex items-center justify-center shadow-neon-cyan">
+                    <span class="material-symbols-outlined text-black font-bold" style="font-size: 20px;">trending_up</span>
+                </div>
+                <div>
+                    <h1 class="font-bold text-lg tracking-tight text-white">GitHub<span class="text-electric-cyan">Trending</span></h1>
+                    <p class="text-[10px] text-text-muted font-mono tracking-wider">SYNAPSE v2.0</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="flex-1 overflow-y-auto py-6 flex flex-col gap-2">
+            <div class="px-4 mb-2">
+                <p class="text-xs font-bold text-text-muted uppercase tracking-wider mb-2 px-2">分类</p>
+                <a href="#" class="nav-item-active flex items-center gap-3 px-3 py-2.5 rounded-r-lg transition-colors group" data-filter="all">
+                    <span class="material-symbols-outlined text-electric-cyan">grid_view</span>
+                    <span class="text-sm font-medium">全部热门</span>
+                </a>
+                <a href="#" class="nav-item flex items-center gap-3 px-3 py-2.5 rounded-lg text-text-muted hover:text-white hover:bg-synapse-border/30 transition-colors group border-l-2 border-transparent hover:border-text-muted/50 ml-1" data-filter="AI & ML">
+                    <span class="material-symbols-outlined group-hover:text-muted-mint transition-colors">smart_toy</span>
+                    <span class="text-sm font-medium">AI & ML</span>
+                </a>
+                <a href="#" class="nav-item flex items-center gap-3 px-3 py-2.5 rounded-lg text-text-muted hover:text-white hover:bg-synapse-border/30 transition-colors group border-l-2 border-transparent hover:border-text-muted/50 ml-1" data-filter="Frontend">
+                    <span class="material-symbols-outlined group-hover:text-muted-mint transition-colors">language</span>
+                    <span class="text-sm font-medium">前端开发</span>
+                </a>
+                <a href="#" class="nav-item flex items-center gap-3 px-3 py-2.5 rounded-lg text-text-muted hover:text-white hover:bg-synapse-border/30 transition-colors group border-l-2 border-transparent hover:border-text-muted/50 ml-1" data-filter="System">
+                    <span class="material-symbols-outlined group-hover:text-muted-mint transition-colors">memory</span>
+                    <span class="text-sm font-medium">系统底层</span>
+                </a>
+            </div>
+            <div class="px-4 mt-4">
+                <p class="text-xs font-bold text-text-muted uppercase tracking-wider mb-2 px-2">洞察</p>
+                <a href="#" class="nav-item flex items-center gap-3 px-3 py-2.5 rounded-lg text-text-muted hover:text-white hover:bg-synapse-border/30 transition-colors border-l-2 border-transparent ml-1" data-filter="rising">
+                    <span class="material-symbols-outlined text-muted-mint">rocket_launch</span>
+                    <span class="text-sm font-medium">上升最快</span>
+                </a>
+                <a href="#" class="nav-item flex items-center gap-3 px-3 py-2.5 rounded-lg text-text-muted hover:text-white hover:bg-synapse-border/30 transition-colors border-l-2 border-transparent ml-1" data-filter="new">
+                    <span class="material-symbols-outlined text-glow-amber">new_releases</span>
+                    <span class="text-sm font-medium">今日新上榜</span>
+                </a>
+            </div>
+
+            <!-- Hacker News Section -->
+            <div class="px-4 mt-4">
+                <p class="text-xs font-bold text-text-muted uppercase tracking-wider mb-2 px-2">
+                    <span class="text-glow-amber">Y</span> Hacker News
+                </p>
+                <a href="../../hn.html" class="nav-item flex items-center gap-3 px-3 py-2.5 rounded-lg text-text-muted hover:text-white hover:bg-synapse-border/30 transition-colors border-l-2 border-transparent hover:border-glow-amber/50 ml-1">
+                    <span class="material-symbols-outlined text-glow-amber">local_fire_department</span>
+                    <span class="text-sm font-medium">Top Stories</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="p-4 border-t border-synapse-border">
+            <div class="flex items-center gap-2 text-xs text-text-muted">
+                <span class="w-2 h-2 rounded-full bg-muted-mint pulse-dot"></span>
+                <span class="font-mono">数据已同步</span>
+            </div>
+        </div>
+    </aside>
+    
+
+    <!-- Main Content Area -->
+    <main class="flex-1 flex flex-col h-full overflow-hidden bg-synapse-bg relative">
+        <!-- Top Search Bar -->
+        <header class="h-16 shrink-0 border-b border-synapse-border flex items-center justify-between px-6 bg-synapse-bg/80 backdrop-blur-md z-10 sticky top-0">
+            <div class="flex items-center w-full max-w-md relative">
+                <span class="material-symbols-outlined absolute left-3 text-text-muted">search</span>
+                <input type="text" id="search-input"
+                    class="w-full bg-synapse-card border border-synapse-border rounded-lg pl-10 pr-4 py-2 text-sm text-white placeholder-text-muted focus:outline-none focus:border-electric-cyan focus:ring-1 focus:ring-electric-cyan transition-all"
+                    placeholder="搜索项目..."
+                    onkeyup="filterBySearch(this.value)">
+            </div>
+            <div class="flex items-center gap-4">
+                <span class="text-sm text-text-muted font-mono">2026-12-23</span>
+                <button onclick="window.open('https://github.com/trending', '_blank')" class="p-2 text-text-muted hover:text-white transition-colors" title="GitHub Trending">
+                    <span class="material-symbols-outlined">open_in_new</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Feed List -->
+        <div class="flex-1 overflow-y-auto p-4 md:p-6">
+            
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
+        <div class="glass-card rounded-xl p-4 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-lg bg-muted-mint/10 flex items-center justify-center">
+                <span class="material-symbols-outlined text-muted-mint">star</span>
+            </div>
+            <div>
+                <p class="text-xs text-text-muted">今日 Star</p>
+                <p class="text-xl font-bold text-white">15.2k</p>
+            </div>
+        </div>
+        <div class="glass-card rounded-xl p-4 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-lg bg-electric-cyan/10 flex items-center justify-center">
+                <span class="material-symbols-outlined text-electric-cyan">analytics</span>
+            </div>
+            <div>
+                <p class="text-xs text-text-muted">平均评分</p>
+                <p class="text-xl font-bold text-white">8.1<span class="text-sm text-text-muted">/10</span></p>
+            </div>
+        </div>
+        <div class="glass-card rounded-xl p-4 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-lg bg-glow-amber/10 flex items-center justify-center">
+                <span class="material-symbols-outlined text-glow-amber">folder</span>
+            </div>
+            <div>
+                <p class="text-xs text-text-muted">热门项目</p>
+                <p class="text-xl font-bold text-white">20</p>
+            </div>
+        </div>
+        <div class="glass-card rounded-xl p-4 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-lg bg-purple-500/10 flex items-center justify-center">
+                <span class="material-symbols-outlined text-purple-400">code</span>
+            </div>
+            <div>
+                <p class="text-xs text-text-muted">热门语言</p>
+                <p class="text-xl font-bold text-white">Python</p>
+            </div>
+        </div>
+    </div>
+    
+
+            
+    <section class="mb-8">
+        <!-- Header -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-4">
+            <div>
+                <div class="flex items-center gap-3 mb-1">
+                    <span class="material-symbols-outlined text-electric-cyan">local_fire_department</span>
+                    <h2 class="text-xl font-bold text-white">Tech Pulse Treemap</h2>
+                </div>
+                <p class="text-text-muted text-sm">实时 GitHub 市场情绪。面积 = 增长，颜色 = 动量。</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-3">
+                <!-- Time Range Toggle -->
+                <div class="bg-synapse-card p-1 rounded-lg flex border border-synapse-border">
+                    <button class="treemap-time-filter px-3 py-1.5 rounded text-xs font-medium bg-synapse-bg text-white shadow-sm border border-synapse-border" data-time="24h">24h</button>
+                    <button class="treemap-time-filter px-3 py-1.5 rounded text-xs font-medium text-text-muted hover:text-white hover:bg-synapse-border transition-colors" data-time="7d">7d</button>
+                    <button class="treemap-time-filter px-3 py-1.5 rounded text-xs font-medium text-text-muted hover:text-white hover:bg-synapse-border transition-colors" data-time="30d">30d</button>
+                </div>
+                <div class="h-8 w-px bg-synapse-border mx-1 hidden md:block"></div>
+                <!-- Language Filters -->
+                <button class="treemap-lang-filter flex items-center gap-2 px-3 py-1.5 rounded-lg bg-electric-cyan/20 text-electric-cyan border border-electric-cyan/30 text-sm font-medium" data-lang="all">
+                    <span>All Languages</span>
+                </button>
+                <button class="treemap-lang-filter flex items-center gap-2 px-3 py-1.5 rounded-lg bg-synapse-card hover:bg-synapse-border text-text-muted hover:text-white border border-synapse-border transition-colors text-sm font-medium" data-lang="Python">Python</button><button class="treemap-lang-filter flex items-center gap-2 px-3 py-1.5 rounded-lg bg-synapse-card hover:bg-synapse-border text-text-muted hover:text-white border border-synapse-border transition-colors text-sm font-medium" data-lang="TypeScript">TypeScript</button><button class="treemap-lang-filter flex items-center gap-2 px-3 py-1.5 rounded-lg bg-synapse-card hover:bg-synapse-border text-text-muted hover:text-white border border-synapse-border transition-colors text-sm font-medium" data-lang="Rust">Rust</button>
+            </div>
+        </div>
+
+        <!-- Legend -->
+        <div class="flex items-center gap-4 text-xs text-text-muted border-t border-b border-synapse-border py-3 mb-4">
+            <span class="uppercase tracking-wider font-semibold">强度:</span>
+            <div class="flex items-center gap-2">
+                <span>低动量</span>
+                <div class="h-3 w-32 rounded-full bg-gradient-to-r from-[#1c3538] via-[#2d5d63] to-electric-cyan"></div>
+                <span class="text-white">高动量</span>
+            </div>
+            <div class="ml-6 flex items-center gap-2">
+                <div class="w-3 h-3 border border-electric-cyan shadow-[0_0_8px_rgba(0,229,255,0.3)] rounded-sm"></div>
+                <span class="text-electric-cyan">新项目 (发光边框)</span>
+            </div>
+        </div>
+
+        <!-- 3 Column Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            
+        <div class="flex flex-col h-full gap-2">
+            <div class="flex items-center justify-between px-1">
+                <h3 class="text-white font-semibold text-sm tracking-wide flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-purple-500"></span>
+                    AI & 机器学习
+                </h3>
+                <span class="text-xs text-text-muted">12 Repos</span>
+            </div>
+            <div class="flex-1 relative bg-synapse-card/30 rounded-xl overflow-hidden p-1 border border-synapse-border min-h-[280px]">
+                <div class="treemap-grid">
+                    
+        <div class="treemap-item col-span-8 row-span-5 bg-[#2d5d63] border-[#3d7d83]  border relative rounded overflow-hidden cursor-pointer hover:border-white/50 transition-all"
+             onclick="window.open('https://github.com/sickn33/agentic-awesome-skills', '_blank')">
+            
+            <div class="absolute inset-0 p-3 flex flex-col justify-between z-10">
+                <div class="flex justify-between items-start">
+                    <span class="font-bold text-white text-base truncate">agentic-awesome-skills</span>
+                    <span class="text-[10px] font-mono text-muted-mint bg-muted-mint/10 px-1.5 py-0.5 rounded">+828</span>
+                </div>
+                <div class="flex items-center justify-between">
+                    <span class="text-[10px] text-white/70">Python • 54.3k ⭐</span>
+                    <span class="text-[10px] bg-white/10 px-1.5 py-0.5 rounded text-white">#1 Trending</span> <span class="material-symbols-outlined text-glow-amber text-sm">local_fire_department</span>
+                </div>
+            </div>
+        
+        </div>
+    
+        <div class="treemap-item col-span-6 row-span-4 bg-[#1c3538] border-[#2d5d63] shadow-[0_0_15px_rgba(0,229,255,0.4)] border-electric-cyan border relative rounded overflow-hidden cursor-pointer hover:border-white/50 transition-all"
+             onclick="window.open('https://github.com/earendil-works/pi', '_blank')">
+            
+            <div class="absolute inset-0 p-3 flex flex-col justify-between z-10">
+                <div class="flex justify-between items-start">
+                    <span class="font-bold text-white text-base truncate">pi</span>
+                    <span class="text-[10px] font-mono text-muted-mint bg-muted-mint/10 px-1.5 py-0.5 rounded">+321</span>
+                </div>
+                <div class="flex items-center justify-between">
+                    <span class="text-[10px] text-white/70">TypeScript • 128.7k ⭐</span>
+                    
+                </div>
+            </div>
+        
+        </div>
+    
+        <div class="treemap-item col-span-4 row-span-3 bg-electric-cyan/30 border-electric-cyan/50 shadow-[0_0_15px_rgba(0,229,255,0.4)] border-electric-cyan border relative rounded overflow-hidden cursor-pointer hover:border-white/50 transition-all"
+             onclick="window.open('https://github.com/NVIDIA/NOCA', '_blank')">
+            
+            <div class="absolute inset-0 p-2 flex flex-col justify-between">
+                <span class="font-bold text-white text-sm truncate">NOCA</span>
+                <span class="text-[10px] text-white/70"><span class="text-[10px] font-mono text-muted-mint bg-muted-mint/10 px-1.5 py-0.5 rounded">+2518</span></span>
+            </div>
+        
+        </div>
+    
+        <div class="treemap-item col-span-4 row-span-3 bg-electric-cyan/30 border-electric-cyan/50  border relative rounded overflow-hidden cursor-pointer hover:border-white/50 transition-all"
+             onclick="window.open('https://github.com/google/GNM', '_blank')">
+            
+            <div class="absolute inset-0 p-2 flex flex-col justify-between">
+                <span class="font-bold text-white text-sm truncate">GNM</span>
+                <span class="text-[10px] text-white/70"><span class="text-[10px] font-mono text-muted-mint bg-muted-mint/10 px-1.5 py-0.5 rounded">+2312</span></span>
+            </div>
+        
+        </div>
+    
+        <div class="treemap-item col-span-3 row-span-2 bg-[#2d5d63] border-[#3d7d83]  border relative rounded overflow-hidden cursor-pointer hover:border-white/50 transition-all"
+             onclick="window.open('https://github.com/HKUDS/Vibe-Trading', '_blank')">
+            
+            <div class="absolute inset-0 p-2 flex items-center justify-center">
+                <span class="font-medium text-white/80 text-xs truncate">Vibe-Trading</span>
+            </div>
+        
+        </div>
+    
+        <div class="treemap-item col-span-3 row-span-2 bg-[#2d5d63] border-[#3d7d83]  border relative rounded overflow-hidden cursor-pointer hover:border-white/50 transition-all"
+             onclick="window.open('https://github.com/NVIDIA/garak', '_blank')">
+            
+            <div class="absolute inset-0 p-2 flex items-center justify-center">
+                <span class="font-medium text-white/80 text-xs truncate">garak</span>
+            </div>
+        
+        </div>
+    
+        <div class="treemap-item col-span-2 row-span-2 bg-[#1c3538] border-[#2d5d63] shadow-[0_0_15px_rgba(0,229,255,0.4)] border-electric-cyan border relative rounded overflow-hidden cursor-pointer hover:border-white/50 transition-all"
+             onclick="window.open('https://github.com/alibaba/open-code-review', '_blank')">
+            
+            <div class="absolute inset-0 p-2 flex items-center justify-center">
+                <span class="font-medium text-white/80 text-xs truncate">open-code-review</span>
+            </div>
+        
+        </div>
+    
+        <div class="treemap-item col-span-2 row-span-2 bg-[#2d5d63] border-[#3d7d83]  border relative rounded overflow-hidden cursor-pointer hover:border-white/50 transition-all"
+             onclick="window.open('https://github.com/MengTo/Skills', '_blank')">
+            
+            <div class="absolute inset-0 p-2 flex items-center justify-center">
+                <span class="font-medium text-white/80 text-xs truncate">Skills</span>
+            </div>
+        
+        </div>
+    
+                </div>
+            </div>
+        </div>
+    
+        <div class="flex flex-col h-full gap-2">
+            <div class="flex items-center justify-between px-1">
+                <h3 class="text-white font-semibold text-sm tracking-wide flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-blue-500"></span>
+                    前端 & Web
+                </h3>
+                <span class="text-xs text-text-muted">3 Repos</span>
+            </div>
+            <div class="flex-1 relative bg-synapse-card/30 rounded-xl overflow-hidden p-1 border border-synapse-border min-h-[280px]">
+                <div class="treemap-grid">
+                    
+        <div class="treemap-item col-span-6 row-span-4 bg-[#2d5d63] border-[#3d7d83]  border relative rounded overflow-hidden cursor-pointer hover:border-white/50 transition-all"
+             onclick="window.open('https://github.com/openhackai/OpenHack', '_blank')">
+            
+            <div class="absolute inset-0 p-3 flex flex-col justify-between z-10">
+                <div class="flex justify-between items-start">
+                    <span class="font-bold text-white text-base truncate">OpenHack</span>
+                    <span class="text-[10px] font-mono text-muted-mint bg-muted-mint/10 px-1.5 py-0.5 rounded">+1089</span>
+                </div>
+                <div class="flex items-center justify-between">
+                    <span class="text-[10px] text-white/70">TypeScript • 5.2k ⭐</span>
+                    <span class="material-symbols-outlined text-glow-amber text-sm">local_fire_department</span>
+                </div>
+            </div>
+        
+        </div>
+    
+        <div class="treemap-item col-span-6 row-span-4 bg-[#1c3538] border-[#2d5d63] shadow-[0_0_15px_rgba(0,229,255,0.4)] border-electric-cyan border relative rounded overflow-hidden cursor-pointer hover:border-white/50 transition-all"
+             onclick="window.open('https://github.com/twbs/bootstrap', '_blank')">
+            
+            <div class="absolute inset-0 p-3 flex flex-col justify-between z-10">
+                <div class="flex justify-between items-start">
+                    <span class="font-bold text-white text-base truncate">bootstrap</span>
+                    <span class="text-[10px] font-mono text-muted-mint bg-muted-mint/10 px-1.5 py-0.5 rounded">+22</span>
+                </div>
+                <div class="flex items-center justify-between">
+                    <span class="text-[10px] text-white/70">JavaScript • 175.5k ⭐</span>
+                    
+                </div>
+            </div>
+        
+        </div>
+    
+        <div class="treemap-item col-span-4 row-span-3 bg-[#1c3538] border-[#2d5d63] shadow-[0_0_15px_rgba(0,229,255,0.4)] border-electric-cyan border relative rounded overflow-hidden cursor-pointer hover:border-white/50 transition-all"
+             onclick="window.open('https://github.com/vitejs/vite', '_blank')">
+            
+            <div class="absolute inset-0 p-2 flex flex-col justify-between">
+                <span class="font-bold text-white text-sm truncate">vite</span>
+                <span class="text-[10px] text-white/70"><span class="text-[10px] font-mono text-muted-mint bg-muted-mint/10 px-1.5 py-0.5 rounded">+42</span></span>
+            </div>
+        
+        </div>
+    
+                </div>
+            </div>
+        </div>
+    
+        <div class="flex flex-col h-full gap-2">
+            <div class="flex items-center justify-between px-1">
+                <h3 class="text-white font-semibold text-sm tracking-wide flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-orange-500"></span>
+                    系统 & 基础设施
+                </h3>
+                <span class="text-xs text-text-muted">3 Repos</span>
+            </div>
+            <div class="flex-1 relative bg-synapse-card/30 rounded-xl overflow-hidden p-1 border border-synapse-border min-h-[280px]">
+                <div class="treemap-grid">
+                    
+        <div class="treemap-item col-span-6 row-span-4 bg-[#1c3538] border-[#2d5d63] shadow-[0_0_15px_rgba(0,229,255,0.4)] border-electric-cyan border relative rounded overflow-hidden cursor-pointer hover:border-white/50 transition-all"
+             onclick="window.open('https://github.com/hacksider/Deep-Live-Cam', '_blank')">
+            
+            <div class="absolute inset-0 p-3 flex flex-col justify-between z-10">
+                <div class="flex justify-between items-start">
+                    <span class="font-bold text-white text-base truncate">Deep-Live-Cam</span>
+                    <span class="text-[10px] font-mono text-muted-mint bg-muted-mint/10 px-1.5 py-0.5 rounded">+417</span>
+                </div>
+                <div class="flex items-center justify-between">
+                    <span class="text-[10px] text-white/70">Python • 100.9k ⭐</span>
+                    
+                </div>
+            </div>
+        
+        </div>
+    
+        <div class="treemap-item col-span-6 row-span-4 bg-[#1c3538] border-[#2d5d63]  border relative rounded overflow-hidden cursor-pointer hover:border-white/50 transition-all"
+             onclick="window.open('https://github.com/deepseek-ai/3FS', '_blank')">
+            
+            <div class="absolute inset-0 p-3 flex flex-col justify-between z-10">
+                <div class="flex justify-between items-start">
+                    <span class="font-bold text-white text-base truncate">3FS</span>
+                    <span class="text-[10px] font-mono text-muted-mint bg-muted-mint/10 px-1.5 py-0.5 rounded">+568</span>
+                </div>
+                <div class="flex items-center justify-between">
+                    <span class="text-[10px] text-white/70">C++ • 12.3k ⭐</span>
+                    <span class="material-symbols-outlined text-glow-amber text-sm">local_fire_department</span>
+                </div>
+            </div>
+        
+        </div>
+    
+        <div class="treemap-item col-span-4 row-span-3 bg-[#2d5d63] border-[#3d7d83]  border relative rounded overflow-hidden cursor-pointer hover:border-white/50 transition-all"
+             onclick="window.open('https://github.com/fastrepl/anarlog', '_blank')">
+            
+            <div class="absolute inset-0 p-2 flex flex-col justify-between">
+                <span class="font-bold text-white text-sm truncate">anarlog</span>
+                <span class="text-[10px] text-white/70"><span class="text-[10px] font-mono text-muted-mint bg-muted-mint/10 px-1.5 py-0.5 rounded">+802</span></span>
+            </div>
+        
+        </div>
+    
+                </div>
+            </div>
+        </div>
+    
+        </div>
+    </section>
+
+    <style>
+        .treemap-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            grid-template-rows: repeat(8, 1fr);
+            gap: 4px;
+            height: 100%;
+        }
+
+        .treemap-item {
+            transition: transform 0.2s ease, z-index 0s;
+        }
+
+        .treemap-item:hover {
+            z-index: 10;
+            transform: scale(1.02);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+    </style>
+
+    <script>
+    (function() {
+        // 时间筛选按钮点击 (暂时只做 UI 效果，实际筛选需要后端数据支持)
+        document.querySelectorAll('.treemap-time-filter').forEach(function(btn) {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.treemap-time-filter').forEach(function(b) {
+                    b.classList.remove('bg-synapse-bg', 'text-white', 'shadow-sm', 'border-synapse-border');
+                    b.classList.add('text-text-muted');
+                });
+                this.classList.add('bg-synapse-bg', 'text-white', 'shadow-sm', 'border-synapse-border');
+                this.classList.remove('text-text-muted');
+            });
+        });
+
+        // 语言筛选按钮点击
+        document.querySelectorAll('.treemap-lang-filter').forEach(function(btn) {
+            btn.addEventListener('click', function() {
+                var lang = this.dataset.lang;
+
+                // 更新按钮样式
+                document.querySelectorAll('.treemap-lang-filter').forEach(function(b) {
+                    b.classList.remove('bg-electric-cyan/20', 'text-electric-cyan', 'border-electric-cyan/30');
+                    b.classList.add('bg-synapse-card', 'text-text-muted', 'border-synapse-border');
+                });
+                this.classList.add('bg-electric-cyan/20', 'text-electric-cyan', 'border-electric-cyan/30');
+                this.classList.remove('bg-synapse-card', 'text-text-muted', 'border-synapse-border');
+
+                // TODO: 实际的筛选逻辑 (需要重新渲染 treemap)
+                console.log('Filter by language:', lang);
+            });
+        });
+    })();
+    </script>
+    
+
+            <div class="flex items-center gap-3 mb-4">
+                <span class="material-symbols-outlined text-electric-cyan">apps</span>
+                <h2 class="text-lg font-bold text-white">全部项目</h2>
+                <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-synapse-border text-text-muted">TOP 20</span>
+            </div>
+
+            <div id="feed-list" class="space-y-3">
+                
+    <div class="feed-item group relative flex flex-col md:flex-row items-start md:items-center gap-4 p-4 rounded-xl border border-electric-cyan/30 bg-synapse-card/80 shadow-[0_0_15px_-3px_rgba(0,229,255,0.1)] transition-all cursor-pointer"
+         data-repo-id="sickn33/agentic-awesome-skills"
+         data-domain="AI & ML"
+         data-is-new="false"
+         data-change="0"
+         onclick="selectRepo('sickn33/agentic-awesome-skills')">
+        <!-- Rank -->
+        <div class="flex flex-row md:flex-col items-center justify-center min-w-[3rem] gap-1 shrink-0">
+            <span class="text-2xl font-bold text-white transition-colors font-mono">01</span>
+            <span class="px-1.5 py-0.5 rounded-full bg-synapse-border text-text-muted text-[10px] font-bold">-</span>
+        </div>
+
+        <!-- Content -->
+        <div class="flex-1 min-w-0 flex flex-col gap-1.5">
+            <div class="flex items-center gap-3 flex-wrap">
+                <h3 class="text-lg font-mono font-bold text-electric-cyan transition-colors truncate">sickn33/agentic-awesome-skills</h3>
+                
+            </div>
+            <p class="text-sm text-text-muted line-clamp-2 leading-relaxed">3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local c...</p>
+            <div class="flex items-center gap-4 mt-1 flex-wrap">
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="w-2.5 h-2.5 rounded-full" style="background: #3572A5"></span>
+                    <span>Python</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="material-symbols-outlined text-xs">star</span>
+                    <span>54.3k</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-muted-mint">
+                    <span class="material-symbols-outlined text-xs">add</span>
+                    <span>+828</span>
+                </div>
+                <span class="px-1.5 py-0.5 rounded text-[10px] text-text-muted bg-synapse-border/50">AI & ML</span>
+            </div>
+        </div>
+
+        <!-- Arrow -->
+        <div class="hidden md:flex items-center justify-center pr-2 opacity-0 group-hover:opacity-100 transition-opacity">
+            <span class="material-symbols-outlined text-electric-cyan">chevron_right</span>
+        </div>
+    </div>
+    
+    <div class="feed-item group relative flex flex-col md:flex-row items-start md:items-center gap-4 p-4 rounded-xl border border-synapse-border bg-synapse-card/40 hover:bg-synapse-card hover:border-text-muted/30 transition-all cursor-pointer"
+         data-repo-id="google-research/harness2"
+         data-domain="Other"
+         data-is-new="true"
+         data-change="0"
+         onclick="selectRepo('google-research/harness2')">
+        <!-- Rank -->
+        <div class="flex flex-row md:flex-col items-center justify-center min-w-[3rem] gap-1 shrink-0">
+            <span class="text-2xl font-bold text-text-muted group-hover:text-white transition-colors font-mono">02</span>
+            <span class="px-1.5 py-0.5 rounded-full bg-synapse-border text-text-muted text-[10px] font-bold">-</span>
+        </div>
+
+        <!-- Content -->
+        <div class="flex-1 min-w-0 flex flex-col gap-1.5">
+            <div class="flex items-center gap-3 flex-wrap">
+                <h3 class="text-lg font-mono font-bold text-white group-hover:text-electric-cyan transition-colors truncate">google-research/harness2</h3>
+                <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-glow-amber/10 text-glow-amber border border-glow-amber/30 shadow-neon-amber animate-pulse">NEW</span>
+            </div>
+            <p class="text-sm text-text-muted line-clamp-2 leading-relaxed"></p>
+            <div class="flex items-center gap-4 mt-1 flex-wrap">
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="w-2.5 h-2.5 rounded-full" style="background: #3572A5"></span>
+                    <span>Python</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="material-symbols-outlined text-xs">star</span>
+                    <span>32.6k</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-muted-mint">
+                    <span class="material-symbols-outlined text-xs">add</span>
+                    <span>+510</span>
+                </div>
+                <span class="px-1.5 py-0.5 rounded text-[10px] text-text-muted bg-synapse-border/50">Other</span>
+            </div>
+        </div>
+
+        <!-- Arrow -->
+        <div class="hidden md:flex items-center justify-center pr-2 opacity-0 group-hover:opacity-100 transition-opacity">
+            <span class="material-symbols-outlined text-text-muted">chevron_right</span>
+        </div>
+    </div>
+    
+    <div class="feed-item group relative flex flex-col md:flex-row items-start md:items-center gap-4 p-4 rounded-xl border border-synapse-border bg-synapse-card/40 hover:bg-synapse-card hover:border-text-muted/30 transition-all cursor-pointer"
+         data-repo-id="nextlevelbuilder/ui-ux-pro-max-skill"
+         data-domain="Other"
+         data-is-new="true"
+         data-change="0"
+         onclick="selectRepo('nextlevelbuilder/ui-ux-pro-max-skill')">
+        <!-- Rank -->
+        <div class="flex flex-row md:flex-col items-center justify-center min-w-[3rem] gap-1 shrink-0">
+            <span class="text-2xl font-bold text-text-muted group-hover:text-white transition-colors font-mono">03</span>
+            <span class="px-1.5 py-0.5 rounded-full bg-synapse-border text-text-muted text-[10px] font-bold">-</span>
+        </div>
+
+        <!-- Content -->
+        <div class="flex-1 min-w-0 flex flex-col gap-1.5">
+            <div class="flex items-center gap-3 flex-wrap">
+                <h3 class="text-lg font-mono font-bold text-white group-hover:text-electric-cyan transition-colors truncate">nextlevelbuilder/ui-ux-pro-max-skill</h3>
+                <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-glow-amber/10 text-glow-amber border border-glow-amber/30 shadow-neon-amber animate-pulse">NEW</span>
+            </div>
+            <p class="text-sm text-text-muted line-clamp-2 leading-relaxed">An AI skill that provides design intelligence for building professional UI/UX across multiple platfo...</p>
+            <div class="flex items-center gap-4 mt-1 flex-wrap">
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="w-2.5 h-2.5 rounded-full" style="background: #3572A5"></span>
+                    <span>Python</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="material-symbols-outlined text-xs">star</span>
+                    <span>167.6k</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-muted-mint">
+                    <span class="material-symbols-outlined text-xs">add</span>
+                    <span>+432</span>
+                </div>
+                <span class="px-1.5 py-0.5 rounded text-[10px] text-text-muted bg-synapse-border/50">Other</span>
+            </div>
+        </div>
+
+        <!-- Arrow -->
+        <div class="hidden md:flex items-center justify-center pr-2 opacity-0 group-hover:opacity-100 transition-opacity">
+            <span class="material-symbols-outlined text-text-muted">chevron_right</span>
+        </div>
+    </div>
+    
+    <div class="feed-item group relative flex flex-col md:flex-row items-start md:items-center gap-4 p-4 rounded-xl border border-synapse-border bg-synapse-card/40 hover:bg-synapse-card hover:border-text-muted/30 transition-all cursor-pointer"
+         data-repo-id="earendil-works/pi"
+         data-domain="AI & ML"
+         data-is-new="true"
+         data-change="0"
+         onclick="selectRepo('earendil-works/pi')">
+        <!-- Rank -->
+        <div class="flex flex-row md:flex-col items-center justify-center min-w-[3rem] gap-1 shrink-0">
+            <span class="text-2xl font-bold text-text-muted group-hover:text-white transition-colors font-mono">04</span>
+            <span class="px-1.5 py-0.5 rounded-full bg-synapse-border text-text-muted text-[10px] font-bold">-</span>
+        </div>
+
+        <!-- Content -->
+        <div class="flex-1 min-w-0 flex flex-col gap-1.5">
+            <div class="flex items-center gap-3 flex-wrap">
+                <h3 class="text-lg font-mono font-bold text-white group-hover:text-electric-cyan transition-colors truncate">earendil-works/pi</h3>
+                <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-glow-amber/10 text-glow-amber border border-glow-amber/30 shadow-neon-amber animate-pulse">NEW</span>
+            </div>
+            <p class="text-sm text-text-muted line-clamp-2 leading-relaxed">AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</p>
+            <div class="flex items-center gap-4 mt-1 flex-wrap">
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="w-2.5 h-2.5 rounded-full" style="background: #3178c6"></span>
+                    <span>TypeScript</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="material-symbols-outlined text-xs">star</span>
+                    <span>128.7k</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-muted-mint">
+                    <span class="material-symbols-outlined text-xs">add</span>
+                    <span>+321</span>
+                </div>
+                <span class="px-1.5 py-0.5 rounded text-[10px] text-text-muted bg-synapse-border/50">AI & ML</span>
+            </div>
+        </div>
+
+        <!-- Arrow -->
+        <div class="hidden md:flex items-center justify-center pr-2 opacity-0 group-hover:opacity-100 transition-opacity">
+            <span class="material-symbols-outlined text-text-muted">chevron_right</span>
+        </div>
+    </div>
+    
+    <div class="feed-item group relative flex flex-col md:flex-row items-start md:items-center gap-4 p-4 rounded-xl border border-synapse-border bg-synapse-card/40 hover:bg-synapse-card hover:border-text-muted/30 transition-all cursor-pointer"
+         data-repo-id="hacksider/Deep-Live-Cam"
+         data-domain="System"
+         data-is-new="true"
+         data-change="0"
+         onclick="selectRepo('hacksider/Deep-Live-Cam')">
+        <!-- Rank -->
+        <div class="flex flex-row md:flex-col items-center justify-center min-w-[3rem] gap-1 shrink-0">
+            <span class="text-2xl font-bold text-text-muted group-hover:text-white transition-colors font-mono">05</span>
+            <span class="px-1.5 py-0.5 rounded-full bg-synapse-border text-text-muted text-[10px] font-bold">-</span>
+        </div>
+
+        <!-- Content -->
+        <div class="flex-1 min-w-0 flex flex-col gap-1.5">
+            <div class="flex items-center gap-3 flex-wrap">
+                <h3 class="text-lg font-mono font-bold text-white group-hover:text-electric-cyan transition-colors truncate">hacksider/Deep-Live-Cam</h3>
+                <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-glow-amber/10 text-glow-amber border border-glow-amber/30 shadow-neon-amber animate-pulse">NEW</span>
+            </div>
+            <p class="text-sm text-text-muted line-clamp-2 leading-relaxed">real time face swap and one-click video deepfake with only a single image</p>
+            <div class="flex items-center gap-4 mt-1 flex-wrap">
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="w-2.5 h-2.5 rounded-full" style="background: #3572A5"></span>
+                    <span>Python</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="material-symbols-outlined text-xs">star</span>
+                    <span>100.9k</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-muted-mint">
+                    <span class="material-symbols-outlined text-xs">add</span>
+                    <span>+417</span>
+                </div>
+                <span class="px-1.5 py-0.5 rounded text-[10px] text-text-muted bg-synapse-border/50">System</span>
+            </div>
+        </div>
+
+        <!-- Arrow -->
+        <div class="hidden md:flex items-center justify-center pr-2 opacity-0 group-hover:opacity-100 transition-opacity">
+            <span class="material-symbols-outlined text-text-muted">chevron_right</span>
+        </div>
+    </div>
+    
+    <div class="feed-item group relative flex flex-col md:flex-row items-start md:items-center gap-4 p-4 rounded-xl border border-synapse-border bg-synapse-card/40 hover:bg-synapse-card hover:border-text-muted/30 transition-all cursor-pointer"
+         data-repo-id="NVIDIA/NOCA"
+         data-domain="AI & ML"
+         data-is-new="true"
+         data-change="0"
+         onclick="selectRepo('NVIDIA/NOCA')">
+        <!-- Rank -->
+        <div class="flex flex-row md:flex-col items-center justify-center min-w-[3rem] gap-1 shrink-0">
+            <span class="text-2xl font-bold text-text-muted group-hover:text-white transition-colors font-mono">06</span>
+            <span class="px-1.5 py-0.5 rounded-full bg-synapse-border text-text-muted text-[10px] font-bold">-</span>
+        </div>
+
+        <!-- Content -->
+        <div class="flex-1 min-w-0 flex flex-col gap-1.5">
+            <div class="flex items-center gap-3 flex-wrap">
+                <h3 class="text-lg font-mono font-bold text-white group-hover:text-electric-cyan transition-colors truncate">NVIDIA/NOCA</h3>
+                <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-glow-amber/10 text-glow-amber border border-glow-amber/30 shadow-neon-amber animate-pulse">NEW</span>
+            </div>
+            <p class="text-sm text-text-muted line-clamp-2 leading-relaxed">NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal w...</p>
+            <div class="flex items-center gap-4 mt-1 flex-wrap">
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="w-2.5 h-2.5 rounded-full" style="background: #3572A5"></span>
+                    <span>Python</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="material-symbols-outlined text-xs">star</span>
+                    <span>9.5k</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-muted-mint">
+                    <span class="material-symbols-outlined text-xs">add</span>
+                    <span>+2,518</span>
+                </div>
+                <span class="px-1.5 py-0.5 rounded text-[10px] text-text-muted bg-synapse-border/50">AI & ML</span>
+            </div>
+        </div>
+
+        <!-- Arrow -->
+        <div class="hidden md:flex items-center justify-center pr-2 opacity-0 group-hover:opacity-100 transition-opacity">
+            <span class="material-symbols-outlined text-text-muted">chevron_right</span>
+        </div>
+    </div>
+    
+    <div class="feed-item group relative flex flex-col md:flex-row items-start md:items-center gap-4 p-4 rounded-xl border border-synapse-border bg-synapse-card/40 hover:bg-synapse-card hover:border-text-muted/30 transition-all cursor-pointer"
+         data-repo-id="google/GNM"
+         data-domain="AI & ML"
+         data-is-new="false"
+         data-change="-2"
+         onclick="selectRepo('google/GNM')">
+        <!-- Rank -->
+        <div class="flex flex-row md:flex-col items-center justify-center min-w-[3rem] gap-1 shrink-0">
+            <span class="text-2xl font-bold text-text-muted group-hover:text-white transition-colors font-mono">07</span>
+            <span class="px-1.5 py-0.5 rounded-full bg-red-500/10 text-red-400 text-[10px] font-bold border border-red-500/20 flex items-center">
+            <span class="material-symbols-outlined text-[10px] mr-0.5">arrow_downward</span>2
+        </span>
+        </div>
+
+        <!-- Content -->
+        <div class="flex-1 min-w-0 flex flex-col gap-1.5">
+            <div class="flex items-center gap-3 flex-wrap">
+                <h3 class="text-lg font-mono font-bold text-white group-hover:text-electric-cyan transition-colors truncate">google/GNM</h3>
+                
+            </div>
+            <p class="text-sm text-text-muted line-clamp-2 leading-relaxed">An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</p>
+            <div class="flex items-center gap-4 mt-1 flex-wrap">
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="w-2.5 h-2.5 rounded-full" style="background: #3572A5"></span>
+                    <span>Python</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="material-symbols-outlined text-xs">star</span>
+                    <span>8.5k</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-muted-mint">
+                    <span class="material-symbols-outlined text-xs">add</span>
+                    <span>+2,312</span>
+                </div>
+                <span class="px-1.5 py-0.5 rounded text-[10px] text-text-muted bg-synapse-border/50">AI & ML</span>
+            </div>
+        </div>
+
+        <!-- Arrow -->
+        <div class="hidden md:flex items-center justify-center pr-2 opacity-0 group-hover:opacity-100 transition-opacity">
+            <span class="material-symbols-outlined text-text-muted">chevron_right</span>
+        </div>
+    </div>
+    
+    <div class="feed-item group relative flex flex-col md:flex-row items-start md:items-center gap-4 p-4 rounded-xl border border-synapse-border bg-synapse-card/40 hover:bg-synapse-card hover:border-text-muted/30 transition-all cursor-pointer"
+         data-repo-id="deepseek-ai/3FS"
+         data-domain="System"
+         data-is-new="false"
+         data-change="2"
+         onclick="selectRepo('deepseek-ai/3FS')">
+        <!-- Rank -->
+        <div class="flex flex-row md:flex-col items-center justify-center min-w-[3rem] gap-1 shrink-0">
+            <span class="text-2xl font-bold text-text-muted group-hover:text-white transition-colors font-mono">08</span>
+            <span class="px-1.5 py-0.5 rounded-full bg-electric-cyan/10 text-electric-cyan text-[10px] font-bold border border-electric-cyan/20 flex items-center">
+            <span class="material-symbols-outlined text-[10px] mr-0.5">arrow_upward</span>2
+        </span>
+        </div>
+
+        <!-- Content -->
+        <div class="flex-1 min-w-0 flex flex-col gap-1.5">
+            <div class="flex items-center gap-3 flex-wrap">
+                <h3 class="text-lg font-mono font-bold text-white group-hover:text-electric-cyan transition-colors truncate">deepseek-ai/3FS</h3>
+                
+            </div>
+            <p class="text-sm text-text-muted line-clamp-2 leading-relaxed">A high-performance distributed file system designed to address the challenges of AI training and inf...</p>
+            <div class="flex items-center gap-4 mt-1 flex-wrap">
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="w-2.5 h-2.5 rounded-full" style="background: #f34b7d"></span>
+                    <span>C++</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="material-symbols-outlined text-xs">star</span>
+                    <span>12.3k</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-muted-mint">
+                    <span class="material-symbols-outlined text-xs">add</span>
+                    <span>+568</span>
+                </div>
+                <span class="px-1.5 py-0.5 rounded text-[10px] text-text-muted bg-synapse-border/50">System</span>
+            </div>
+        </div>
+
+        <!-- Arrow -->
+        <div class="hidden md:flex items-center justify-center pr-2 opacity-0 group-hover:opacity-100 transition-opacity">
+            <span class="material-symbols-outlined text-text-muted">chevron_right</span>
+        </div>
+    </div>
+    
+    <div class="feed-item group relative flex flex-col md:flex-row items-start md:items-center gap-4 p-4 rounded-xl border border-synapse-border bg-synapse-card/40 hover:bg-synapse-card hover:border-text-muted/30 transition-all cursor-pointer"
+         data-repo-id="HKUDS/Vibe-Trading"
+         data-domain="AI & ML"
+         data-is-new="false"
+         data-change="-2"
+         onclick="selectRepo('HKUDS/Vibe-Trading')">
+        <!-- Rank -->
+        <div class="flex flex-row md:flex-col items-center justify-center min-w-[3rem] gap-1 shrink-0">
+            <span class="text-2xl font-bold text-text-muted group-hover:text-white transition-colors font-mono">09</span>
+            <span class="px-1.5 py-0.5 rounded-full bg-red-500/10 text-red-400 text-[10px] font-bold border border-red-500/20 flex items-center">
+            <span class="material-symbols-outlined text-[10px] mr-0.5">arrow_downward</span>2
+        </span>
+        </div>
+
+        <!-- Content -->
+        <div class="flex-1 min-w-0 flex flex-col gap-1.5">
+            <div class="flex items-center gap-3 flex-wrap">
+                <h3 class="text-lg font-mono font-bold text-white group-hover:text-electric-cyan transition-colors truncate">HKUDS/Vibe-Trading</h3>
+                
+            </div>
+            <p class="text-sm text-text-muted line-clamp-2 leading-relaxed">&quot;Vibe-Trading: Your Personal Trading Agent&quot;</p>
+            <div class="flex items-center gap-4 mt-1 flex-wrap">
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="w-2.5 h-2.5 rounded-full" style="background: #3572A5"></span>
+                    <span>Python</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="material-symbols-outlined text-xs">star</span>
+                    <span>42.7k</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-muted-mint">
+                    <span class="material-symbols-outlined text-xs">add</span>
+                    <span>+838</span>
+                </div>
+                <span class="px-1.5 py-0.5 rounded text-[10px] text-text-muted bg-synapse-border/50">AI & ML</span>
+            </div>
+        </div>
+
+        <!-- Arrow -->
+        <div class="hidden md:flex items-center justify-center pr-2 opacity-0 group-hover:opacity-100 transition-opacity">
+            <span class="material-symbols-outlined text-text-muted">chevron_right</span>
+        </div>
+    </div>
+    
+    <div class="feed-item group relative flex flex-col md:flex-row items-start md:items-center gap-4 p-4 rounded-xl border border-synapse-border bg-synapse-card/40 hover:bg-synapse-card hover:border-text-muted/30 transition-all cursor-pointer"
+         data-repo-id="NVIDIA/garak"
+         data-domain="AI & ML"
+         data-is-new="false"
+         data-change="-2"
+         onclick="selectRepo('NVIDIA/garak')">
+        <!-- Rank -->
+        <div class="flex flex-row md:flex-col items-center justify-center min-w-[3rem] gap-1 shrink-0">
+            <span class="text-2xl font-bold text-text-muted group-hover:text-white transition-colors font-mono">10</span>
+            <span class="px-1.5 py-0.5 rounded-full bg-red-500/10 text-red-400 text-[10px] font-bold border border-red-500/20 flex items-center">
+            <span class="material-symbols-outlined text-[10px] mr-0.5">arrow_downward</span>2
+        </span>
+        </div>
+
+        <!-- Content -->
+        <div class="flex-1 min-w-0 flex flex-col gap-1.5">
+            <div class="flex items-center gap-3 flex-wrap">
+                <h3 class="text-lg font-mono font-bold text-white group-hover:text-electric-cyan transition-colors truncate">NVIDIA/garak</h3>
+                
+            </div>
+            <p class="text-sm text-text-muted line-clamp-2 leading-relaxed">the LLM vulnerability scanner</p>
+            <div class="flex items-center gap-4 mt-1 flex-wrap">
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="w-2.5 h-2.5 rounded-full" style="background: #3572A5"></span>
+                    <span>Python</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="material-symbols-outlined text-xs">star</span>
+                    <span>12.6k</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-muted-mint">
+                    <span class="material-symbols-outlined text-xs">add</span>
+                    <span>+1,025</span>
+                </div>
+                <span class="px-1.5 py-0.5 rounded text-[10px] text-text-muted bg-synapse-border/50">AI & ML</span>
+            </div>
+        </div>
+
+        <!-- Arrow -->
+        <div class="hidden md:flex items-center justify-center pr-2 opacity-0 group-hover:opacity-100 transition-opacity">
+            <span class="material-symbols-outlined text-text-muted">chevron_right</span>
+        </div>
+    </div>
+    
+    <div class="feed-item group relative flex flex-col md:flex-row items-start md:items-center gap-4 p-4 rounded-xl border border-synapse-border bg-synapse-card/40 hover:bg-synapse-card hover:border-text-muted/30 transition-all cursor-pointer"
+         data-repo-id="alibaba/open-code-review"
+         data-domain="AI & ML"
+         data-is-new="true"
+         data-change="0"
+         onclick="selectRepo('alibaba/open-code-review')">
+        <!-- Rank -->
+        <div class="flex flex-row md:flex-col items-center justify-center min-w-[3rem] gap-1 shrink-0">
+            <span class="text-2xl font-bold text-text-muted group-hover:text-white transition-colors font-mono">11</span>
+            <span class="px-1.5 py-0.5 rounded-full bg-synapse-border text-text-muted text-[10px] font-bold">-</span>
+        </div>
+
+        <!-- Content -->
+        <div class="flex-1 min-w-0 flex flex-col gap-1.5">
+            <div class="flex items-center gap-3 flex-wrap">
+                <h3 class="text-lg font-mono font-bold text-white group-hover:text-electric-cyan transition-colors truncate">alibaba/open-code-review</h3>
+                <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-glow-amber/10 text-glow-amber border border-glow-amber/30 shadow-neon-amber animate-pulse">NEW</span>
+            </div>
+            <p class="text-sm text-text-muted line-clamp-2 leading-relaxed">Secure, fast, efficient, battle-tested at Alibaba&#39;s scale. Hybrid architecture code review tool: det...</p>
+            <div class="flex items-center gap-4 mt-1 flex-wrap">
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="w-2.5 h-2.5 rounded-full" style="background: #00ADD8"></span>
+                    <span>Go</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="material-symbols-outlined text-xs">star</span>
+                    <span>60.1k</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-muted-mint">
+                    <span class="material-symbols-outlined text-xs">add</span>
+                    <span>+63</span>
+                </div>
+                <span class="px-1.5 py-0.5 rounded text-[10px] text-text-muted bg-synapse-border/50">AI & ML</span>
+            </div>
+        </div>
+
+        <!-- Arrow -->
+        <div class="hidden md:flex items-center justify-center pr-2 opacity-0 group-hover:opacity-100 transition-opacity">
+            <span class="material-symbols-outlined text-text-muted">chevron_right</span>
+        </div>
+    </div>
+    
+    <div class="feed-item group relative flex flex-col md:flex-row items-start md:items-center gap-4 p-4 rounded-xl border border-synapse-border bg-synapse-card/40 hover:bg-synapse-card hover:border-text-muted/30 transition-all cursor-pointer"
+         data-repo-id="openhackai/OpenHack"
+         data-domain="Frontend"
+         data-is-new="false"
+         data-change="1"
+         onclick="selectRepo('openhackai/OpenHack')">
+        <!-- Rank -->
+        <div class="flex flex-row md:flex-col items-center justify-center min-w-[3rem] gap-1 shrink-0">
+            <span class="text-2xl font-bold text-text-muted group-hover:text-white transition-colors font-mono">12</span>
+            <span class="px-1.5 py-0.5 rounded-full bg-electric-cyan/10 text-electric-cyan text-[10px] font-bold border border-electric-cyan/20 flex items-center">
+            <span class="material-symbols-outlined text-[10px] mr-0.5">arrow_upward</span>1
+        </span>
+        </div>
+
+        <!-- Content -->
+        <div class="flex-1 min-w-0 flex flex-col gap-1.5">
+            <div class="flex items-center gap-3 flex-wrap">
+                <h3 class="text-lg font-mono font-bold text-white group-hover:text-electric-cyan transition-colors truncate">openhackai/OpenHack</h3>
+                
+            </div>
+            <p class="text-sm text-text-muted line-clamp-2 leading-relaxed">The #1 Open Source Pentest Harness</p>
+            <div class="flex items-center gap-4 mt-1 flex-wrap">
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="w-2.5 h-2.5 rounded-full" style="background: #3178c6"></span>
+                    <span>TypeScript</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="material-symbols-outlined text-xs">star</span>
+                    <span>5.2k</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-muted-mint">
+                    <span class="material-symbols-outlined text-xs">add</span>
+                    <span>+1,089</span>
+                </div>
+                <span class="px-1.5 py-0.5 rounded text-[10px] text-text-muted bg-synapse-border/50">Frontend</span>
+            </div>
+        </div>
+
+        <!-- Arrow -->
+        <div class="hidden md:flex items-center justify-center pr-2 opacity-0 group-hover:opacity-100 transition-opacity">
+            <span class="material-symbols-outlined text-text-muted">chevron_right</span>
+        </div>
+    </div>
+    
+    <div class="feed-item group relative flex flex-col md:flex-row items-start md:items-center gap-4 p-4 rounded-xl border border-synapse-border bg-synapse-card/40 hover:bg-synapse-card hover:border-text-muted/30 transition-all cursor-pointer"
+         data-repo-id="MengTo/Skills"
+         data-domain="AI & ML"
+         data-is-new="false"
+         data-change="-1"
+         onclick="selectRepo('MengTo/Skills')">
+        <!-- Rank -->
+        <div class="flex flex-row md:flex-col items-center justify-center min-w-[3rem] gap-1 shrink-0">
+            <span class="text-2xl font-bold text-text-muted group-hover:text-white transition-colors font-mono">13</span>
+            <span class="px-1.5 py-0.5 rounded-full bg-red-500/10 text-red-400 text-[10px] font-bold border border-red-500/20 flex items-center">
+            <span class="material-symbols-outlined text-[10px] mr-0.5">arrow_downward</span>1
+        </span>
+        </div>
+
+        <!-- Content -->
+        <div class="flex-1 min-w-0 flex flex-col gap-1.5">
+            <div class="flex items-center gap-3 flex-wrap">
+                <h3 class="text-lg font-mono font-bold text-white group-hover:text-electric-cyan transition-colors truncate">MengTo/Skills</h3>
+                
+            </div>
+            <p class="text-sm text-text-muted line-clamp-2 leading-relaxed">Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At ...</p>
+            <div class="flex items-center gap-4 mt-1 flex-wrap">
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="w-2.5 h-2.5 rounded-full" style="background: #e34c26"></span>
+                    <span>HTML</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="material-symbols-outlined text-xs">star</span>
+                    <span>13.3k</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-muted-mint">
+                    <span class="material-symbols-outlined text-xs">add</span>
+                    <span>+920</span>
+                </div>
+                <span class="px-1.5 py-0.5 rounded text-[10px] text-text-muted bg-synapse-border/50">AI & ML</span>
+            </div>
+        </div>
+
+        <!-- Arrow -->
+        <div class="hidden md:flex items-center justify-center pr-2 opacity-0 group-hover:opacity-100 transition-opacity">
+            <span class="material-symbols-outlined text-text-muted">chevron_right</span>
+        </div>
+    </div>
+    
+    <div class="feed-item group relative flex flex-col md:flex-row items-start md:items-center gap-4 p-4 rounded-xl border border-synapse-border bg-synapse-card/40 hover:bg-synapse-card hover:border-text-muted/30 transition-all cursor-pointer"
+         data-repo-id="1jehuang/jcode"
+         data-domain="AI & ML"
+         data-is-new="false"
+         data-change="-5"
+         onclick="selectRepo('1jehuang/jcode')">
+        <!-- Rank -->
+        <div class="flex flex-row md:flex-col items-center justify-center min-w-[3rem] gap-1 shrink-0">
+            <span class="text-2xl font-bold text-text-muted group-hover:text-white transition-colors font-mono">14</span>
+            <span class="px-1.5 py-0.5 rounded-full bg-red-500/10 text-red-400 text-[10px] font-bold border border-red-500/20 flex items-center">
+            <span class="material-symbols-outlined text-[10px] mr-0.5">arrow_downward</span>5
+        </span>
+        </div>
+
+        <!-- Content -->
+        <div class="flex-1 min-w-0 flex flex-col gap-1.5">
+            <div class="flex items-center gap-3 flex-wrap">
+                <h3 class="text-lg font-mono font-bold text-white group-hover:text-electric-cyan transition-colors truncate">1jehuang/jcode</h3>
+                
+            </div>
+            <p class="text-sm text-text-muted line-clamp-2 leading-relaxed">High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</p>
+            <div class="flex items-center gap-4 mt-1 flex-wrap">
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="w-2.5 h-2.5 rounded-full" style="background: #dea584"></span>
+                    <span>Rust</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="material-symbols-outlined text-xs">star</span>
+                    <span>23.8k</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-muted-mint">
+                    <span class="material-symbols-outlined text-xs">add</span>
+                    <span>+338</span>
+                </div>
+                <span class="px-1.5 py-0.5 rounded text-[10px] text-text-muted bg-synapse-border/50">AI & ML</span>
+            </div>
+        </div>
+
+        <!-- Arrow -->
+        <div class="hidden md:flex items-center justify-center pr-2 opacity-0 group-hover:opacity-100 transition-opacity">
+            <span class="material-symbols-outlined text-text-muted">chevron_right</span>
+        </div>
+    </div>
+    
+    <div class="feed-item group relative flex flex-col md:flex-row items-start md:items-center gap-4 p-4 rounded-xl border border-synapse-border bg-synapse-card/40 hover:bg-synapse-card hover:border-text-muted/30 transition-all cursor-pointer"
+         data-repo-id="fastrepl/anarlog"
+         data-domain="System"
+         data-is-new="false"
+         data-change="-9"
+         onclick="selectRepo('fastrepl/anarlog')">
+        <!-- Rank -->
+        <div class="flex flex-row md:flex-col items-center justify-center min-w-[3rem] gap-1 shrink-0">
+            <span class="text-2xl font-bold text-text-muted group-hover:text-white transition-colors font-mono">15</span>
+            <span class="px-1.5 py-0.5 rounded-full bg-red-500/10 text-red-400 text-[10px] font-bold border border-red-500/20 flex items-center">
+            <span class="material-symbols-outlined text-[10px] mr-0.5">arrow_downward</span>9
+        </span>
+        </div>
+
+        <!-- Content -->
+        <div class="flex-1 min-w-0 flex flex-col gap-1.5">
+            <div class="flex items-center gap-3 flex-wrap">
+                <h3 class="text-lg font-mono font-bold text-white group-hover:text-electric-cyan transition-colors truncate">fastrepl/anarlog</h3>
+                
+            </div>
+            <p class="text-sm text-text-muted line-clamp-2 leading-relaxed">Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust...</p>
+            <div class="flex items-center gap-4 mt-1 flex-wrap">
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="w-2.5 h-2.5 rounded-full" style="background: #dea584"></span>
+                    <span>Rust</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="material-symbols-outlined text-xs">star</span>
+                    <span>13.4k</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-muted-mint">
+                    <span class="material-symbols-outlined text-xs">add</span>
+                    <span>+802</span>
+                </div>
+                <span class="px-1.5 py-0.5 rounded text-[10px] text-text-muted bg-synapse-border/50">System</span>
+            </div>
+        </div>
+
+        <!-- Arrow -->
+        <div class="hidden md:flex items-center justify-center pr-2 opacity-0 group-hover:opacity-100 transition-opacity">
+            <span class="material-symbols-outlined text-text-muted">chevron_right</span>
+        </div>
+    </div>
+    
+    <div class="feed-item group relative flex flex-col md:flex-row items-start md:items-center gap-4 p-4 rounded-xl border border-synapse-border bg-synapse-card/40 hover:bg-synapse-card hover:border-text-muted/30 transition-all cursor-pointer"
+         data-repo-id="Leonxlnx/cinetic"
+         data-domain="AI & ML"
+         data-is-new="false"
+         data-change="-12"
+         onclick="selectRepo('Leonxlnx/cinetic')">
+        <!-- Rank -->
+        <div class="flex flex-row md:flex-col items-center justify-center min-w-[3rem] gap-1 shrink-0">
+            <span class="text-2xl font-bold text-text-muted group-hover:text-white transition-colors font-mono">16</span>
+            <span class="px-1.5 py-0.5 rounded-full bg-red-500/10 text-red-400 text-[10px] font-bold border border-red-500/20 flex items-center">
+            <span class="material-symbols-outlined text-[10px] mr-0.5">arrow_downward</span>12
+        </span>
+        </div>
+
+        <!-- Content -->
+        <div class="flex-1 min-w-0 flex flex-col gap-1.5">
+            <div class="flex items-center gap-3 flex-wrap">
+                <h3 class="text-lg font-mono font-bold text-white group-hover:text-electric-cyan transition-colors truncate">Leonxlnx/cinetic</h3>
+                
+            </div>
+            <p class="text-sm text-text-muted line-clamp-2 leading-relaxed">Cinematic launch films and motion design from code, directed by your coding agent.</p>
+            <div class="flex items-center gap-4 mt-1 flex-wrap">
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="w-2.5 h-2.5 rounded-full" style="background: #3178c6"></span>
+                    <span>TypeScript</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="material-symbols-outlined text-xs">star</span>
+                    <span>10.8k</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-muted-mint">
+                    <span class="material-symbols-outlined text-xs">add</span>
+                    <span>+1,949</span>
+                </div>
+                <span class="px-1.5 py-0.5 rounded text-[10px] text-text-muted bg-synapse-border/50">AI & ML</span>
+            </div>
+        </div>
+
+        <!-- Arrow -->
+        <div class="hidden md:flex items-center justify-center pr-2 opacity-0 group-hover:opacity-100 transition-opacity">
+            <span class="material-symbols-outlined text-text-muted">chevron_right</span>
+        </div>
+    </div>
+    
+    <div class="feed-item group relative flex flex-col md:flex-row items-start md:items-center gap-4 p-4 rounded-xl border border-synapse-border bg-synapse-card/40 hover:bg-synapse-card hover:border-text-muted/30 transition-all cursor-pointer"
+         data-repo-id="google/skills"
+         data-domain="AI & ML"
+         data-is-new="true"
+         data-change="0"
+         onclick="selectRepo('google/skills')">
+        <!-- Rank -->
+        <div class="flex flex-row md:flex-col items-center justify-center min-w-[3rem] gap-1 shrink-0">
+            <span class="text-2xl font-bold text-text-muted group-hover:text-white transition-colors font-mono">17</span>
+            <span class="px-1.5 py-0.5 rounded-full bg-synapse-border text-text-muted text-[10px] font-bold">-</span>
+        </div>
+
+        <!-- Content -->
+        <div class="flex-1 min-w-0 flex flex-col gap-1.5">
+            <div class="flex items-center gap-3 flex-wrap">
+                <h3 class="text-lg font-mono font-bold text-white group-hover:text-electric-cyan transition-colors truncate">google/skills</h3>
+                <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-glow-amber/10 text-glow-amber border border-glow-amber/30 shadow-neon-amber animate-pulse">NEW</span>
+            </div>
+            <p class="text-sm text-text-muted line-clamp-2 leading-relaxed">Agent Skills for Google products and technologies</p>
+            <div class="flex items-center gap-4 mt-1 flex-wrap">
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="w-2.5 h-2.5 rounded-full" style="background: #3572A5"></span>
+                    <span>Python</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="material-symbols-outlined text-xs">star</span>
+                    <span>26.9k</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-muted-mint">
+                    <span class="material-symbols-outlined text-xs">add</span>
+                    <span>+117</span>
+                </div>
+                <span class="px-1.5 py-0.5 rounded text-[10px] text-text-muted bg-synapse-border/50">AI & ML</span>
+            </div>
+        </div>
+
+        <!-- Arrow -->
+        <div class="hidden md:flex items-center justify-center pr-2 opacity-0 group-hover:opacity-100 transition-opacity">
+            <span class="material-symbols-outlined text-text-muted">chevron_right</span>
+        </div>
+    </div>
+    
+    <div class="feed-item group relative flex flex-col md:flex-row items-start md:items-center gap-4 p-4 rounded-xl border border-synapse-border bg-synapse-card/40 hover:bg-synapse-card hover:border-text-muted/30 transition-all cursor-pointer"
+         data-repo-id="twbs/bootstrap"
+         data-domain="Frontend"
+         data-is-new="true"
+         data-change="0"
+         onclick="selectRepo('twbs/bootstrap')">
+        <!-- Rank -->
+        <div class="flex flex-row md:flex-col items-center justify-center min-w-[3rem] gap-1 shrink-0">
+            <span class="text-2xl font-bold text-text-muted group-hover:text-white transition-colors font-mono">18</span>
+            <span class="px-1.5 py-0.5 rounded-full bg-synapse-border text-text-muted text-[10px] font-bold">-</span>
+        </div>
+
+        <!-- Content -->
+        <div class="flex-1 min-w-0 flex flex-col gap-1.5">
+            <div class="flex items-center gap-3 flex-wrap">
+                <h3 class="text-lg font-mono font-bold text-white group-hover:text-electric-cyan transition-colors truncate">twbs/bootstrap</h3>
+                <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-glow-amber/10 text-glow-amber border border-glow-amber/30 shadow-neon-amber animate-pulse">NEW</span>
+            </div>
+            <p class="text-sm text-text-muted line-clamp-2 leading-relaxed">The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first project...</p>
+            <div class="flex items-center gap-4 mt-1 flex-wrap">
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="w-2.5 h-2.5 rounded-full" style="background: #f1e05a"></span>
+                    <span>JavaScript</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="material-symbols-outlined text-xs">star</span>
+                    <span>175.5k</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-muted-mint">
+                    <span class="material-symbols-outlined text-xs">add</span>
+                    <span>+22</span>
+                </div>
+                <span class="px-1.5 py-0.5 rounded text-[10px] text-text-muted bg-synapse-border/50">Frontend</span>
+            </div>
+        </div>
+
+        <!-- Arrow -->
+        <div class="hidden md:flex items-center justify-center pr-2 opacity-0 group-hover:opacity-100 transition-opacity">
+            <span class="material-symbols-outlined text-text-muted">chevron_right</span>
+        </div>
+    </div>
+    
+    <div class="feed-item group relative flex flex-col md:flex-row items-start md:items-center gap-4 p-4 rounded-xl border border-synapse-border bg-synapse-card/40 hover:bg-synapse-card hover:border-text-muted/30 transition-all cursor-pointer"
+         data-repo-id="Jakubantalik/transitions.dev"
+         data-domain="AI & ML"
+         data-is-new="true"
+         data-change="0"
+         onclick="selectRepo('Jakubantalik/transitions.dev')">
+        <!-- Rank -->
+        <div class="flex flex-row md:flex-col items-center justify-center min-w-[3rem] gap-1 shrink-0">
+            <span class="text-2xl font-bold text-text-muted group-hover:text-white transition-colors font-mono">19</span>
+            <span class="px-1.5 py-0.5 rounded-full bg-synapse-border text-text-muted text-[10px] font-bold">-</span>
+        </div>
+
+        <!-- Content -->
+        <div class="flex-1 min-w-0 flex flex-col gap-1.5">
+            <div class="flex items-center gap-3 flex-wrap">
+                <h3 class="text-lg font-mono font-bold text-white group-hover:text-electric-cyan transition-colors truncate">Jakubantalik/transitions.dev</h3>
+                <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-glow-amber/10 text-glow-amber border border-glow-amber/30 shadow-neon-amber animate-pulse">NEW</span>
+            </div>
+            <p class="text-sm text-text-muted line-clamp-2 leading-relaxed">UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.</p>
+            <div class="flex items-center gap-4 mt-1 flex-wrap">
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="w-2.5 h-2.5 rounded-full" style="background: #e34c26"></span>
+                    <span>HTML</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="material-symbols-outlined text-xs">star</span>
+                    <span>7.6k</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-muted-mint">
+                    <span class="material-symbols-outlined text-xs">add</span>
+                    <span>+127</span>
+                </div>
+                <span class="px-1.5 py-0.5 rounded text-[10px] text-text-muted bg-synapse-border/50">AI & ML</span>
+            </div>
+        </div>
+
+        <!-- Arrow -->
+        <div class="hidden md:flex items-center justify-center pr-2 opacity-0 group-hover:opacity-100 transition-opacity">
+            <span class="material-symbols-outlined text-text-muted">chevron_right</span>
+        </div>
+    </div>
+    
+    <div class="feed-item group relative flex flex-col md:flex-row items-start md:items-center gap-4 p-4 rounded-xl border border-synapse-border bg-synapse-card/40 hover:bg-synapse-card hover:border-text-muted/30 transition-all cursor-pointer"
+         data-repo-id="vitejs/vite"
+         data-domain="Frontend"
+         data-is-new="true"
+         data-change="0"
+         onclick="selectRepo('vitejs/vite')">
+        <!-- Rank -->
+        <div class="flex flex-row md:flex-col items-center justify-center min-w-[3rem] gap-1 shrink-0">
+            <span class="text-2xl font-bold text-text-muted group-hover:text-white transition-colors font-mono">20</span>
+            <span class="px-1.5 py-0.5 rounded-full bg-synapse-border text-text-muted text-[10px] font-bold">-</span>
+        </div>
+
+        <!-- Content -->
+        <div class="flex-1 min-w-0 flex flex-col gap-1.5">
+            <div class="flex items-center gap-3 flex-wrap">
+                <h3 class="text-lg font-mono font-bold text-white group-hover:text-electric-cyan transition-colors truncate">vitejs/vite</h3>
+                <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-glow-amber/10 text-glow-amber border border-glow-amber/30 shadow-neon-amber animate-pulse">NEW</span>
+            </div>
+            <p class="text-sm text-text-muted line-clamp-2 leading-relaxed">Next generation frontend tooling. It&#39;s fast!</p>
+            <div class="flex items-center gap-4 mt-1 flex-wrap">
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="w-2.5 h-2.5 rounded-full" style="background: #3178c6"></span>
+                    <span>TypeScript</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-text-muted">
+                    <span class="material-symbols-outlined text-xs">star</span>
+                    <span>84.9k</span>
+                </div>
+                <div class="flex items-center gap-1.5 text-xs text-muted-mint">
+                    <span class="material-symbols-outlined text-xs">add</span>
+                    <span>+42</span>
+                </div>
+                <span class="px-1.5 py-0.5 rounded text-[10px] text-text-muted bg-synapse-border/50">Frontend</span>
+            </div>
+        </div>
+
+        <!-- Arrow -->
+        <div class="hidden md:flex items-center justify-center pr-2 opacity-0 group-hover:opacity-100 transition-opacity">
+            <span class="material-symbols-outlined text-text-muted">chevron_right</span>
+        </div>
+    </div>
+    
+            </div>
+        </div>
+    </main>
+
+    
+    <aside id="detail-panel" class="w-[400px] h-full flex flex-col glass-panel border-l border-synapse-border shrink-0 z-20 overflow-y-auto hidden xl:flex">
+        <!-- Placeholder when nothing selected -->
+        <div id="detail-placeholder" class="flex-1 flex items-center justify-center">
+            <div class="text-center text-text-muted">
+                <span class="material-symbols-outlined text-4xl mb-2 block">touch_app</span>
+                <p class="text-sm">点击左侧项目查看详情</p>
+            </div>
+        </div>
+
+        <!-- Detail Content (hidden by default) -->
+        <div id="detail-content" class="hidden">
+            <!-- Sticky Header -->
+            <div class="p-6 pb-4 bg-[#0D1117]/90 backdrop-blur-md sticky top-0 z-10 border-b border-synapse-border">
+                <div class="flex items-center justify-between mb-2">
+                    <span id="detail-rank" class="px-2 py-0.5 rounded bg-synapse-border/50 text-xs text-text-muted font-mono">排名 #1</span>
+                    <div class="flex gap-2">
+                        <span id="detail-new-badge" class="hidden px-2 py-0.5 rounded text-[10px] font-bold bg-glow-amber/10 text-glow-amber border border-glow-amber/30 animate-pulse">NEW</span>
+                        <button onclick="copyToClipboard()" class="p-1.5 hover:bg-synapse-border rounded transition-colors text-text-muted hover:text-white" title="Copy link">
+                            <span class="material-symbols-outlined text-sm">share</span>
+                        </button>
+                    </div>
+                </div>
+                <h2 id="detail-name" class="text-2xl font-mono font-bold text-white leading-tight mb-2">Project Name</h2>
+                <p id="detail-author" class="text-sm text-electric-cyan font-mono mb-3">@owner</p>
+                <div id="detail-tags" class="flex gap-2 flex-wrap mb-4">
+                    <!-- Tags will be inserted here -->
+                </div>
+                <a id="detail-repo-link" href="#" target="_blank" class="flex items-center justify-center gap-2 w-full py-2.5 rounded-lg bg-electric-cyan hover:bg-cyan-400 text-black font-bold transition-all shadow-neon-cyan text-sm">
+                    <span class="material-symbols-outlined text-lg">code</span>
+                    查看仓库
+                </a>
+            </div>
+
+            <div class="p-6 space-y-5">
+                <!-- Description -->
+                <div class="glass-card rounded-xl p-4">
+                    <p id="detail-desc" class="text-sm text-text-muted leading-relaxed">
+                        Project description will appear here...
+                    </p>
+                </div>
+
+                <!-- Star Stats -->
+                <div class="glass-card rounded-xl p-4">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="flex items-center gap-2">
+                            <span class="material-symbols-outlined text-muted-mint text-lg">show_chart</span>
+                            <h4 class="text-sm font-bold text-white uppercase tracking-wide">Star 增长</h4>
+                        </div>
+                        <span id="detail-stars-today" class="text-xs font-mono text-muted-mint">+0 / 24h</span>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="flex items-center gap-2">
+                            <span class="material-symbols-outlined text-glow-amber">star</span>
+                            <span id="detail-total-stars" class="text-2xl font-bold text-white">0</span>
+                        </div>
+                        <div class="flex-1 h-2 bg-synapse-border rounded-full overflow-hidden">
+                            <div id="detail-stars-bar" class="h-full bg-gradient-to-r from-electric-cyan to-muted-mint rounded-full" style="width: 0%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI Summary -->
+                <div id="detail-ai-section" class="glass-card rounded-xl p-4 border-l-2 border-l-glow-amber hidden">
+                    <div class="flex items-center gap-2 mb-3">
+                        <span class="material-symbols-outlined text-glow-amber text-lg">auto_awesome</span>
+                        <h4 class="text-sm font-bold text-white uppercase tracking-wide">AI 总结</h4>
+                    </div>
+                    <p id="detail-ai-summary" class="text-sm text-text-muted leading-relaxed mb-3"></p>
+                    <ul id="detail-ai-highlights" class="space-y-1 text-xs text-text-muted"></ul>
+                    <p id="detail-ai-usecases" class="text-xs text-text-muted mt-3 pt-3 border-t border-synapse-border"></p>
+                </div>
+
+                <!-- Maintainer -->
+                <div class="glass-card rounded-xl p-4 flex items-center gap-3">
+                    <img id="detail-avatar" src="" alt="avatar" class="w-10 h-10 rounded-full ring-1 ring-synapse-border bg-synapse-card">
+                    <div class="flex flex-col">
+                        <span class="text-xs text-text-muted uppercase">维护者</span>
+                        <span id="detail-maintainer" class="text-sm font-bold text-white">Owner</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </aside>
+    
+
+    
+    <script>
+    window.REPO_DATA = {"sickn33/agentic-awesome-skills": {"rank": 1, "name": "agentic-awesome-skills", "fullName": "sickn33/agentic-awesome-skills", "owner": "sickn33", "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.", "url": "https://github.com/sickn33/agentic-awesome-skills", "stars": "54,347", "starsToday": "828", "language": "Python", "langColor": "#3572A5", "score": 9, "domain": "AI & ML", "isNew": false, "change": 0, "avatar": "https://github.com/sickn33.png?size=80", "aiSummary": "为AI编程代理提供可安装技能库与本地目录发现工具。", "aiHighlights": ["3913+可复用技能文档，覆盖代码审查到迁移规划等任务", "AAS Core 支持本地目录检索、技能推荐与计划预览，并提供CLI/MCP/插件接入"], "aiUseCases": "为Claude/Codex/Cursor等代理快速复用标准流程。"}, "google-research/harness2": {"rank": 2, "name": "harness2", "fullName": "google-research/harness2", "owner": "google-research", "description": "", "url": "https://github.com/google-research/harness2", "stars": "32,635", "starsToday": "510", "language": "Python", "langColor": "#3572A5", "score": 9, "domain": "Other", "isNew": true, "change": 0, "avatar": "https://github.com/google-research.png?size=80", "aiSummary": "一个让大模型代理自动迭代提示与工具的递归框架，提升任务表现。", "aiHighlights": ["提出“Propose–Probe–Compose”无标注对比式迭代，自动改进当前任务执行harness", "通过持久化改进harness沉淀跨任务经验，支持并行/串行递归与多基准评测"], "aiUseCases": "构建可自优化的通用AI代理系统"}, "nextlevelbuilder/ui-ux-pro-max-skill": {"rank": 3, "name": "ui-ux-pro-max-skill", "fullName": "nextlevelbuilder/ui-ux-pro-max-skill", "owner": "nextlevelbuilder", "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.", "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill", "stars": "167,646", "starsToday": "432", "language": "Python", "langColor": "#3572A5", "score": 9, "domain": "Other", "isNew": true, "change": 0, "avatar": "https://github.com/nextlevelbuilder.png?size=80", "aiSummary": "一个AI设计助手，自动生成多平台专业UI/UX设计系统与规范。", "aiHighlights": ["内置Design System Generator，基于需求秒级生成完整设计系统", "面向多平台与多框架输出设计建议与风格规范"], "aiUseCases": "快速搭建产品UI规范与跨端设计落地"}, "earendil-works/pi": {"rank": 4, "name": "pi", "fullName": "earendil-works/pi", "owner": "earendil-works", "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI", "url": "https://github.com/earendil-works/pi", "stars": "128,674", "starsToday": "321", "language": "TypeScript", "langColor": "#3178c6", "score": 9, "domain": "AI & ML", "isNew": true, "change": 0, "avatar": "https://github.com/earendil-works.png?size=80", "aiSummary": "Pi 是可扩展的 AI Agent 工具包，提供统一 LLM 接口与命令行/TUI。", "aiHighlights": ["统一 LLM API + Agent Loop，支持交互、JSON/打印模式与 RPC/SDK 集成", "高度可定制：扩展/技能/提示模板/主题，可打包成 npm/git 包复用分享"], "aiUseCases": "打造可定制编码助手与自动化脚本"}, "hacksider/Deep-Live-Cam": {"rank": 5, "name": "Deep-Live-Cam", "fullName": "hacksider/Deep-Live-Cam", "owner": "hacksider", "description": "real time face swap and one-click video deepfake with only a single image", "url": "https://github.com/hacksider/Deep-Live-Cam", "stars": "100,914", "starsToday": "417", "language": "Python", "langColor": "#3572A5", "score": 9, "domain": "System", "isNew": true, "change": 0, "avatar": "https://github.com/hacksider.png?size=80", "aiSummary": "用一张人脸图片即可实时换脸，并一键生成视频深度伪造效果。", "aiHighlights": ["支持实时人脸替换与视频深度伪造，操作门槛低", "内置不当内容检测与合规声明，强调负责任使用"], "aiUseCases": "短视频创作、角色动画、虚拟试衣与特效制作"}, "NVIDIA/NOCA": {"rank": 6, "name": "NOCA", "fullName": "NVIDIA/NOCA", "owner": "NVIDIA", "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.", "url": "https://github.com/NVIDIA/NOCA", "stars": "9,503", "starsToday": "2,518", "language": "Python", "langColor": "#3572A5", "score": 8, "domain": "AI & ML", "isNew": true, "change": 0, "avatar": "https://github.com/NVIDIA.png?size=80", "aiSummary": "NOCA让你用终端统一调度AI代理，在隔离桌面/浏览器/终端上执行任务并审计全过程。", "aiHighlights": ["支持多台目标桌面并行实验，集中脚本化运行与回放检查", "面向安全研究：沙箱策略、凭据隔离与工具审批可控可审计"], "aiUseCases": "安全可控的AI电脑操作实验与评测"}, "google/GNM": {"rank": 7, "name": "GNM", "fullName": "google/GNM", "owner": "google", "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.", "url": "https://github.com/google/GNM", "stars": "8,483", "starsToday": "2,312", "language": "Python", "langColor": "#3572A5", "score": 8, "domain": "AI & ML", "isNew": false, "change": -2, "avatar": "https://github.com/google.png?size=80", "aiSummary": "Google开源高精度3D参数化人体模型与单目预测拟合工具生态", "aiHighlights": ["提供高保真GNM Head与GNM Body预览等统计参数化人体模型", "配套单目推理与拟合感知栈，Apache-2.0可商用"], "aiUseCases": "人脸/人体重建、虚拟人、视觉生成与动捕"}, "deepseek-ai/3FS": {"rank": 8, "name": "3FS", "fullName": "deepseek-ai/3FS", "owner": "deepseek-ai", "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.", "url": "https://github.com/deepseek-ai/3FS", "stars": "12,282", "starsToday": "568", "language": "C++", "langColor": "#f34b7d", "score": 8, "domain": "System", "isNew": false, "change": 2, "avatar": "https://github.com/deepseek-ai.png?size=80", "aiSummary": "面向AI训练推理的高性能分布式文件系统，提供共享存储与强一致访问。", "aiHighlights": ["利用SSD与RDMA的解耦架构，汇聚海量存储与带宽", "基于CRAQ强一致复制与文件接口，易用且便于开发"], "aiUseCases": "AI训练数据读取、数据准备与高吞吐checkpoint"}, "HKUDS/Vibe-Trading": {"rank": 9, "name": "Vibe-Trading", "fullName": "HKUDS/Vibe-Trading", "owner": "HKUDS", "description": "\\\"Vibe-Trading: Your Personal Trading Agent\\\"", "url": "https://github.com/HKUDS/Vibe-Trading", "stars": "42,654", "starsToday": "838", "language": "Python", "langColor": "#3572A5", "score": 8, "domain": "AI & ML", "isNew": false, "change": -2, "avatar": "https://github.com/HKUDS.png?size=80", "aiSummary": "一个一键部署的个人交易智能体框架，集回测、策略与自动化交易于一体。", "aiHighlights": ["一条命令集成完整交易能力：数据、回测、执行与报告", "提供文档/示例与API/MCP接口，便于接入各类Agent与工具链"], "aiUseCases": "量化策略回测验证与自动化交易执行"}, "NVIDIA/garak": {"rank": 10, "name": "garak", "fullName": "NVIDIA/garak", "owner": "NVIDIA", "description": "the LLM vulnerability scanner", "url": "https://github.com/NVIDIA/garak", "stars": "12,647", "starsToday": "1,025", "language": "Python", "langColor": "#3572A5", "score": 8, "domain": "AI & ML", "isNew": false, "change": -2, "avatar": "https://github.com/NVIDIA.png?size=80", "aiSummary": "用于扫描LLM与应用安全弱点的自动化红队测试工具。", "aiHighlights": ["内置190+探针，覆盖幻觉、泄露、注入、越狱等风险", "支持从裸模型到带护栏与工具的完整应用评估"], "aiUseCases": "上线前安全评估与持续红队巡检"}, "alibaba/open-code-review": {"rank": 11, "name": "open-code-review", "fullName": "alibaba/open-code-review", "owner": "alibaba", "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.", "url": "https://github.com/alibaba/open-code-review", "stars": "60,121", "starsToday": "63", "language": "Go", "langColor": "#00ADD8", "score": 8, "domain": "AI & ML", "isNew": true, "change": 0, "avatar": "https://github.com/alibaba.png?size=80", "aiSummary": null, "aiHighlights": [], "aiUseCases": null}, "openhackai/OpenHack": {"rank": 12, "name": "OpenHack", "fullName": "openhackai/OpenHack", "owner": "openhackai", "description": "The #1 Open Source Pentest Harness", "url": "https://github.com/openhackai/OpenHack", "stars": "5,211", "starsToday": "1,089", "language": "TypeScript", "langColor": "#3178c6", "score": 8, "domain": "Frontend", "isNew": false, "change": 1, "avatar": "https://github.com/openhackai.png?size=80", "aiSummary": null, "aiHighlights": [], "aiUseCases": null}, "MengTo/Skills": {"rank": 13, "name": "Skills", "fullName": "MengTo/Skills", "owner": "MengTo", "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.", "url": "https://github.com/MengTo/Skills", "stars": "13,299", "starsToday": "920", "language": "HTML", "langColor": "#e34c26", "score": 8, "domain": "AI & ML", "isNew": false, "change": -1, "avatar": "https://github.com/MengTo.png?size=80", "aiSummary": null, "aiHighlights": [], "aiUseCases": null}, "1jehuang/jcode": {"rank": 14, "name": "jcode", "fullName": "1jehuang/jcode", "owner": "1jehuang", "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows", "url": "https://github.com/1jehuang/jcode", "stars": "23,806", "starsToday": "338", "language": "Rust", "langColor": "#dea584", "score": 8, "domain": "AI & ML", "isNew": false, "change": -5, "avatar": "https://github.com/1jehuang.png?size=80", "aiSummary": null, "aiHighlights": [], "aiUseCases": null}, "fastrepl/anarlog": {"rank": 15, "name": "anarlog", "fullName": "fastrepl/anarlog", "owner": "fastrepl", "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.", "url": "https://github.com/fastrepl/anarlog", "stars": "13,413", "starsToday": "802", "language": "Rust", "langColor": "#dea584", "score": 8, "domain": "System", "isNew": false, "change": -9, "avatar": "https://github.com/fastrepl.png?size=80", "aiSummary": null, "aiHighlights": [], "aiUseCases": null}, "Leonxlnx/cinetic": {"rank": 16, "name": "cinetic", "fullName": "Leonxlnx/cinetic", "owner": "Leonxlnx", "description": "Cinematic launch films and motion design from code, directed by your coding agent.", "url": "https://github.com/Leonxlnx/cinetic", "stars": "10,786", "starsToday": "1,949", "language": "TypeScript", "langColor": "#3178c6", "score": 8, "domain": "AI & ML", "isNew": false, "change": -12, "avatar": "https://github.com/Leonxlnx.png?size=80", "aiSummary": null, "aiHighlights": [], "aiUseCases": null}, "google/skills": {"rank": 17, "name": "skills", "fullName": "google/skills", "owner": "google", "description": "Agent Skills for Google products and technologies", "url": "https://github.com/google/skills", "stars": "26,850", "starsToday": "117", "language": "Python", "langColor": "#3572A5", "score": 7, "domain": "AI & ML", "isNew": true, "change": 0, "avatar": "https://github.com/google.png?size=80", "aiSummary": null, "aiHighlights": [], "aiUseCases": null}, "twbs/bootstrap": {"rank": 18, "name": "bootstrap", "fullName": "twbs/bootstrap", "owner": "twbs", "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.", "url": "https://github.com/twbs/bootstrap", "stars": "175,484", "starsToday": "22", "language": "JavaScript", "langColor": "#f1e05a", "score": 7, "domain": "Frontend", "isNew": true, "change": 0, "avatar": "https://github.com/twbs.png?size=80", "aiSummary": null, "aiHighlights": [], "aiUseCases": null}, "Jakubantalik/transitions.dev": {"rank": 19, "name": "transitions.dev", "fullName": "Jakubantalik/transitions.dev", "owner": "Jakubantalik", "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.", "url": "https://github.com/Jakubantalik/transitions.dev", "stars": "7,609", "starsToday": "127", "language": "HTML", "langColor": "#e34c26", "score": 7, "domain": "AI & ML", "isNew": true, "change": 0, "avatar": "https://github.com/Jakubantalik.png?size=80", "aiSummary": null, "aiHighlights": [], "aiUseCases": null}, "vitejs/vite": {"rank": 20, "name": "vite", "fullName": "vitejs/vite", "owner": "vitejs", "description": "Next generation frontend tooling. It's fast!", "url": "https://github.com/vitejs/vite", "stars": "84,865", "starsToday": "42", "language": "TypeScript", "langColor": "#3178c6", "score": 7, "domain": "Frontend", "isNew": true, "change": 0, "avatar": "https://github.com/vitejs.png?size=80", "aiSummary": null, "aiHighlights": [], "aiUseCases": null}};
+    </script>
+    
+
+    <script>
+    // 当前选中的 repo
+    var currentRepoId = null;
+
+    // 选中 repo 并更新详情面板
+    function selectRepo(repoId) {
+        var repo = window.REPO_DATA[repoId];
+        if (!repo) return;
+
+        currentRepoId = repoId;
+
+        // 更新选中状态
+        document.querySelectorAll('.feed-item').forEach(function(item) {
+            item.classList.remove('selected');
+            if (item.dataset.repoId === repoId) {
+                item.classList.add('selected');
+            }
+        });
+
+        // 显示详情内容
+        document.getElementById('detail-placeholder').classList.add('hidden');
+        document.getElementById('detail-content').classList.remove('hidden');
+
+        // 填充数据
+        document.getElementById('detail-rank').textContent = 'Rank #' + repo.rank;
+        document.getElementById('detail-name').textContent = repo.name;
+        document.getElementById('detail-author').textContent = '@' + repo.owner;
+        document.getElementById('detail-desc').textContent = repo.description;
+        document.getElementById('detail-repo-link').href = repo.url;
+        document.getElementById('detail-total-stars').textContent = repo.stars;
+        document.getElementById('detail-stars-today').textContent = '+' + repo.starsToday + ' / 24h';
+        document.getElementById('detail-maintainer').textContent = repo.owner;
+        document.getElementById('detail-avatar').src = repo.avatar;
+
+        // NEW 徽章
+        var newBadge = document.getElementById('detail-new-badge');
+        if (repo.isNew) {
+            newBadge.classList.remove('hidden');
+        } else {
+            newBadge.classList.add('hidden');
+        }
+
+        // 标签
+        var tagsContainer = document.getElementById('detail-tags');
+        tagsContainer.innerHTML = '';
+
+        // 语言标签
+        var langTag = document.createElement('span');
+        langTag.className = 'px-2 py-0.5 rounded text-xs font-medium border';
+        langTag.style.backgroundColor = repo.langColor + '20';
+        langTag.style.color = repo.langColor;
+        langTag.style.borderColor = repo.langColor + '30';
+        langTag.textContent = repo.language;
+        tagsContainer.appendChild(langTag);
+
+        // 领域标签
+        var domainTag = document.createElement('span');
+        domainTag.className = 'px-2 py-0.5 rounded text-xs font-medium bg-synapse-border text-text-muted';
+        domainTag.textContent = repo.domain;
+        tagsContainer.appendChild(domainTag);
+
+        // 评分标签
+        var scoreTag = document.createElement('span');
+        scoreTag.className = 'px-2 py-0.5 rounded text-xs font-medium bg-electric-cyan/10 text-electric-cyan border border-electric-cyan/20';
+        scoreTag.textContent = repo.score + '/10';
+        tagsContainer.appendChild(scoreTag);
+
+        // Star 进度条
+        var maxStars = 50000;
+        try {
+            var starsNum = parseInt(repo.stars.replace(/,/g, ''));
+            var pct = Math.min((starsNum / maxStars) * 100, 100);
+            document.getElementById('detail-stars-bar').style.width = pct + '%';
+        } catch(e) {
+            document.getElementById('detail-stars-bar').style.width = '0%';
+        }
+
+        // AI 总结
+        var aiSection = document.getElementById('detail-ai-section');
+        if (repo.aiSummary) {
+            aiSection.classList.remove('hidden');
+            document.getElementById('detail-ai-summary').textContent = repo.aiSummary;
+
+            var highlightsList = document.getElementById('detail-ai-highlights');
+            highlightsList.innerHTML = '';
+            if (repo.aiHighlights && repo.aiHighlights.length > 0) {
+                repo.aiHighlights.forEach(function(h) {
+                    var li = document.createElement('li');
+                    li.className = 'flex items-start gap-2';
+                    li.innerHTML = '<span class="text-electric-cyan mt-0.5">•</span><span>' + h + '</span>';
+                    highlightsList.appendChild(li);
+                });
+            }
+
+            if (repo.aiUseCases) {
+                document.getElementById('detail-ai-usecases').textContent = '适用场景: ' + repo.aiUseCases;
+            } else {
+                document.getElementById('detail-ai-usecases').textContent = '';
+            }
+        } else {
+            aiSection.classList.add('hidden');
+        }
+    }
+
+    // 复制链接
+    function copyToClipboard() {
+        if (currentRepoId && window.REPO_DATA[currentRepoId]) {
+            navigator.clipboard.writeText(window.REPO_DATA[currentRepoId].url);
+            alert('Link copied!');
+        }
+    }
+
+    // 筛选功能
+    function filterByDomain(domain) {
+        document.querySelectorAll('.feed-item').forEach(function(item) {
+            if (domain === 'all') {
+                item.style.display = '';
+            } else if (domain === 'new') {
+                item.style.display = item.dataset.isNew === 'true' ? '' : 'none';
+            } else if (domain === 'rising') {
+                var change = parseInt(item.dataset.change) || 0;
+                item.style.display = change > 0 ? '' : 'none';
+            } else {
+                item.style.display = item.dataset.domain === domain ? '' : 'none';
+            }
+        });
+    }
+
+    // 搜索功能
+    function filterBySearch(query) {
+        query = query.toLowerCase();
+        document.querySelectorAll('.feed-item').forEach(function(item) {
+            var repoId = item.dataset.repoId.toLowerCase();
+            item.style.display = repoId.includes(query) ? '' : 'none';
+        });
+    }
+
+    // 侧边栏导航点击
+    document.querySelectorAll('.nav-item, .nav-item-active').forEach(function(item) {
+        item.addEventListener('click', function(e) {
+            e.preventDefault();
+
+            // 更新激活状态
+            document.querySelectorAll('.nav-item, .nav-item-active').forEach(function(n) {
+                n.className = n.className.replace('nav-item-active', 'nav-item')
+                    .replace('text-electric-cyan', 'text-text-muted');
+            });
+            this.className = this.className.replace('nav-item', 'nav-item-active');
+
+            // 筛选
+            filterByDomain(this.dataset.filter);
+        });
+    });
+
+    // 默认选中第一个
+    document.addEventListener('DOMContentLoaded', function() {
+        var firstItem = document.querySelector('.feed-item');
+        if (firstItem) {
+            selectRepo(firstItem.dataset.repoId);
+        }
+    });
+    </script>
+</body>
+</html>

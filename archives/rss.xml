@@ -1,72 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GitHub Trending 每日热榜</title><link>https://github.com/trending</link><description>每日追踪 GitHub Trending 热门项目，AI 智能解读</description><language>zh-CN</language><pubDate>Tue, 22 Dec 2026 07:09:40 +0000</pubDate><lastBuildDate>Tue, 22 Dec 2026 07:09:40 +0000</lastBuildDate><item><title>#1 sickn33/agentic-awesome-skills (+753 stars)</title><link>https://github.com/sickn33/agentic-awesome-skills</link><description>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GitHub Trending 每日热榜</title><link>https://github.com/trending</link><description>每日追踪 GitHub Trending 热门项目，AI 智能解读</description><language>zh-CN</language><pubDate>Wed, 23 Dec 2026 06:44:40 +0000</pubDate><lastBuildDate>Wed, 23 Dec 2026 06:44:40 +0000</lastBuildDate><item><title>#1 sickn33/agentic-awesome-skills (+828 stars)</title><link>https://github.com/sickn33/agentic-awesome-skills</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;sickn33/agentic-awesome-skills&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.&lt;/p&gt;
-&lt;p&gt;⭐ 53,725 | +753 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.&lt;/p&gt;
+&lt;p&gt;⭐ 54,347 | +828 today | 🔧 Python&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/sickn33/agentic-awesome-skills#2026-12-22</guid><pubDate>Tue, 22 Dec 2026 07:09:40 +0000</pubDate></item><item><title>#2 debpalash/VoiceStudio (+1,640 stars)</title><link>https://github.com/debpalash/VoiceStudio</link><description>
+</description><guid isPermaLink="false">https://github.com/sickn33/agentic-awesome-skills#2026-12-23</guid><pubDate>Wed, 23 Dec 2026 06:44:40 +0000</pubDate></item><item><title>#2 google-research/harness2 (+510 stars)</title><link>https://github.com/google-research/harness2</link><description>
 &lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;debpalash/VoiceStudio&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.&lt;/p&gt;
-&lt;p&gt;⭐ 133,607 | +1,640 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;google-research/harness2&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;⭐ 32,635 | +510 today | 🔧 Python&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/debpalash/VoiceStudio#2026-12-22</guid><pubDate>Tue, 22 Dec 2026 07:09:40 +0000</pubDate></item><item><title>#3 affaan-m/ECC (+616 stars)</title><link>https://github.com/affaan-m/ECC</link><description>
+</description><guid isPermaLink="false">https://github.com/google-research/harness2#2026-12-23</guid><pubDate>Wed, 23 Dec 2026 06:44:40 +0000</pubDate></item><item><title>#3 nextlevelbuilder/ui-ux-pro-max-skill (+432 stars)</title><link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link><description>
 &lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;affaan-m/ECC&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.&lt;/p&gt;
-&lt;p&gt;⭐ 326,451 | +616 today | 🔧 JavaScript&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;nextlevelbuilder/ui-ux-pro-max-skill&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.&lt;/p&gt;
+&lt;p&gt;⭐ 167,646 | +432 today | 🔧 Python&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/affaan-m/ECC#2026-12-22</guid><pubDate>Tue, 22 Dec 2026 07:09:40 +0000</pubDate></item><item><title>#4 Leonxlnx/cinetic (+1,926 stars)</title><link>https://github.com/Leonxlnx/cinetic</link><description>
+</description><guid isPermaLink="false">https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#2026-12-23</guid><pubDate>Wed, 23 Dec 2026 06:44:40 +0000</pubDate></item><item><title>#4 earendil-works/pi (+321 stars)</title><link>https://github.com/earendil-works/pi</link><description>
 &lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;Leonxlnx/cinetic&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Cinematic launch films and motion design from code, directed by your coding agent.&lt;/p&gt;
-&lt;p&gt;⭐ 9,438 | +1,926 today | 🔧 TypeScript&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;earendil-works/pi&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI&lt;/p&gt;
+&lt;p&gt;⭐ 128,674 | +321 today | 🔧 TypeScript&lt;/p&gt;
+&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/earendil-works/pi#2026-12-23</guid><pubDate>Wed, 23 Dec 2026 06:44:40 +0000</pubDate></item><item><title>#5 hacksider/Deep-Live-Cam (+417 stars)</title><link>https://github.com/hacksider/Deep-Live-Cam</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;hacksider/Deep-Live-Cam&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;real time face swap and one-click video deepfake with only a single image&lt;/p&gt;
+&lt;p&gt;⭐ 100,914 | +417 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/hacksider/Deep-Live-Cam#2026-12-23</guid><pubDate>Wed, 23 Dec 2026 06:44:40 +0000</pubDate></item><item><title>#6 NVIDIA/NOCA (+2,518 stars)</title><link>https://github.com/NVIDIA/NOCA</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;NVIDIA/NOCA&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.&lt;/p&gt;
+&lt;p&gt;⭐ 9,503 | +2,518 today | 🔧 Python&lt;/p&gt;
 &lt;p&gt;推荐指数: 8/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/Leonxlnx/cinetic#2026-12-22</guid><pubDate>Tue, 22 Dec 2026 07:09:40 +0000</pubDate></item><item><title>#5 google/GNM (+1,839 stars)</title><link>https://github.com/google/GNM</link><description>
+</description><guid isPermaLink="false">https://github.com/NVIDIA/NOCA#2026-12-23</guid><pubDate>Wed, 23 Dec 2026 06:44:40 +0000</pubDate></item><item><title>#7 google/GNM (+2,312 stars)</title><link>https://github.com/google/GNM</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;google/GNM&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;An open ecosystem of parametric human models and perception stacks, starting with GNM Head.&lt;/p&gt;
-&lt;p&gt;⭐ 7,274 | +1,839 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;⭐ 8,483 | +2,312 today | 🔧 Python&lt;/p&gt;
 &lt;p&gt;推荐指数: 8/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/google/GNM#2026-12-22</guid><pubDate>Tue, 22 Dec 2026 07:09:40 +0000</pubDate></item><item><title>#6 fastrepl/anarlog (+793 stars)</title><link>https://github.com/fastrepl/anarlog</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;fastrepl/anarlog&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.&lt;/p&gt;
-&lt;p&gt;⭐ 12,783 | +793 today | 🔧 Rust&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/fastrepl/anarlog#2026-12-22</guid><pubDate>Tue, 22 Dec 2026 07:09:40 +0000</pubDate></item><item><title>#7 HKUDS/Vibe-Trading (+311 stars)</title><link>https://github.com/HKUDS/Vibe-Trading</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;HKUDS/Vibe-Trading&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;"Vibe-Trading: Your Personal Trading Agent"&lt;/p&gt;
-&lt;p&gt;⭐ 41,936 | +311 today | 🔧 Python&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/HKUDS/Vibe-Trading#2026-12-22</guid><pubDate>Tue, 22 Dec 2026 07:09:40 +0000</pubDate></item><item><title>#8 NVIDIA/garak (+678 stars)</title><link>https://github.com/NVIDIA/garak</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;NVIDIA/garak&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;the LLM vulnerability scanner&lt;/p&gt;
-&lt;p&gt;⭐ 12,105 | +678 today | 🔧 Python&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/NVIDIA/garak#2026-12-22</guid><pubDate>Tue, 22 Dec 2026 07:09:40 +0000</pubDate></item><item><title>#9 1jehuang/jcode (+442 stars)</title><link>https://github.com/1jehuang/jcode</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;1jehuang/jcode&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows&lt;/p&gt;
-&lt;p&gt;⭐ 23,539 | +442 today | 🔧 Rust&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/1jehuang/jcode#2026-12-22</guid><pubDate>Tue, 22 Dec 2026 07:09:40 +0000</pubDate></item><item><title>#10 deepseek-ai/3FS (+396 stars)</title><link>https://github.com/deepseek-ai/3FS</link><description>
+</description><guid isPermaLink="false">https://github.com/google/GNM#2026-12-23</guid><pubDate>Wed, 23 Dec 2026 06:44:40 +0000</pubDate></item><item><title>#8 deepseek-ai/3FS (+568 stars)</title><link>https://github.com/deepseek-ai/3FS</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;deepseek-ai/3FS&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;A high-performance distributed file system designed to address the challenges of AI training and inference workloads.&lt;/p&gt;
-&lt;p&gt;⭐ 11,801 | +396 today | 🔧 C++&lt;/p&gt;
+&lt;p&gt;⭐ 12,282 | +568 today | 🔧 C++&lt;/p&gt;
 &lt;p&gt;推荐指数: 8/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/deepseek-ai/3FS#2026-12-22</guid><pubDate>Tue, 22 Dec 2026 07:09:40 +0000</pubDate></item></channel></rss>
+</description><guid isPermaLink="false">https://github.com/deepseek-ai/3FS#2026-12-23</guid><pubDate>Wed, 23 Dec 2026 06:44:40 +0000</pubDate></item><item><title>#9 HKUDS/Vibe-Trading (+838 stars)</title><link>https://github.com/HKUDS/Vibe-Trading</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;HKUDS/Vibe-Trading&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;"Vibe-Trading: Your Personal Trading Agent"&lt;/p&gt;
+&lt;p&gt;⭐ 42,654 | +838 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/HKUDS/Vibe-Trading#2026-12-23</guid><pubDate>Wed, 23 Dec 2026 06:44:40 +0000</pubDate></item><item><title>#10 NVIDIA/garak (+1,025 stars)</title><link>https://github.com/NVIDIA/garak</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;NVIDIA/garak&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;the LLM vulnerability scanner&lt;/p&gt;
+&lt;p&gt;⭐ 12,647 | +1,025 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/NVIDIA/garak#2026-12-23</guid><pubDate>Wed, 23 Dec 2026 06:44:40 +0000</pubDate></item></channel></rss>
