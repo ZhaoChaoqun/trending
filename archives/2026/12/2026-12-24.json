@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-24",
+  "updated_at": "2026-12-24 06:53:48",
+  "count": 23,
+  "rankings": [
+    {
+      "name": "ruvnet/RuView",
+      "rank": 1,
+      "stars": "110,212",
+      "stars_today": "649",
+      "language": "Rust",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video."
+    },
+    {
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "rank": 2,
+      "stars": "168,866",
+      "stars_today": "1,249",
+      "language": "Python",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+    },
+    {
+      "name": "earendil-works/pi",
+      "rank": 3,
+      "stars": "129,085",
+      "stars_today": "526",
+      "language": "TypeScript",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
+    },
+    {
+      "name": "alibaba/open-code-review",
+      "rank": 4,
+      "stars": "60,536",
+      "stars_today": "414",
+      "language": "Go",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
+    },
+    {
+      "name": "vllm-project/vllm",
+      "rank": 5,
+      "stars": "99,468",
+      "stars_today": "55",
+      "language": "Python",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs"
+    },
+    {
+      "name": "n8n-io/n8n",
+      "rank": 6,
+      "stars": "215,250",
+      "stars_today": "139",
+      "language": "TypeScript",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "rank": 7,
+      "stars": "8,970",
+      "stars_today": "851",
+      "language": "Python",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+    },
+    {
+      "name": "NVIDIA/NOCA",
+      "rank": 8,
+      "stars": "11,455",
+      "stars_today": "2,957",
+      "language": "Python",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
+    },
+    {
+      "name": "mrdoob/three.js",
+      "rank": 9,
+      "stars": "122,408",
+      "stars_today": "150",
+      "language": "JavaScript",
+      "description": "JavaScript 3D Library."
+    },
+    {
+      "name": "pydantic/pydantic",
+      "rank": 10,
+      "stars": "30,299",
+      "stars_today": "34",
+      "language": "Python",
+      "description": "Data validation using Python type hints"
+    },
+    {
+      "name": "golang/go",
+      "rank": 11,
+      "stars": "138,446",
+      "stars_today": "45",
+      "language": "Go",
+      "description": "The Go programming language"
+    },
+    {
+      "name": "electron/electron",
+      "rank": 12,
+      "stars": "124,574",
+      "stars_today": "17",
+      "language": "C++",
+      "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS"
+    },
+    {
+      "name": "appwrite/appwrite",
+      "rank": 13,
+      "stars": "59,295",
+      "stars_today": "34",
+      "language": "TypeScript",
+      "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more"
+    },
+    {
+      "name": "mlflow/mlflow",
+      "rank": 14,
+      "stars": "29,779",
+      "stars_today": "14",
+      "language": "Python",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data."
+    },
+    {
+      "name": "apache/kafka",
+      "rank": 15,
+      "stars": "34,501",
+      "stars_today": "17",
+      "language": "Java",
+      "description": "Apache Kafka - A distributed event streaming platform"
+    },
+    {
+      "name": "solidjs/solid",
+      "rank": 16,
+      "stars": "37,244",
+      "stars_today": "1",
+      "language": "TypeScript",
+      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces."
+    },
+    {
+      "name": "sveltejs/svelte",
+      "rank": 17,
+      "stars": "90,282",
+      "stars_today": "24",
+      "language": "JavaScript",
+      "description": "web development for the rest of us"
+    },
+    {
+      "name": "dmlc/xgboost",
+      "rank": 18,
+      "stars": "29,207",
+      "stars_today": "5",
+      "language": "C++",
+      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow"
+    },
+    {
+      "name": "eslint/eslint",
+      "rank": 19,
+      "stars": "27,796",
+      "stars_today": "4",
+      "language": "JavaScript",
+      "description": "Find and fix problems in your JavaScript code."
+    },
+    {
+      "name": "gohugoio/hugo",
+      "rank": 20,
+      "stars": "90,978",
+      "stars_today": "14",
+      "language": "Go",
+      "description": "The world’s fastest framework for building websites."
+    },
+    {
+      "name": "mongodb/mongo",
+      "rank": 21,
+      "stars": "28,820",
+      "stars_today": "7",
+      "language": "C++",
+      "description": "The MongoDB Database"
+    },
+    {
+      "name": "keycloak/keycloak",
+      "rank": 22,
+      "stars": "38,671",
+      "stars_today": "23",
+      "language": "Java",
+      "description": "Open Source Identity and Access Management For Modern Applications and Services"
+    },
+    {
+      "name": "evanw/esbuild",
+      "rank": 23,
+      "stars": "40,359",
+      "stars_today": "4",
+      "language": "Go",
+      "description": "An extremely fast bundler for the web"
+    }
+  ]
+}

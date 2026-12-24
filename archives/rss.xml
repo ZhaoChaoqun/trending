@@ -1,72 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GitHub Trending 每日热榜</title><link>https://github.com/trending</link><description>每日追踪 GitHub Trending 热门项目，AI 智能解读</description><language>zh-CN</language><pubDate>Wed, 23 Dec 2026 06:44:40 +0000</pubDate><lastBuildDate>Wed, 23 Dec 2026 06:44:40 +0000</lastBuildDate><item><title>#1 sickn33/agentic-awesome-skills (+828 stars)</title><link>https://github.com/sickn33/agentic-awesome-skills</link><description>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GitHub Trending 每日热榜</title><link>https://github.com/trending</link><description>每日追踪 GitHub Trending 热门项目，AI 智能解读</description><language>zh-CN</language><pubDate>Thu, 24 Dec 2026 06:53:48 +0000</pubDate><lastBuildDate>Thu, 24 Dec 2026 06:53:48 +0000</lastBuildDate><item><title>#1 ruvnet/RuView (+649 stars)</title><link>https://github.com/ruvnet/RuView</link><description>
 &lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;sickn33/agentic-awesome-skills&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.&lt;/p&gt;
-&lt;p&gt;⭐ 54,347 | +828 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ruvnet/RuView&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.&lt;/p&gt;
+&lt;p&gt;⭐ 110,212 | +649 today | 🔧 Rust&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/sickn33/agentic-awesome-skills#2026-12-23</guid><pubDate>Wed, 23 Dec 2026 06:44:40 +0000</pubDate></item><item><title>#2 google-research/harness2 (+510 stars)</title><link>https://github.com/google-research/harness2</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;google-research/harness2&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;⭐ 32,635 | +510 today | 🔧 Python&lt;/p&gt;
-&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/google-research/harness2#2026-12-23</guid><pubDate>Wed, 23 Dec 2026 06:44:40 +0000</pubDate></item><item><title>#3 nextlevelbuilder/ui-ux-pro-max-skill (+432 stars)</title><link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link><description>
+</description><guid isPermaLink="false">https://github.com/ruvnet/RuView#2026-12-24</guid><pubDate>Thu, 24 Dec 2026 06:53:48 +0000</pubDate></item><item><title>#2 nextlevelbuilder/ui-ux-pro-max-skill (+1,249 stars)</title><link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;nextlevelbuilder/ui-ux-pro-max-skill&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.&lt;/p&gt;
-&lt;p&gt;⭐ 167,646 | +432 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;⭐ 168,866 | +1,249 today | 🔧 Python&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#2026-12-23</guid><pubDate>Wed, 23 Dec 2026 06:44:40 +0000</pubDate></item><item><title>#4 earendil-works/pi (+321 stars)</title><link>https://github.com/earendil-works/pi</link><description>
+</description><guid isPermaLink="false">https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#2026-12-24</guid><pubDate>Thu, 24 Dec 2026 06:53:48 +0000</pubDate></item><item><title>#3 earendil-works/pi (+526 stars)</title><link>https://github.com/earendil-works/pi</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;earendil-works/pi&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI&lt;/p&gt;
-&lt;p&gt;⭐ 128,674 | +321 today | 🔧 TypeScript&lt;/p&gt;
+&lt;p&gt;⭐ 129,085 | +526 today | 🔧 TypeScript&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/earendil-works/pi#2026-12-23</guid><pubDate>Wed, 23 Dec 2026 06:44:40 +0000</pubDate></item><item><title>#5 hacksider/Deep-Live-Cam (+417 stars)</title><link>https://github.com/hacksider/Deep-Live-Cam</link><description>
+</description><guid isPermaLink="false">https://github.com/earendil-works/pi#2026-12-24</guid><pubDate>Thu, 24 Dec 2026 06:53:48 +0000</pubDate></item><item><title>#4 alibaba/open-code-review (+414 stars)</title><link>https://github.com/alibaba/open-code-review</link><description>
 &lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;hacksider/Deep-Live-Cam&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;real time face swap and one-click video deepfake with only a single image&lt;/p&gt;
-&lt;p&gt;⭐ 100,914 | +417 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;alibaba/open-code-review&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.&lt;/p&gt;
+&lt;p&gt;⭐ 60,536 | +414 today | 🔧 Go&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/hacksider/Deep-Live-Cam#2026-12-23</guid><pubDate>Wed, 23 Dec 2026 06:44:40 +0000</pubDate></item><item><title>#6 NVIDIA/NOCA (+2,518 stars)</title><link>https://github.com/NVIDIA/NOCA</link><description>
+</description><guid isPermaLink="false">https://github.com/alibaba/open-code-review#2026-12-24</guid><pubDate>Thu, 24 Dec 2026 06:53:48 +0000</pubDate></item><item><title>#5 vllm-project/vllm (+55 stars)</title><link>https://github.com/vllm-project/vllm</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;vllm-project/vllm&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;A high-throughput and memory-efficient inference and serving engine for LLMs&lt;/p&gt;
+&lt;p&gt;⭐ 99,468 | +55 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/vllm-project/vllm#2026-12-24</guid><pubDate>Thu, 24 Dec 2026 06:53:48 +0000</pubDate></item><item><title>#6 n8n-io/n8n (+139 stars)</title><link>https://github.com/n8n-io/n8n</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;n8n-io/n8n&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.&lt;/p&gt;
+&lt;p&gt;⭐ 215,250 | +139 today | 🔧 TypeScript&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/n8n-io/n8n#2026-12-24</guid><pubDate>Thu, 24 Dec 2026 06:53:48 +0000</pubDate></item><item><title>#7 kalil0321/reverse-api-engineer (+851 stars)</title><link>https://github.com/kalil0321/reverse-api-engineer</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;kalil0321/reverse-api-engineer&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.&lt;/p&gt;
+&lt;p&gt;⭐ 8,970 | +851 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/kalil0321/reverse-api-engineer#2026-12-24</guid><pubDate>Thu, 24 Dec 2026 06:53:48 +0000</pubDate></item><item><title>#8 NVIDIA/NOCA (+2,957 stars)</title><link>https://github.com/NVIDIA/NOCA</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;NVIDIA/NOCA&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.&lt;/p&gt;
-&lt;p&gt;⭐ 9,503 | +2,518 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;⭐ 11,455 | +2,957 today | 🔧 Python&lt;/p&gt;
 &lt;p&gt;推荐指数: 8/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/NVIDIA/NOCA#2026-12-23</guid><pubDate>Wed, 23 Dec 2026 06:44:40 +0000</pubDate></item><item><title>#7 google/GNM (+2,312 stars)</title><link>https://github.com/google/GNM</link><description>
+</description><guid isPermaLink="false">https://github.com/NVIDIA/NOCA#2026-12-24</guid><pubDate>Thu, 24 Dec 2026 06:53:48 +0000</pubDate></item><item><title>#9 mrdoob/three.js (+150 stars)</title><link>https://github.com/mrdoob/three.js</link><description>
 &lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;google/GNM&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;An open ecosystem of parametric human models and perception stacks, starting with GNM Head.&lt;/p&gt;
-&lt;p&gt;⭐ 8,483 | +2,312 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;mrdoob/three.js&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;JavaScript 3D Library.&lt;/p&gt;
+&lt;p&gt;⭐ 122,408 | +150 today | 🔧 JavaScript&lt;/p&gt;
 &lt;p&gt;推荐指数: 8/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/google/GNM#2026-12-23</guid><pubDate>Wed, 23 Dec 2026 06:44:40 +0000</pubDate></item><item><title>#8 deepseek-ai/3FS (+568 stars)</title><link>https://github.com/deepseek-ai/3FS</link><description>
+</description><guid isPermaLink="false">https://github.com/mrdoob/three.js#2026-12-24</guid><pubDate>Thu, 24 Dec 2026 06:53:48 +0000</pubDate></item><item><title>#10 pydantic/pydantic (+34 stars)</title><link>https://github.com/pydantic/pydantic</link><description>
 &lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;deepseek-ai/3FS&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;A high-performance distributed file system designed to address the challenges of AI training and inference workloads.&lt;/p&gt;
-&lt;p&gt;⭐ 12,282 | +568 today | 🔧 C++&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;pydantic/pydantic&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Data validation using Python type hints&lt;/p&gt;
+&lt;p&gt;⭐ 30,299 | +34 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;推荐指数: 7/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/deepseek-ai/3FS#2026-12-23</guid><pubDate>Wed, 23 Dec 2026 06:44:40 +0000</pubDate></item><item><title>#9 HKUDS/Vibe-Trading (+838 stars)</title><link>https://github.com/HKUDS/Vibe-Trading</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;HKUDS/Vibe-Trading&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;"Vibe-Trading: Your Personal Trading Agent"&lt;/p&gt;
-&lt;p&gt;⭐ 42,654 | +838 today | 🔧 Python&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/HKUDS/Vibe-Trading#2026-12-23</guid><pubDate>Wed, 23 Dec 2026 06:44:40 +0000</pubDate></item><item><title>#10 NVIDIA/garak (+1,025 stars)</title><link>https://github.com/NVIDIA/garak</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;NVIDIA/garak&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;the LLM vulnerability scanner&lt;/p&gt;
-&lt;p&gt;⭐ 12,647 | +1,025 today | 🔧 Python&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/NVIDIA/garak#2026-12-23</guid><pubDate>Wed, 23 Dec 2026 06:44:40 +0000</pubDate></item></channel></rss>
+</description><guid isPermaLink="false">https://github.com/pydantic/pydantic#2026-12-24</guid><pubDate>Thu, 24 Dec 2026 06:53:48 +0000</pubDate></item></channel></rss>
