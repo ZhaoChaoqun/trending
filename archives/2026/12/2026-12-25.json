@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-25",
+  "updated_at": "2026-12-25 07:12:04",
+  "count": 18,
+  "rankings": [
+    {
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "rank": 1,
+      "stars": "170,611",
+      "stars_today": "1,251",
+      "language": "Python",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+    },
+    {
+      "name": "earendil-works/pi",
+      "rank": 2,
+      "stars": "129,538",
+      "stars_today": "422",
+      "language": "TypeScript",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
+    },
+    {
+      "name": "stablyai/orca",
+      "rank": 3,
+      "stars": "211,835",
+      "stars_today": "3,035",
+      "language": "TypeScript",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+    },
+    {
+      "name": "hacksider/Deep-Live-Cam",
+      "rank": 4,
+      "stars": "102,148",
+      "stars_today": "450",
+      "language": "Python",
+      "description": "real time face swap and one-click video deepfake with only a single image"
+    },
+    {
+      "name": "alibaba/open-code-review",
+      "rank": 5,
+      "stars": "60,971",
+      "stars_today": "444",
+      "language": "Go",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
+    },
+    {
+      "name": "pingdotgg/t3code",
+      "rank": 6,
+      "stars": "111,346",
+      "stars_today": "1,051",
+      "language": "TypeScript",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone"
+    },
+    {
+      "name": "google-gemini/demolab",
+      "rank": 7,
+      "stars": "9,629",
+      "stars_today": "560",
+      "language": "JavaScript",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+    },
+    {
+      "name": "google/skills",
+      "rank": 8,
+      "stars": "27,559",
+      "stars_today": "267",
+      "language": "Python",
+      "description": "Agent Skills for Google products and technologies"
+    },
+    {
+      "name": "NVIDIA/NOCA",
+      "rank": 9,
+      "stars": "12,575",
+      "stars_today": "1,669",
+      "language": "Python",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "rank": 10,
+      "stars": "10,478",
+      "stars_today": "986",
+      "language": "Python",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+    },
+    {
+      "name": "f/prompts.chat",
+      "rank": 11,
+      "stars": "181,357",
+      "stars_today": "127",
+      "language": "MDX",
+      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy."
+    },
+    {
+      "name": "fastrepl/anarlog",
+      "rank": 12,
+      "stars": "14,306",
+      "stars_today": "373",
+      "language": "Rust",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+    },
+    {
+      "name": "anthropics/skills",
+      "rank": 13,
+      "stars": "212,036",
+      "stars_today": "414",
+      "language": "Python",
+      "description": "Public repository for Agent Skills"
+    },
+    {
+      "name": "anthropics/sandbox-runtime",
+      "rank": 14,
+      "stars": "8,497",
+      "stars_today": "435",
+      "language": "TypeScript",
+      "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container."
+    },
+    {
+      "name": "Thysrael/Horizon",
+      "rank": 15,
+      "stars": "17,251",
+      "stars_today": "361",
+      "language": "Python",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
+    },
+    {
+      "name": "BerriAI/litellm",
+      "rank": 16,
+      "stars": "65,857",
+      "stars_today": "75",
+      "language": "Python",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]"
+    },
+    {
+      "name": "pydantic/monty",
+      "rank": 17,
+      "stars": "9,951",
+      "stars_today": "118",
+      "language": "Rust",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI."
+    },
+    {
+      "name": "x119/OpenIHU",
+      "rank": 18,
+      "stars": "267",
+      "stars_today": "37",
+      "language": "Python",
+      "description": "Take control of your Volvo."
+    }
+  ]
+}
