@@ -1,72 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GitHub Trending 每日热榜</title><link>https://github.com/trending</link><description>每日追踪 GitHub Trending 热门项目，AI 智能解读</description><language>zh-CN</language><pubDate>Fri, 25 Dec 2026 07:12:04 +0000</pubDate><lastBuildDate>Fri, 25 Dec 2026 07:12:04 +0000</lastBuildDate><item><title>#1 nextlevelbuilder/ui-ux-pro-max-skill (+1,251 stars)</title><link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link><description>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GitHub Trending 每日热榜</title><link>https://github.com/trending</link><description>每日追踪 GitHub Trending 热门项目，AI 智能解读</description><language>zh-CN</language><pubDate>Sat, 26 Dec 2026 06:52:03 +0000</pubDate><lastBuildDate>Sat, 26 Dec 2026 06:52:03 +0000</lastBuildDate><item><title>#1 ccch1mneyyy/dsh-Go (+2,375 stars)</title><link>https://github.com/ccch1mneyyy/dsh-Go</link><description>
 &lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;nextlevelbuilder/ui-ux-pro-max-skill&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.&lt;/p&gt;
-&lt;p&gt;⭐ 170,611 | +1,251 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ccch1mneyyy/dsh-Go&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。&lt;/p&gt;
+&lt;p&gt;⭐ 78,364 | +2,375 today | 🔧 Dart&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#2026-12-25</guid><pubDate>Fri, 25 Dec 2026 07:12:04 +0000</pubDate></item><item><title>#2 earendil-works/pi (+422 stars)</title><link>https://github.com/earendil-works/pi</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;earendil-works/pi&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI&lt;/p&gt;
-&lt;p&gt;⭐ 129,538 | +422 today | 🔧 TypeScript&lt;/p&gt;
-&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/earendil-works/pi#2026-12-25</guid><pubDate>Fri, 25 Dec 2026 07:12:04 +0000</pubDate></item><item><title>#3 stablyai/orca (+3,035 stars)</title><link>https://github.com/stablyai/orca</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;stablyai/orca&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.&lt;/p&gt;
-&lt;p&gt;⭐ 211,835 | +3,035 today | 🔧 TypeScript&lt;/p&gt;
-&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-25</guid><pubDate>Fri, 25 Dec 2026 07:12:04 +0000</pubDate></item><item><title>#4 hacksider/Deep-Live-Cam (+450 stars)</title><link>https://github.com/hacksider/Deep-Live-Cam</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;hacksider/Deep-Live-Cam&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;real time face swap and one-click video deepfake with only a single image&lt;/p&gt;
-&lt;p&gt;⭐ 102,148 | +450 today | 🔧 Python&lt;/p&gt;
-&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/hacksider/Deep-Live-Cam#2026-12-25</guid><pubDate>Fri, 25 Dec 2026 07:12:04 +0000</pubDate></item><item><title>#5 alibaba/open-code-review (+444 stars)</title><link>https://github.com/alibaba/open-code-review</link><description>
+</description><guid isPermaLink="false">https://github.com/ccch1mneyyy/dsh-Go#2026-12-26</guid><pubDate>Sat, 26 Dec 2026 06:52:03 +0000</pubDate></item><item><title>#2 alibaba/open-code-review (+469 stars)</title><link>https://github.com/alibaba/open-code-review</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;alibaba/open-code-review&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.&lt;/p&gt;
-&lt;p&gt;⭐ 60,971 | +444 today | 🔧 Go&lt;/p&gt;
+&lt;p&gt;⭐ 61,369 | +469 today | 🔧 Go&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/alibaba/open-code-review#2026-12-25</guid><pubDate>Fri, 25 Dec 2026 07:12:04 +0000</pubDate></item><item><title>#6 pingdotgg/t3code (+1,051 stars)</title><link>https://github.com/pingdotgg/t3code</link><description>
+</description><guid isPermaLink="false">https://github.com/alibaba/open-code-review#2026-12-26</guid><pubDate>Sat, 26 Dec 2026 06:52:03 +0000</pubDate></item><item><title>#3 nextlevelbuilder/ui-ux-pro-max-skill (+1,962 stars)</title><link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;nextlevelbuilder/ui-ux-pro-max-skill&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.&lt;/p&gt;
+&lt;p&gt;⭐ 172,044 | +1,962 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#2026-12-26</guid><pubDate>Sat, 26 Dec 2026 06:52:03 +0000</pubDate></item><item><title>#4 pingdotgg/t3code (+1,281 stars)</title><link>https://github.com/pingdotgg/t3code</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;pingdotgg/t3code&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;The best way to control Claude Code, Codex and more from any computer or phone&lt;/p&gt;
-&lt;p&gt;⭐ 111,346 | +1,051 today | 🔧 TypeScript&lt;/p&gt;
+&lt;p&gt;⭐ 112,547 | +1,281 today | 🔧 TypeScript&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/pingdotgg/t3code#2026-12-25</guid><pubDate>Fri, 25 Dec 2026 07:12:04 +0000</pubDate></item><item><title>#7 google-gemini/demolab (+560 stars)</title><link>https://github.com/google-gemini/demolab</link><description>
+</description><guid isPermaLink="false">https://github.com/pingdotgg/t3code#2026-12-26</guid><pubDate>Sat, 26 Dec 2026 06:52:03 +0000</pubDate></item><item><title>#5 google-gemini/demolab (+870 stars)</title><link>https://github.com/google-gemini/demolab</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;google-gemini/demolab&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Skills, prompts, and scripts used to build and reproduce Gemini model demos&lt;/p&gt;
-&lt;p&gt;⭐ 9,629 | +560 today | 🔧 JavaScript&lt;/p&gt;
+&lt;p&gt;⭐ 10,338 | +870 today | 🔧 JavaScript&lt;/p&gt;
 &lt;p&gt;推荐指数: 8/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/google-gemini/demolab#2026-12-25</guid><pubDate>Fri, 25 Dec 2026 07:12:04 +0000</pubDate></item><item><title>#8 google/skills (+267 stars)</title><link>https://github.com/google/skills</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;google/skills&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Agent Skills for Google products and technologies&lt;/p&gt;
-&lt;p&gt;⭐ 27,559 | +267 today | 🔧 Python&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/google/skills#2026-12-25</guid><pubDate>Fri, 25 Dec 2026 07:12:04 +0000</pubDate></item><item><title>#9 NVIDIA/NOCA (+1,669 stars)</title><link>https://github.com/NVIDIA/NOCA</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;NVIDIA/NOCA&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.&lt;/p&gt;
-&lt;p&gt;⭐ 12,575 | +1,669 today | 🔧 Python&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/NVIDIA/NOCA#2026-12-25</guid><pubDate>Fri, 25 Dec 2026 07:12:04 +0000</pubDate></item><item><title>#10 kalil0321/reverse-api-engineer (+986 stars)</title><link>https://github.com/kalil0321/reverse-api-engineer</link><description>
+</description><guid isPermaLink="false">https://github.com/google-gemini/demolab#2026-12-26</guid><pubDate>Sat, 26 Dec 2026 06:52:03 +0000</pubDate></item><item><title>#6 kalil0321/reverse-api-engineer (+1,504 stars)</title><link>https://github.com/kalil0321/reverse-api-engineer</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;kalil0321/reverse-api-engineer&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.&lt;/p&gt;
-&lt;p&gt;⭐ 10,478 | +986 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;⭐ 11,870 | +1,504 today | 🔧 Python&lt;/p&gt;
 &lt;p&gt;推荐指数: 8/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/kalil0321/reverse-api-engineer#2026-12-25</guid><pubDate>Fri, 25 Dec 2026 07:12:04 +0000</pubDate></item></channel></rss>
+</description><guid isPermaLink="false">https://github.com/kalil0321/reverse-api-engineer#2026-12-26</guid><pubDate>Sat, 26 Dec 2026 06:52:03 +0000</pubDate></item><item><title>#7 pydantic/monty (+294 stars)</title><link>https://github.com/pydantic/monty</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;pydantic/monty&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;A secure Python sandbox, written in Rust, for code written by AI.&lt;/p&gt;
+&lt;p&gt;⭐ 10,308 | +294 today | 🔧 Rust&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/pydantic/monty#2026-12-26</guid><pubDate>Sat, 26 Dec 2026 06:52:03 +0000</pubDate></item><item><title>#8 thesysdev/openui (+354 stars)</title><link>https://github.com/thesysdev/openui</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;thesysdev/openui&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The Open Standard for Generative UI&lt;/p&gt;
+&lt;p&gt;⭐ 26,212 | +354 today | 🔧 TypeScript&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/thesysdev/openui#2026-12-26</guid><pubDate>Sat, 26 Dec 2026 06:52:03 +0000</pubDate></item><item><title>#9 BerriAI/litellm (+271 stars)</title><link>https://github.com/BerriAI/litellm</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;BerriAI/litellm&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]&lt;/p&gt;
+&lt;p&gt;⭐ 66,109 | +271 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/BerriAI/litellm#2026-12-26</guid><pubDate>Sat, 26 Dec 2026 06:52:03 +0000</pubDate></item><item><title>#10 mlflow/mlflow (+69 stars)</title><link>https://github.com/mlflow/mlflow</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;mlflow/mlflow&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.&lt;/p&gt;
+&lt;p&gt;⭐ 30,400 | +69 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;推荐指数: 7/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/mlflow/mlflow#2026-12-26</guid><pubDate>Sat, 26 Dec 2026 06:52:03 +0000</pubDate></item></channel></rss>

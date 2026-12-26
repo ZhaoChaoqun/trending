@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-26",
+  "updated_at": "2026-12-26 06:52:03",
+  "count": 14,
+  "rankings": [
+    {
+      "name": "ccch1mneyyy/dsh-Go",
+      "rank": 1,
+      "stars": "78,364",
+      "stars_today": "2,375",
+      "language": "Dart",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
+    },
+    {
+      "name": "alibaba/open-code-review",
+      "rank": 2,
+      "stars": "61,369",
+      "stars_today": "469",
+      "language": "Go",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
+    },
+    {
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "rank": 3,
+      "stars": "172,044",
+      "stars_today": "1,962",
+      "language": "Python",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+    },
+    {
+      "name": "pingdotgg/t3code",
+      "rank": 4,
+      "stars": "112,547",
+      "stars_today": "1,281",
+      "language": "TypeScript",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone"
+    },
+    {
+      "name": "google-gemini/demolab",
+      "rank": 5,
+      "stars": "10,338",
+      "stars_today": "870",
+      "language": "JavaScript",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "rank": 6,
+      "stars": "11,870",
+      "stars_today": "1,504",
+      "language": "Python",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+    },
+    {
+      "name": "pydantic/monty",
+      "rank": 7,
+      "stars": "10,308",
+      "stars_today": "294",
+      "language": "Rust",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI."
+    },
+    {
+      "name": "thesysdev/openui",
+      "rank": 8,
+      "stars": "26,212",
+      "stars_today": "354",
+      "language": "TypeScript",
+      "description": "The Open Standard for Generative UI"
+    },
+    {
+      "name": "BerriAI/litellm",
+      "rank": 9,
+      "stars": "66,109",
+      "stars_today": "271",
+      "language": "Python",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]"
+    },
+    {
+      "name": "mlflow/mlflow",
+      "rank": 10,
+      "stars": "30,400",
+      "stars_today": "69",
+      "language": "Python",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data."
+    },
+    {
+      "name": "Gamer92000/echo-dot-assist",
+      "rank": 11,
+      "stars": "3,848",
+      "stars_today": "281",
+      "language": "C",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud."
+    },
+    {
+      "name": "armanlife/arman-vpn-client",
+      "rank": 12,
+      "stars": "2,600",
+      "stars_today": "340",
+      "language": "Go",
+      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account."
+    },
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "rank": 13,
+      "stars": "7,551",
+      "stars_today": "142",
+      "language": "Python",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+    },
+    {
+      "name": "ccch1mneyyy/dsh-TUI",
+      "rank": 14,
+      "stars": "9,740",
+      "stars_today": "83",
+      "language": "TypeScript",
+      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装"
+    }
+  ]
+}
