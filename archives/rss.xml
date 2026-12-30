@@ -1,72 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GitHub Trending 每日热榜</title><link>https://github.com/trending</link><description>每日追踪 GitHub Trending 热门项目，AI 智能解读</description><language>zh-CN</language><pubDate>Tue, 29 Dec 2026 07:48:17 +0000</pubDate><lastBuildDate>Tue, 29 Dec 2026 07:48:17 +0000</lastBuildDate><item><title>#1 Thysrael/Horizon (+1,853 stars)</title><link>https://github.com/Thysrael/Horizon</link><description>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GitHub Trending 每日热榜</title><link>https://github.com/trending</link><description>每日追踪 GitHub Trending 热门项目，AI 智能解读</description><language>zh-CN</language><pubDate>Wed, 30 Dec 2026 07:28:59 +0000</pubDate><lastBuildDate>Wed, 30 Dec 2026 07:28:59 +0000</lastBuildDate><item><title>#1 Thysrael/Horizon (+1,197 stars)</title><link>https://github.com/Thysrael/Horizon</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;Thysrael/Horizon&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达&lt;/p&gt;
-&lt;p&gt;⭐ 23,052 | +1,853 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;⭐ 24,161 | +1,197 today | 🔧 Python&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/Thysrael/Horizon#2026-12-29</guid><pubDate>Tue, 29 Dec 2026 07:48:17 +0000</pubDate></item><item><title>#2 Panniantong/Agent-Reach (+2,232 stars)</title><link>https://github.com/Panniantong/Agent-Reach</link><description>
+</description><guid isPermaLink="false">https://github.com/Thysrael/Horizon#2026-12-30</guid><pubDate>Wed, 30 Dec 2026 07:28:59 +0000</pubDate></item><item><title>#2 Panniantong/Agent-Reach (+1,676 stars)</title><link>https://github.com/Panniantong/Agent-Reach</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;Panniantong/Agent-Reach&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.&lt;/p&gt;
-&lt;p&gt;⭐ 129,239 | +2,232 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;⭐ 130,727 | +1,676 today | 🔧 Python&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/Panniantong/Agent-Reach#2026-12-29</guid><pubDate>Tue, 29 Dec 2026 07:48:17 +0000</pubDate></item><item><title>#3 opendatalab/MinerU (+1,071 stars)</title><link>https://github.com/opendatalab/MinerU</link><description>
+</description><guid isPermaLink="false">https://github.com/Panniantong/Agent-Reach#2026-12-30</guid><pubDate>Wed, 30 Dec 2026 07:28:59 +0000</pubDate></item><item><title>#3 mattpocock/skills (+1,134 stars)</title><link>https://github.com/mattpocock/skills</link><description>
 &lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;opendatalab/MinerU&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.&lt;/p&gt;
-&lt;p&gt;⭐ 88,696 | +1,071 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;mattpocock/skills&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Skills for Real Engineers. Straight from my .agents directory.&lt;/p&gt;
+&lt;p&gt;⭐ 361,336 | +1,134 today | 🔧 Shell&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/opendatalab/MinerU#2026-12-29</guid><pubDate>Tue, 29 Dec 2026 07:48:17 +0000</pubDate></item><item><title>#4 0x0funky/agent-sprite-forge (+1,492 stars)</title><link>https://github.com/0x0funky/agent-sprite-forge</link><description>
+</description><guid isPermaLink="false">https://github.com/mattpocock/skills#2026-12-30</guid><pubDate>Wed, 30 Dec 2026 07:28:59 +0000</pubDate></item><item><title>#4 pbakaus/impeccable (+561 stars)</title><link>https://github.com/pbakaus/impeccable</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;pbakaus/impeccable&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.&lt;/p&gt;
+&lt;p&gt;⭐ 133,298 | +561 today | 🔧 Rust&lt;/p&gt;
+&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/pbakaus/impeccable#2026-12-30</guid><pubDate>Wed, 30 Dec 2026 07:28:59 +0000</pubDate></item><item><title>#5 0x0funky/agent-sprite-forge (+2,086 stars)</title><link>https://github.com/0x0funky/agent-sprite-forge</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;0x0funky/agent-sprite-forge&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.&lt;/p&gt;
-&lt;p&gt;⭐ 11,588 | +1,492 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;⭐ 13,781 | +2,086 today | 🔧 Python&lt;/p&gt;
 &lt;p&gt;推荐指数: 8/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/0x0funky/agent-sprite-forge#2026-12-29</guid><pubDate>Tue, 29 Dec 2026 07:48:17 +0000</pubDate></item><item><title>#5 thisnick/agent-wechat (+841 stars)</title><link>https://github.com/thisnick/agent-wechat</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;thisnick/agent-wechat&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端&lt;/p&gt;
-&lt;p&gt;⭐ 4,372 | +841 today | 🔧 Rust&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/thisnick/agent-wechat#2026-12-29</guid><pubDate>Tue, 29 Dec 2026 07:48:17 +0000</pubDate></item><item><title>#6 BitterSecurity/Decepticon (+1,546 stars)</title><link>https://github.com/BitterSecurity/Decepticon</link><description>
+</description><guid isPermaLink="false">https://github.com/0x0funky/agent-sprite-forge#2026-12-30</guid><pubDate>Wed, 30 Dec 2026 07:28:59 +0000</pubDate></item><item><title>#6 BitterSecurity/Decepticon (+2,508 stars)</title><link>https://github.com/BitterSecurity/Decepticon</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;BitterSecurity/Decepticon&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Autonomous Hacking Agent for Red Team&lt;/p&gt;
-&lt;p&gt;⭐ 28,857 | +1,546 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;⭐ 30,909 | +2,508 today | 🔧 Python&lt;/p&gt;
 &lt;p&gt;推荐指数: 8/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/BitterSecurity/Decepticon#2026-12-29</guid><pubDate>Tue, 29 Dec 2026 07:48:17 +0000</pubDate></item><item><title>#7 NVIDIA/warp (+680 stars)</title><link>https://github.com/NVIDIA/warp</link><description>
+</description><guid isPermaLink="false">https://github.com/BitterSecurity/Decepticon#2026-12-30</guid><pubDate>Wed, 30 Dec 2026 07:28:59 +0000</pubDate></item><item><title>#7 thisnick/agent-wechat (+1,877 stars)</title><link>https://github.com/thisnick/agent-wechat</link><description>
 &lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;NVIDIA/warp&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;A Python framework for GPU-accelerated simulation, robotics, and machine learning.&lt;/p&gt;
-&lt;p&gt;⭐ 8,851 | +680 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;thisnick/agent-wechat&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端&lt;/p&gt;
+&lt;p&gt;⭐ 5,512 | +1,877 today | 🔧 Rust&lt;/p&gt;
 &lt;p&gt;推荐指数: 8/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/NVIDIA/warp#2026-12-29</guid><pubDate>Tue, 29 Dec 2026 07:48:17 +0000</pubDate></item><item><title>#8 google/or-tools (+605 stars)</title><link>https://github.com/google/or-tools</link><description>
+</description><guid isPermaLink="false">https://github.com/thisnick/agent-wechat#2026-12-30</guid><pubDate>Wed, 30 Dec 2026 07:28:59 +0000</pubDate></item><item><title>#8 infiniflow/ragflow (+280 stars)</title><link>https://github.com/infiniflow/ragflow</link><description>
 &lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;google/or-tools&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Google's Operations Research tools:&lt;/p&gt;
-&lt;p&gt;⭐ 16,737 | +605 today | 🔧 C++&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;infiniflow/ragflow&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.&lt;/p&gt;
+&lt;p&gt;⭐ 96,865 | +280 today | 🔧 Go&lt;/p&gt;
 &lt;p&gt;推荐指数: 8/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/google/or-tools#2026-12-29</guid><pubDate>Tue, 29 Dec 2026 07:48:17 +0000</pubDate></item><item><title>#9 sergebulaev/linkedin-skills (+910 stars)</title><link>https://github.com/sergebulaev/linkedin-skills</link><description>
+</description><guid isPermaLink="false">https://github.com/infiniflow/ragflow#2026-12-30</guid><pubDate>Wed, 30 Dec 2026 07:28:59 +0000</pubDate></item><item><title>#9 HeyPuter/everything (+692 stars)</title><link>https://github.com/HeyPuter/everything</link><description>
 &lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;sergebulaev/linkedin-skills&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.&lt;/p&gt;
-&lt;p&gt;⭐ 9,178 | +910 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;HeyPuter/everything&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;We're rebuilding and open-sourcing the world’s software from scratch.&lt;/p&gt;
+&lt;p&gt;⭐ 18,141 | +692 today | 🔧 JavaScript&lt;/p&gt;
 &lt;p&gt;推荐指数: 8/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/sergebulaev/linkedin-skills#2026-12-29</guid><pubDate>Tue, 29 Dec 2026 07:48:17 +0000</pubDate></item><item><title>#10 lusor-ai/lusor (+920 stars)</title><link>https://github.com/lusor-ai/lusor</link><description>
+</description><guid isPermaLink="false">https://github.com/HeyPuter/everything#2026-12-30</guid><pubDate>Wed, 30 Dec 2026 07:28:59 +0000</pubDate></item><item><title>#10 NousResearch/hermes-agent (+390 stars)</title><link>https://github.com/NousResearch/hermes-agent</link><description>
 &lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;lusor-ai/lusor&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.&lt;/p&gt;
-&lt;p&gt;⭐ 2,873 | +920 today | 🔧 TypeScript&lt;/p&gt;
-&lt;p&gt;推荐指数: 7/10&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;NousResearch/hermes-agent&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The agent that grows with you&lt;/p&gt;
+&lt;p&gt;⭐ 277,736 | +390 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/lusor-ai/lusor#2026-12-29</guid><pubDate>Tue, 29 Dec 2026 07:48:17 +0000</pubDate></item></channel></rss>
+</description><guid isPermaLink="false">https://github.com/NousResearch/hermes-agent#2026-12-30</guid><pubDate>Wed, 30 Dec 2026 07:28:59 +0000</pubDate></item></channel></rss>
