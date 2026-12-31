@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-31",
+  "updated_at": "2026-12-31 07:32:22",
+  "count": 16,
+  "rankings": [
+    {
+      "name": "cursor/plugins",
+      "rank": 1,
+      "stars": "33,324",
+      "stars_today": "2,574",
+      "language": "TypeScript",
+      "description": "Cursor plugin specification and official plugins"
+    },
+    {
+      "name": "mattpocock/skills",
+      "rank": 2,
+      "stars": "362,804",
+      "stars_today": "1,689",
+      "language": "Shell",
+      "description": "Skills for Real Engineers. Straight from my .agents directory."
+    },
+    {
+      "name": "pbakaus/impeccable",
+      "rank": 3,
+      "stars": "134,297",
+      "stars_today": "1,065",
+      "language": "Rust",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
+    },
+    {
+      "name": "infiniflow/ragflow",
+      "rank": 4,
+      "stars": "97,370",
+      "stars_today": "635",
+      "language": "Go",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
+    },
+    {
+      "name": "coreyhaines31/marketingskills",
+      "rank": 5,
+      "stars": "70,160",
+      "stars_today": "313",
+      "language": "JavaScript",
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering."
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "rank": 6,
+      "stars": "226,703",
+      "stars_today": "515",
+      "language": "TypeScript",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+    },
+    {
+      "name": "obra/superpowers",
+      "rank": 7,
+      "stars": "346,317",
+      "stars_today": "541",
+      "language": "Shell",
+      "description": "An agentic skills framework & software development methodology that works."
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "rank": 8,
+      "stars": "278,400",
+      "stars_today": "776",
+      "language": "Python",
+      "description": "The agent that grows with you"
+    },
+    {
+      "name": "togg53192-cmd/jailbreaks",
+      "rank": 9,
+      "stars": "33,351",
+      "stars_today": "1,164",
+      "language": null,
+      "description": "LIST OF ALL MY JAILBREAKS"
+    },
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "rank": 10,
+      "stars": "15,197",
+      "stars_today": "2,326",
+      "language": "Python",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+    },
+    {
+      "name": "OpenBMB/VoxCPM",
+      "rank": 11,
+      "stars": "46,950",
+      "stars_today": "495",
+      "language": "Python",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning"
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "rank": 12,
+      "stars": "32,490",
+      "stars_today": "2,052",
+      "language": "Python",
+      "description": "Autonomous Hacking Agent for Red Team"
+    },
+    {
+      "name": "thisnick/agent-wechat",
+      "rank": 13,
+      "stars": "5,815",
+      "stars_today": "1,024",
+      "language": "HTML",
+      "description": "Paused. Updates: thisnick.me/updates"
+    },
+    {
+      "name": "opendatalab/MinerU",
+      "rank": 14,
+      "stars": "90,044",
+      "stars_today": "403",
+      "language": "Python",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
+    },
+    {
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "rank": 15,
+      "stars": "6,471",
+      "stars_today": "1,170",
+      "language": "Rust",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series."
+    },
+    {
+      "name": "yushui2022/Moltskin-Browser",
+      "rank": 16,
+      "stars": "2,979",
+      "stars_today": "520",
+      "language": "Python",
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP)."
+    }
+  ]
+}
