@@ -1,0 +1,95 @@
+{
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01 07:45:42",
+  "count": 11,
+  "rankings": [
+    {
+      "name": "mattpocock/skills",
+      "rank": 1,
+      "stars": "363,870",
+      "stars_today": "1,489",
+      "language": "Shell",
+      "description": "Skills for Real Engineers. Straight from my .agents directory."
+    },
+    {
+      "name": "opendatalab/MinerU",
+      "rank": 2,
+      "stars": "90,783",
+      "stars_today": "968",
+      "language": "Python",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "rank": 3,
+      "stars": "227,614",
+      "stars_today": "1,189",
+      "language": "TypeScript",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+    },
+    {
+      "name": "bytedance/deer-flow",
+      "rank": 4,
+      "stars": "88,429",
+      "stars_today": "376",
+      "language": "Python",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours."
+    },
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "rank": 5,
+      "stars": "16,214",
+      "stars_today": "1,260",
+      "language": "Python",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+    },
+    {
+      "name": "KeygraphHQ/shannon",
+      "rank": 6,
+      "stars": "56,118",
+      "stars_today": "207",
+      "language": "TypeScript",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
+    },
+    {
+      "name": "soxoj/maigret",
+      "rank": 7,
+      "stars": "43,148",
+      "stars_today": "152",
+      "language": "Python",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites"
+    },
+    {
+      "name": "shinyobjectz/raea",
+      "rank": 8,
+      "stars": "9,883",
+      "stars_today": "318",
+      "language": "TypeScript",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows."
+    },
+    {
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "rank": 9,
+      "stars": "8,132",
+      "stars_today": "1,774",
+      "language": "Rust",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series."
+    },
+    {
+      "name": "OpenBMB/MiniCPM-o",
+      "rank": 10,
+      "stars": "28,144",
+      "stars_today": "213",
+      "language": "Python",
+      "description": "See, listen, and speak while thinking and acting."
+    },
+    {
+      "name": "hatchet-dev/hatchet",
+      "rank": 11,
+      "stars": "8,851",
+      "stars_today": "35",
+      "language": "Go",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows"
+    }
+  ]
+}
