@@ -1,72 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GitHub Trending 每日热榜</title><link>https://github.com/trending</link><description>每日追踪 GitHub Trending 热门项目，AI 智能解读</description><language>zh-CN</language><pubDate>Fri, 01 Jan 2027 07:45:42 +0000</pubDate><lastBuildDate>Fri, 01 Jan 2027 07:45:42 +0000</lastBuildDate><item><title>#1 mattpocock/skills (+1,489 stars)</title><link>https://github.com/mattpocock/skills</link><description>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GitHub Trending 每日热榜</title><link>https://github.com/trending</link><description>每日追踪 GitHub Trending 热门项目，AI 智能解读</description><language>zh-CN</language><pubDate>Sat, 02 Jan 2027 07:20:59 +0000</pubDate><lastBuildDate>Sat, 02 Jan 2027 07:20:59 +0000</lastBuildDate><item><title>#1 mattpocock/skills (+1,051 stars)</title><link>https://github.com/mattpocock/skills</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;mattpocock/skills&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Skills for Real Engineers. Straight from my .agents directory.&lt;/p&gt;
-&lt;p&gt;⭐ 363,870 | +1,489 today | 🔧 Shell&lt;/p&gt;
+&lt;p&gt;⭐ 365,238 | +1,051 today | 🔧 Shell&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/mattpocock/skills#2027-01-01</guid><pubDate>Fri, 01 Jan 2027 07:45:42 +0000</pubDate></item><item><title>#2 opendatalab/MinerU (+968 stars)</title><link>https://github.com/opendatalab/MinerU</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;opendatalab/MinerU&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.&lt;/p&gt;
-&lt;p&gt;⭐ 90,783 | +968 today | 🔧 Python&lt;/p&gt;
-&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/opendatalab/MinerU#2027-01-01</guid><pubDate>Fri, 01 Jan 2027 07:45:42 +0000</pubDate></item><item><title>#3 firecrawl/firecrawl (+1,189 stars)</title><link>https://github.com/firecrawl/firecrawl</link><description>
+</description><guid isPermaLink="false">https://github.com/mattpocock/skills#2027-01-02</guid><pubDate>Sat, 02 Jan 2027 07:20:59 +0000</pubDate></item><item><title>#2 firecrawl/firecrawl (+909 stars)</title><link>https://github.com/firecrawl/firecrawl</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;firecrawl/firecrawl&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.&lt;/p&gt;
-&lt;p&gt;⭐ 227,614 | +1,189 today | 🔧 TypeScript&lt;/p&gt;
+&lt;p&gt;⭐ 228,630 | +909 today | 🔧 TypeScript&lt;/p&gt;
 &lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/firecrawl/firecrawl#2027-01-01</guid><pubDate>Fri, 01 Jan 2027 07:45:42 +0000</pubDate></item><item><title>#4 bytedance/deer-flow (+376 stars)</title><link>https://github.com/bytedance/deer-flow</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;bytedance/deer-flow&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.&lt;/p&gt;
-&lt;p&gt;⭐ 88,429 | +376 today | 🔧 Python&lt;/p&gt;
-&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/bytedance/deer-flow#2027-01-01</guid><pubDate>Fri, 01 Jan 2027 07:45:42 +0000</pubDate></item><item><title>#5 0x0funky/agent-sprite-forge (+1,260 stars)</title><link>https://github.com/0x0funky/agent-sprite-forge</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;0x0funky/agent-sprite-forge&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.&lt;/p&gt;
-&lt;p&gt;⭐ 16,214 | +1,260 today | 🔧 Python&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/0x0funky/agent-sprite-forge#2027-01-01</guid><pubDate>Fri, 01 Jan 2027 07:45:42 +0000</pubDate></item><item><title>#6 KeygraphHQ/shannon (+207 stars)</title><link>https://github.com/KeygraphHQ/shannon</link><description>
+</description><guid isPermaLink="false">https://github.com/firecrawl/firecrawl#2027-01-02</guid><pubDate>Sat, 02 Jan 2027 07:20:59 +0000</pubDate></item><item><title>#3 KeygraphHQ/shannon (+444 stars)</title><link>https://github.com/KeygraphHQ/shannon</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;KeygraphHQ/shannon&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.&lt;/p&gt;
-&lt;p&gt;⭐ 56,118 | +207 today | 🔧 TypeScript&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+&lt;p&gt;⭐ 56,578 | +444 today | 🔧 TypeScript&lt;/p&gt;
+&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/KeygraphHQ/shannon#2027-01-01</guid><pubDate>Fri, 01 Jan 2027 07:45:42 +0000</pubDate></item><item><title>#7 soxoj/maigret (+152 stars)</title><link>https://github.com/soxoj/maigret</link><description>
+</description><guid isPermaLink="false">https://github.com/KeygraphHQ/shannon#2027-01-02</guid><pubDate>Sat, 02 Jan 2027 07:20:59 +0000</pubDate></item><item><title>#4 soxoj/maigret (+684 stars)</title><link>https://github.com/soxoj/maigret</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;soxoj/maigret&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;🕵️‍♂️ Collect a dossier on a person by username from 30K websites&lt;/p&gt;
-&lt;p&gt;⭐ 43,148 | +152 today | 🔧 Python&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+&lt;p&gt;⭐ 43,957 | +684 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;推荐指数: 9/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/soxoj/maigret#2027-01-01</guid><pubDate>Fri, 01 Jan 2027 07:45:42 +0000</pubDate></item><item><title>#8 shinyobjectz/raea (+318 stars)</title><link>https://github.com/shinyobjectz/raea</link><description>
-&lt;![CDATA[
-&lt;p&gt;&lt;strong&gt;shinyobjectz/raea&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.&lt;/p&gt;
-&lt;p&gt;⭐ 9,883 | +318 today | 🔧 TypeScript&lt;/p&gt;
-&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
-]]&gt;
-</description><guid isPermaLink="false">https://github.com/shinyobjectz/raea#2027-01-01</guid><pubDate>Fri, 01 Jan 2027 07:45:42 +0000</pubDate></item><item><title>#9 physicsdolphin/nv-uefi-unlocker (+1,774 stars)</title><link>https://github.com/physicsdolphin/nv-uefi-unlocker</link><description>
+</description><guid isPermaLink="false">https://github.com/soxoj/maigret#2027-01-02</guid><pubDate>Sat, 02 Jan 2027 07:20:59 +0000</pubDate></item><item><title>#5 physicsdolphin/nv-uefi-unlocker (+1,564 stars)</title><link>https://github.com/physicsdolphin/nv-uefi-unlocker</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;physicsdolphin/nv-uefi-unlocker&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.&lt;/p&gt;
-&lt;p&gt;⭐ 8,132 | +1,774 today | 🔧 Rust&lt;/p&gt;
+&lt;p&gt;⭐ 10,040 | +1,564 today | 🔧 Rust&lt;/p&gt;
 &lt;p&gt;推荐指数: 8/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/physicsdolphin/nv-uefi-unlocker#2027-01-01</guid><pubDate>Fri, 01 Jan 2027 07:45:42 +0000</pubDate></item><item><title>#10 OpenBMB/MiniCPM-o (+213 stars)</title><link>https://github.com/OpenBMB/MiniCPM-o</link><description>
+</description><guid isPermaLink="false">https://github.com/physicsdolphin/nv-uefi-unlocker#2027-01-02</guid><pubDate>Sat, 02 Jan 2027 07:20:59 +0000</pubDate></item><item><title>#6 OpenBMB/MiniCPM-o (+362 stars)</title><link>https://github.com/OpenBMB/MiniCPM-o</link><description>
 &lt;![CDATA[
 &lt;p&gt;&lt;strong&gt;OpenBMB/MiniCPM-o&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;See, listen, and speak while thinking and acting.&lt;/p&gt;
-&lt;p&gt;⭐ 28,144 | +213 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;⭐ 28,445 | +362 today | 🔧 Python&lt;/p&gt;
 &lt;p&gt;推荐指数: 8/10&lt;/p&gt;
 ]]&gt;
-</description><guid isPermaLink="false">https://github.com/OpenBMB/MiniCPM-o#2027-01-01</guid><pubDate>Fri, 01 Jan 2027 07:45:42 +0000</pubDate></item></channel></rss>
+</description><guid isPermaLink="false">https://github.com/OpenBMB/MiniCPM-o#2027-01-02</guid><pubDate>Sat, 02 Jan 2027 07:20:59 +0000</pubDate></item><item><title>#7 LadybirdBrowser/ladybird (+161 stars)</title><link>https://github.com/LadybirdBrowser/ladybird</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;LadybirdBrowser/ladybird&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Truly independent web browser&lt;/p&gt;
+&lt;p&gt;⭐ 73,715 | +161 today | 🔧 Rust&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/LadybirdBrowser/ladybird#2027-01-02</guid><pubDate>Sat, 02 Jan 2027 07:20:59 +0000</pubDate></item><item><title>#8 unslothai/unsloth (+200 stars)</title><link>https://github.com/unslothai/unsloth</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;unslothai/unsloth&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.&lt;/p&gt;
+&lt;p&gt;⭐ 86,707 | +200 today | 🔧 Python&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/unslothai/unsloth#2027-01-02</guid><pubDate>Sat, 02 Jan 2027 07:20:59 +0000</pubDate></item><item><title>#9 hatchet-dev/hatchet (+309 stars)</title><link>https://github.com/hatchet-dev/hatchet</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;hatchet-dev/hatchet&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;🪓 An orchestration engine for background tasks, AI agents, and durable workflows&lt;/p&gt;
+&lt;p&gt;⭐ 9,230 | +309 today | 🔧 Go&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/hatchet-dev/hatchet#2027-01-02</guid><pubDate>Sat, 02 Jan 2027 07:20:59 +0000</pubDate></item><item><title>#10 DavidHDev/react-bits (+397 stars)</title><link>https://github.com/DavidHDev/react-bits</link><description>
+&lt;![CDATA[
+&lt;p&gt;&lt;strong&gt;DavidHDev/react-bits&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building standout web products and experiences. Built for humans and AI agents.&lt;/p&gt;
+&lt;p&gt;⭐ 56,952 | +397 today | 🔧 JavaScript&lt;/p&gt;
+&lt;p&gt;推荐指数: 8/10&lt;/p&gt;
+]]&gt;
+</description><guid isPermaLink="false">https://github.com/DavidHDev/react-bits#2027-01-02</guid><pubDate>Sat, 02 Jan 2027 07:20:59 +0000</pubDate></item></channel></rss>

@@ -1,0 +1,127 @@
+{
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02 07:20:59",
+  "count": 15,
+  "rankings": [
+    {
+      "name": "mattpocock/skills",
+      "rank": 1,
+      "stars": "365,238",
+      "stars_today": "1,051",
+      "language": "Shell",
+      "description": "Skills for Real Engineers. Straight from my .agents directory."
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "rank": 2,
+      "stars": "228,630",
+      "stars_today": "909",
+      "language": "TypeScript",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+    },
+    {
+      "name": "KeygraphHQ/shannon",
+      "rank": 3,
+      "stars": "56,578",
+      "stars_today": "444",
+      "language": "TypeScript",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
+    },
+    {
+      "name": "soxoj/maigret",
+      "rank": 4,
+      "stars": "43,957",
+      "stars_today": "684",
+      "language": "Python",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites"
+    },
+    {
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "rank": 5,
+      "stars": "10,040",
+      "stars_today": "1,564",
+      "language": "Rust",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series."
+    },
+    {
+      "name": "OpenBMB/MiniCPM-o",
+      "rank": 6,
+      "stars": "28,445",
+      "stars_today": "362",
+      "language": "Python",
+      "description": "See, listen, and speak while thinking and acting."
+    },
+    {
+      "name": "LadybirdBrowser/ladybird",
+      "rank": 7,
+      "stars": "73,715",
+      "stars_today": "161",
+      "language": "Rust",
+      "description": "Truly independent web browser"
+    },
+    {
+      "name": "unslothai/unsloth",
+      "rank": 8,
+      "stars": "86,707",
+      "stars_today": "200",
+      "language": "Python",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
+    },
+    {
+      "name": "hatchet-dev/hatchet",
+      "rank": 9,
+      "stars": "9,230",
+      "stars_today": "309",
+      "language": "Go",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows"
+    },
+    {
+      "name": "DavidHDev/react-bits",
+      "rank": 10,
+      "stars": "56,952",
+      "stars_today": "397",
+      "language": "JavaScript",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents."
+    },
+    {
+      "name": "t8y2/motty",
+      "rank": 11,
+      "stars": "7,102",
+      "stars_today": "124",
+      "language": "Go",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker."
+    },
+    {
+      "name": "AlexsJones/llmfit",
+      "rank": 12,
+      "stars": "42,583",
+      "stars_today": "45",
+      "language": "Rust",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware."
+    },
+    {
+      "name": "google/osv-scanner",
+      "rank": 13,
+      "stars": "12,743",
+      "stars_today": "144",
+      "language": "Go",
+      "description": "Vulnerability scanner written in Go which uses the data provided byhttps://osv.dev"
+    },
+    {
+      "name": "huggingface/speech-to-speech",
+      "rank": 14,
+      "stars": "14,895",
+      "stars_today": "195",
+      "language": "Python",
+      "description": "Build voice agents with open-source models"
+    },
+    {
+      "name": "NVIDIA/SkillEvaluator",
+      "rank": 15,
+      "stars": "6,062",
+      "stars_today": "177",
+      "language": "Python",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository."
+    }
+  ]
+}
